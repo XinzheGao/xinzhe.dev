@@ -209,20 +209,20 @@
   },
   "thoughts:thought-3:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-10-30T10:05:05.417Z",
+    "attempts": 2,
+    "startedAt": "2026-12-17T19:31:40.347Z",
     "errors": [],
-    "sourceHash": "9b08b3bbdad2dfd862f5726f262184a740c58e369c3fc9649a06caf4ac331175",
-    "finishedAt": "2026-10-30T10:05:20.074Z",
+    "sourceHash": "d9bd08b9042de505d2fa06eef98e2d6037f812da56ee612a76c346497116bf4f",
+    "finishedAt": "2026-12-17T19:31:40.569Z",
     "error": null
   },
   "thoughts:thought-3:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-10-30T10:05:20.075Z",
+    "attempts": 2,
+    "startedAt": "2026-12-17T19:31:40.571Z",
     "errors": [],
-    "sourceHash": "9b08b3bbdad2dfd862f5726f262184a740c58e369c3fc9649a06caf4ac331175",
-    "finishedAt": "2026-10-30T10:05:35.797Z",
+    "sourceHash": "d9bd08b9042de505d2fa06eef98e2d6037f812da56ee612a76c346497116bf4f",
+    "finishedAt": "2026-12-17T19:31:40.822Z",
     "error": null
   },
   "thoughts:thought-1:en": {
@@ -385,6 +385,24 @@
     "errors": [],
     "sourceHash": "8a1b1e66bf9f10e1433b5bc9b8317a8082946550fc2c0b08fdfd5945e01751f6",
     "finishedAt": "2026-10-30T10:07:21.050Z",
+    "error": null
+  },
+  "posts:post-2:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-17T19:27:38.686Z",
+    "errors": [],
+    "sourceHash": "42957d4fc4adee3ce8fd02709720f7300c0056b6f97991a66d3b61653cab2776",
+    "finishedAt": "2026-12-17T19:29:26.351Z",
+    "error": null
+  },
+  "posts:post-2:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-17T19:29:26.352Z",
+    "errors": [],
+    "sourceHash": "42957d4fc4adee3ce8fd02709720f7300c0056b6f97991a66d3b61653cab2776",
+    "finishedAt": "2026-12-17T19:31:34.155Z",
     "error": null
   }
 }
