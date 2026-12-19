@@ -1,3 +1,4 @@
+import { papers } from '@/lib/papers.mjs'
 import { languageAlternates, localePath } from '@/lib/locale-routing.mjs'
 import { availableLocales } from '@/lib/translations/reader'
 import { SITE } from '@/lib/site'
@@ -51,6 +52,11 @@ export default async function sitemap() {
       changeFrequency: 'yearly',
       priority: 0.8
     },
+    ...papers.map(({ slug }) => ({
+      url: SITE.url + '/research/' + slug,
+      changeFrequency: 'yearly',
+      priority: 0.7
+    })),
     ...pages,
     ...writings,
     ...allProjects.map((project) => ({

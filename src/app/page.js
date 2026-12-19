@@ -1,4 +1,5 @@
-import { metadata as buildMetadata, introduction } from '@/lib/identity'
+import { metadata as buildMetadata, introduction, researchTitle } from '@/lib/identity'
+import { getLocale } from '@/lib/locale-server'
 import { IdentityData } from '@/components/identity-data'
 import { TranslationNotice } from '@/components/preferences'
 import { Text } from '@/components/preferences'
@@ -22,6 +23,7 @@ async function fetchData() {
 
 export default async function Home() {
   const { allPosts, home } = await fetchData()
+  const locale = await getLocale()
   const sortedPosts = getSortedPosts(allPosts)
 
   return (
@@ -34,6 +36,9 @@ export default async function Home() {
           <div lang={home?.contentLocale}>
             <NotionContent content={introduction(home?.content)} />
           </div>
+          <p className="mt-3">
+            <Link className="underline underline-offset-4" href="/research">{researchTitle(locale)} →</Link>
+          </p>
           <Button asChild variant="link" className="inline px-0">
             <Link href="/writing">
               <h2 className="mobile-section-heading mt-12 mb-2 lg:mt-8 lg:mb-4">

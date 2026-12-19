@@ -8,6 +8,7 @@ export const SITE = {
   role: '学生 · 开发者',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://xinzhe.dev').replace(/\/$/, ''),
   avatar: '/assets/avatar.png',
+  scholar: 'https://scholar.google.com/citations?user=4Np07NEAAAAJ',
   github: 'https://github.com/XinzheGao'
 }
 
