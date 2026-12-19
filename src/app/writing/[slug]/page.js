@@ -1,9 +1,10 @@
 import { TranslationNotice } from '@/components/preferences'
 import { availableLocales } from '@/lib/translations/reader'
-import { localizedMetadata, getLocale } from '@/lib/locale-server'
-import { localePath } from '@/lib/locale-routing.mjs'
+import { getLocale } from '@/lib/locale-server'
 import { LocalizedDate } from '@/components/preferences'
-import { SITE } from '@/lib/site'
+import { metadata as buildMetadata, person, absolute } from '@/lib/identity'
+import { IdentityData } from '@/components/identity-data'
+import { translate } from '@/lib/i18n.mjs'
 import { draftMode } from 'next/headers'
 import { notFound } from 'next/navigation'
 
@@ -41,18 +42,16 @@ export default async function WritingSlug({ params }) {
   const datePublished = new Date(postDate).toISOString()
   const dateModified = new Date(updatedAt).toISOString()
 
+  const locale = await getLocale()
+  const path = '/writing/' + slug
   const jsonLd = {
-    '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: seoTitle,
     description: seoDescription,
     datePublished,
     dateModified,
-    author: {
-      '@type': 'Person',
-      name: SITE.name
-    },
-    url: `${SITE.url}${localePath(`/writing/${slug}`, await getLocale())}`,
+    author: person(locale),
+    url: absolute(path, locale),
     inLanguage: data.contentLocale || 'zh-CN'
   }
 
@@ -81,10 +80,10 @@ export default async function WritingSlug({ params }) {
           </article>
         </div>
       </ScrollArea>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd, null, 2).replace(/</g, '\\u003c') }}
-      />
+      {!data.translationMissing && (
+        <IdentityData path={path} title={title} item={jsonLd}
+          section={{ title: translate(locale, 'writing'), path: '/writing' }} />
+      )}
     </>
   )
 }
@@ -105,20 +104,9 @@ export async function generateMetadata({ params }) {
   const publishedTime = new Date(postDate).toISOString()
   const modifiedTime = new Date(updatedAt).toISOString()
 
-  return {
-    title,
-    description,
-    openGraph: {
-      title,
-      description,
-      type: 'article',
-      publishedTime,
-      ...(updatedAt && {
-        modifiedTime
-      }),
-      url: localePath(siteUrl, await getLocale())
-    },
-    alternates: await localizedMetadata(siteUrl, availableLocales('posts', slug)),
-    ...(seoData.translationMissing && { robots: { index: false, follow: true } })
-  }
+  return buildMetadata(siteUrl, { title, description, translationMissing: seoData.translationMissing },
+    availableLocales('posts', slug), {
+      type: 'article', publishedTime, modifiedTime,
+      authors: [absolute('/about', await getLocale())]
+    })
 }

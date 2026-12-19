@@ -1,5 +1,4 @@
-import { localizedMetadata, getLocale } from '@/lib/locale-server'
-import { localePath } from '@/lib/locale-routing.mjs'
+import { metadata as buildMetadata } from '@/lib/identity'
 import { Text } from '@/components/preferences'
 import { Suspense } from 'react'
 
@@ -30,22 +29,7 @@ export default async function Writing() {
 }
 
 export async function generateMetadata() {
-  const seoData = await getPageSeo('writing')
-  if (!seoData) return null
-
-  const {
-    seo: { title, description }
-  } = seoData
-  const siteUrl = '/writing'
-
-  return {
-    title,
-    description,
-    openGraph: {
-      title,
-      description,
-      url: localePath(siteUrl, await getLocale())
-    },
-    alternates: await localizedMetadata(siteUrl)
-  }
+  const page = await getPageSeo('writing')
+  if (!page) return null
+  return buildMetadata('/writing', page.seo)
 }

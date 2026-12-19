@@ -4,6 +4,8 @@ import { SITE } from '@/lib/site'
 import { getAllPosts, getAllPageSlugs, getAllProjects, getAllThoughts } from '@/lib/content'
 import { getSortedPosts } from '@/lib/utils'
 
+export const revalidate = 3600
+
 export default async function sitemap() {
   const [allPosts, allPages, allProjects, allThoughts] = await Promise.all([
     getAllPosts(false),
@@ -26,9 +28,7 @@ export default async function sitemap() {
     let changeFrequency = 'yearly'
     if (['writing', 'projects', 'thoughts', 'journey'].includes(page.slug)) changeFrequency = 'monthly'
 
-    let lastModified = page.sys.publishedAt
-    if (['writing', 'projects', 'thoughts', 'journey'].includes(page.slug)) lastModified = new Date()
-
+    const lastModified = page.sys.publishedAt
     let priority = 0.5
     if (['writing', 'projects', 'thoughts', 'journey'].includes(page.slug)) priority = 0.8
 
@@ -43,9 +43,13 @@ export default async function sitemap() {
   const entries = [
     {
       url: SITE.url,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
+      changeFrequency: 'weekly',
       priority: 1
+    },
+    {
+      url: SITE.url + '/research',
+      changeFrequency: 'yearly',
+      priority: 0.8
     },
     ...pages,
     ...writings,

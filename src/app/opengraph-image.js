@@ -3,10 +3,10 @@ import { getSiteDescription } from '@/lib/content'
 
 import { OpenGraphImage } from '@/components/og-image'
 import { getMediumFont, getBoldFont } from '@/lib/og-fonts'
-import { sharedTitle, sharedImage } from '@/app/shared-metadata'
+import { sharedImage } from '@/app/shared-metadata'
 
 export const runtime = 'nodejs'
-export const alt = sharedTitle
+export const alt = '高信哲 · Xinzhe Gao'
 export const size = {
   width: sharedImage.width,
   height: sharedImage.height
@@ -17,7 +17,7 @@ export default async function Image() {
   const sharedDescription = await getSiteDescription()
   return new ImageResponse(
     <OpenGraphImage
-      title={sharedTitle}
+      title={alt}
       description={sharedDescription}
       icon={
         <svg

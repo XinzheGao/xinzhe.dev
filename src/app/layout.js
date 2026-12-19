@@ -74,19 +74,17 @@ export default async function RootLayout({ children }) {
 
 export async function generateMetadata() {
   const sharedDescription = await getSiteDescription()
+  const hidden = (await draftMode()).isEnabled || process.env.VERCEL_ENV === 'preview'
   return {
     metadataBase: new URL(SITE.url),
     robots: {
-      index: true,
-      follow: true
+      index: !hidden,
+      follow: !hidden
     },
     title: sharedTitle,
     description: sharedDescription,
     openGraph: {
-      title: {
-        template: `%s — ${sharedTitle}`,
-        default: sharedTitle
-      },
+      title: sharedTitle,
       description: sharedDescription,
       alt: sharedTitle,
       type: 'website',

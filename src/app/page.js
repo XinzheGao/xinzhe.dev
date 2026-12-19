@@ -1,5 +1,6 @@
+import { metadata as buildMetadata, introduction } from '@/lib/identity'
+import { IdentityData } from '@/components/identity-data'
 import { TranslationNotice } from '@/components/preferences'
-import { localizedMetadata } from '@/lib/locale-server'
 import { Text } from '@/components/preferences'
 import { Suspense } from 'react'
 import Link from '@/components/locale-link'
@@ -25,12 +26,13 @@ export default async function Home() {
 
   return (
     <ScrollArea className="flex flex-col" hasScrollTitle>
+      <IdentityData path="/" title="Xinzhe" />
       <FloatingHeader scrollTitle={SITE.shortName} />
       <div className="content-wrapper magazine-home">
         <div className="content lg:max-w-3xl">
           <TranslationNotice missing={home?.translationMissing} />
           <div lang={home?.contentLocale}>
-            <NotionContent content={home?.content} />
+            <NotionContent content={introduction(home?.content)} />
           </div>
           <Button asChild variant="link" className="inline px-0">
             <Link href="/writing">
@@ -49,6 +51,7 @@ export default async function Home() {
 }
 
 export async function generateMetadata() {
-  const { seo } = await getPageSeo('home')
-  return { title: seo.title, description: seo.description, alternates: await localizedMetadata('/') }
+  const page = await getPageSeo('home')
+  if (!page) return null
+  return buildMetadata('/', page.seo)
 }

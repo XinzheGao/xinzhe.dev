@@ -1,5 +1,4 @@
-import { localizedMetadata, getLocale } from '@/lib/locale-server'
-import { localePath } from '@/lib/locale-routing.mjs'
+import { metadata as buildMetadata } from '@/lib/identity'
 import { Text, LocalizedDate, TranslationNotice } from '@/components/preferences'
 import { ScrollArea } from '@/components/scroll-area'
 import { JourneyCard } from '@/components/journey-card'
@@ -84,22 +83,7 @@ export default async function Journey() {
 }
 
 export async function generateMetadata() {
-  const seoData = await getPageSeo('journey')
-  if (!seoData) return null
-
-  const {
-    seo: { title, description }
-  } = seoData
-  const siteUrl = '/journey'
-
-  return {
-    title,
-    description,
-    openGraph: {
-      title,
-      description,
-      url: localePath(siteUrl, await getLocale())
-    },
-    alternates: await localizedMetadata(siteUrl)
-  }
+  const page = await getPageSeo('journey')
+  if (!page) return null
+  return buildMetadata('/journey', page.seo)
 }
