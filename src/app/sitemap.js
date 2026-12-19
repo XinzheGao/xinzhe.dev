@@ -1,4 +1,4 @@
-import { papers } from '@/lib/papers.mjs'
+import { getPapers } from '@/lib/research'
 import { languageAlternates, localePath } from '@/lib/locale-routing.mjs'
 import { availableLocales } from '@/lib/translations/reader'
 import { SITE } from '@/lib/site'
@@ -8,11 +8,12 @@ import { getSortedPosts } from '@/lib/utils'
 export const revalidate = 3600
 
 export default async function sitemap() {
-  const [allPosts, allPages, allProjects, allThoughts] = await Promise.all([
+  const [allPosts, allPages, allProjects, allThoughts, papers] = await Promise.all([
     getAllPosts(false),
     getAllPageSlugs(),
     getAllProjects(false),
-    getAllThoughts(false)
+    getAllThoughts(false),
+    getPapers()
   ])
 
   const sortedWritings = getSortedPosts(allPosts)

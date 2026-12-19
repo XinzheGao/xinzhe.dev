@@ -6,16 +6,17 @@ import { PageTitle } from '@/components/page-title'
 import Link from '@/components/locale-link'
 import { getLocale } from '@/lib/locale-server'
 import { absolute, metadata, person, researchTitle } from '@/lib/identity'
-import { papers } from '@/lib/papers.mjs'
+import { getPapers } from '@/lib/research'
 import { SITE } from '@/lib/site'
 
 const headings = { 'zh-CN': '摘要', en: 'Abstract', ja: '概要' }
 
 async function publication(params) {
   const [{ slug }, locale] = await Promise.all([params, getLocale()])
+  const papers = await getPapers()
   const paper = papers.find(entry => entry.slug === slug)
   if (!paper) notFound()
-  return { paper, locale, path: '/research/' + slug, description: paper.abstract[locale] }
+  return { paper, locale, path: '/research/' + slug, description: paper.abstract[locale] || Object.values(paper.abstract).find(Boolean) }
 }
 
 export async function generateMetadata({ params }) {
@@ -26,6 +27,7 @@ export async function generateMetadata({ params }) {
     title: { absolute: paper.title },
     authors: paper.authors.map(name => ({ name })),
     other: {
+      ...(paper.doi && { citation_doi: paper.doi }),
       citation_title: paper.title,
       citation_author: paper.authors,
       citation_publication_date: paper.date,
