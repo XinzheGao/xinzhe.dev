@@ -1,6 +1,7 @@
 import { getNavigationPage } from './navigation.mjs'
 
 export const NOTION_SOURCE_ENV = Object.freeze({
+  changelog: 'NOTION_CHANGELOG_DATA_SOURCE_ID',
   thoughts: 'NOTION_THOUGHTS_DATA_SOURCE_ID',
   projects: 'NOTION_PROJECTS_DATA_SOURCE_ID',
   posts: 'NOTION_POSTS_DATA_SOURCE_ID',
@@ -160,6 +161,20 @@ export function createNotionClient({
   }
 
   return {
+    async changelog(preview = false, slug) {
+      if (slug && !/^log-[1-9]\d*$/.test(slug)) return []
+      const filter = slug ? [{ property: '编号', unique_id: { equals: Number(slug.slice(4)) } }] : []
+      const now = new Date()
+      const rows = await query('changelog', preview, filter)
+      return rows.flatMap(page => {
+        const number = page.properties?.['编号']?.unique_id?.number
+        const title = textProperty(page, '标题').trim()
+        const date = page.properties?.['更新日期']?.date?.start
+        if (!visiblePage(page, preview) || !title || !number || !validDate(date) || (!preview && futureDate(date, now))) return []
+        if (slug && slug !== 'log-' + number) return []
+        return [{ id: page.id, slug: 'log-' + number, title, date, number, sys: { publishedAt: page.last_edited_time } }]
+      }).sort((a, b) => b.date.localeCompare(a.date) || b.number - a.number)
+    },
     async research(slug) {
       const filter = slug ? [{ property: '链接名', rich_text: { equals: slug } }] : []
       return (await query('research', false, filter)).filter((page) => visiblePage(page))

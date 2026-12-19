@@ -2,7 +2,7 @@ import { join } from 'node:path'
 import { readJSON, writeJSON, withStoreLock } from './store.mjs'
 import { translateKind } from './runner.mjs'
 
-export const SCAN_KINDS = ['posts', 'pages', 'projects', 'thoughts', 'journey', 'research']
+export const SCAN_KINDS = ['posts', 'pages', 'projects', 'thoughts', 'journey', 'research', 'changelog']
 export async function scanAll({
   directory,
   client,
