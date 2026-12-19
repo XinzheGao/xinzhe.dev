@@ -33,11 +33,6 @@ export default function ContactForm({ labels: t }) {
     <div role="status" className="space-y-3 border-t pt-6 motion-safe:animate-in motion-safe:fade-in">
       <div className="flex items-center gap-2 font-medium"><MailCheckIcon size={18} />{t.thanks}</div>
       <p>{t.note}</p>
-      <button className="text-sm underline underline-offset-4" onClick={() => {
-        id.current = null
-        setCount(0)
-        setState('')
-      }}>{t.again}</button>
     </div>
   )
 
