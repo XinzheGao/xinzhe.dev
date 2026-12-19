@@ -1,7 +1,6 @@
 import '@/globals.css'
 import { cookies, draftMode } from 'next/headers'
 import Script from 'next/script'
-import { GeistSans } from 'geist/font/sans'
 import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { JetBrains_Mono } from 'next/font/google'
@@ -38,7 +37,7 @@ export default async function RootLayout({ children }) {
       lang={locale}
       data-theme={theme}
       data-scroll-behavior="smooth"
-      className={`${GeistSans.variable} ${jetbrainsMono.variable}`}
+      className={jetbrainsMono.variable}
       suppressHydrationWarning
     >
       <body>

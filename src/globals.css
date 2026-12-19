@@ -22,6 +22,24 @@
     border-color: var(--color-gray-200, currentColor);
   }
 
+  :root,
+  [lang] {
+    --font-site-sans: -apple-system, BlinkMacSystemFont, system-ui;
+  }
+
+  [lang]:lang(zh) {
+    --font-site-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC';
+  }
+
+  [lang]:lang(ja) {
+    --font-site-sans: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP';
+  }
+
+  /* A translated page may contain a block in its original language. */
+  :where(div, article, section, p, span)[lang] {
+    @apply font-sans;
+  }
+
   :root {
     --selection-background: var(--color-black);
     --selection-foreground: var(--color-white);

@@ -34,7 +34,6 @@
     "cssnano": "^9.9.0",
     "feed": "^6.0.0",
     "framer-motion": "^14.7.1",
-    "geist": "^1.8.2",
     "lucide-react": "^1.63.0",
     "markdown-to-jsx": "^9.10.3",
     "next": "^16.4.3",
