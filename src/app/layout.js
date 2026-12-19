@@ -41,6 +41,17 @@ export default async function RootLayout({ children }) {
       suppressHydrationWarning
     >
       <body>
+        <Script id="image-interactions" strategy="beforeInteractive">
+          {`(() => {
+            function preventImageSave(event) {
+              if (event.target instanceof Element && event.target.closest('img, svg image, canvas')) {
+                event.preventDefault()
+              }
+            }
+            document.addEventListener('contextmenu', preventImageSave, true)
+            document.addEventListener('dragstart', preventImageSave, true)
+          })()`}
+        </Script>
         <PreferencesProvider initialLocale={locale} initialTheme={theme}>
           <div aria-hidden="true" className="safe-area-top" />
           <main vaul-drawer-wrapper="" className="min-h-dvh bg-white lg:h-dvh lg:overflow-hidden dark:bg-zinc-950">
