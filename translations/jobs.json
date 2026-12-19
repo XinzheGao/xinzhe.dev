@@ -404,5 +404,23 @@
     "sourceHash": "42957d4fc4adee3ce8fd02709720f7300c0056b6f97991a66d3b61653cab2776",
     "finishedAt": "2026-12-17T19:31:34.155Z",
     "error": null
+  },
+  "changelog:log-1:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-19T15:23:17.333Z",
+    "errors": [],
+    "sourceHash": "e10b28876c27b3c5c87f2b95cec473a44a0dc1e80018f81b9fd2ef8fe93a4c2c",
+    "finishedAt": "2026-12-19T15:23:29.705Z",
+    "error": null
+  },
+  "changelog:log-1:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-19T15:23:29.705Z",
+    "errors": [],
+    "sourceHash": "e10b28876c27b3c5c87f2b95cec473a44a0dc1e80018f81b9fd2ef8fe93a4c2c",
+    "finishedAt": "2026-12-19T15:23:43.783Z",
+    "error": null
   }
 }

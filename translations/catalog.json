@@ -24008,6 +24008,1118 @@
           }
         }
       }
+    },
+    "changelog:log-1": {
+      "en": {
+        "segments": {
+          "title": {
+            "hash": "55b5a902aa9a3680baca87213fc1e92ed0cb5dfa91f1459ba3b363c824dd8bb5",
+            "texts": [
+              "Academics, Private Messages, and Article Collection"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8134-b92c-d6223461eab7": {
+            "hash": "e905ca1d2b7512664a558e723eaafec0b7ffa2ebf6dbd0c0ff5db515c6c1d507",
+            "texts": [
+              "New"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81ad-b8eb-e43e2aba6232": {
+            "hash": "ad20fa3f60334ea55d0e62f8cc1dc38e27ae664e5e27a6c9140f3eda0ac11fa8",
+            "texts": [
+              "Added \"Academic\" under \"Works\", collecting 4 papers, with abstracts provided in Chinese, Japanese, and English."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8198-a309-fbfe9575b848": {
+            "hash": "22ef22aca244ed190c858167a08933729be804d13f7af82d37d2a05b1937f2e3",
+            "texts": [
+              "You can now send direct messages directly on the site. On mobile, the direct messages and GitHub entry points are just to the left of the settings button."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81e0-a2f0-e777a7a8ff16": {
+            "hash": "18f68ab5775d5d71091f24d11580c6fdac6c2b3852532c4fc73949cd31693716",
+            "texts": [
+              "Articles in the same series take up only one line on the homepage and in the article list; click the collection to read them in order."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81a9-b481-d6ccfa3b556d": {
+            "hash": "baa499cb6c487a52951c83b2f1d7dc45da94b5551cee2681fdc78d76d1ec5879",
+            "texts": [
+              "Optimize"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8127-acdf-f50260235ffd": {
+            "hash": "838432c7f72ecc0dbf65f3d31b46a22b142daaa453c6755ddc553789ea178950",
+            "texts": [
+              "Prefer PingFang for Chinese, Hiragino Sans for Japanese, and the system font for English. On mobile, you can pinch with two fingers to zoom."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8119-8fa6-c903b8bf7c2f": {
+            "hash": "a4dd43324215f0de88c9b5a039d05dec6de57d3188b31e91de15f4eac76dcae5",
+            "texts": [
+              "Papers and changelogs are maintained in Notion; the automated translation task fills in missing English and Japanese content."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-814e-9058-d6069945a031": {
+            "hash": "137c0b15f98964d4488545b9e138d5806ff1087de2f04fe9b83218f797957a7f",
+            "texts": [
+              "Reduce homepage data requests, cache public content, and improve the sitemap and paper citation information."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8172-86bc-d4c446621a08": {
+            "hash": "e83b32ec08acad0df0e3a4bd4f425d8868b84771e9b2f7b7f4f1a63645f79bbb",
+            "texts": [
+              "Fix"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8190-b67c-ef720281e368": {
+            "hash": "e179e7fcd8fac165f53c69bce0e2c700c560c645c2d842d5097a6beea9049602",
+            "texts": [
+              "Fixed the issue where oversized translation files caused scheduled tasks to fail, and reading statistics now exclude preload requests."
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "e10b28876c27b3c5c87f2b95cec473a44a0dc1e80018f81b9fd2ef8fe93a4c2c",
+          "policy": "e3e9d04be698df8e36999e971e845bba2a83049e7928e3ce9db547a882541a98",
+          "generatedAt": "2026-12-19T15:23:29.471Z",
+          "document": {
+            "id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903",
+            "slug": "log-1",
+            "title": "Academics, Private Messages, and Article Collection",
+            "date": "2026-12-19",
+            "number": 1,
+            "sys": {
+              "publishedAt": "2026-12-19T15:12:00.000Z"
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8134-b92c-d6223461eab7",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "New",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "New",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81ad-b8eb-e43e2aba6232",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Added \"Academic\" under \"Works\", collecting 4 papers, with abstracts provided in Chinese, Japanese, and English.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Added \"Academic\" under \"Works\", collecting 4 papers, with abstracts provided in Chinese, Japanese, and English.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8198-a309-fbfe9575b848",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "You can now send direct messages directly on the site. On mobile, the direct messages and GitHub entry points are just to the left of the settings button.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "You can now send direct messages directly on the site. On mobile, the direct messages and GitHub entry points are just to the left of the settings button.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81e0-a2f0-e777a7a8ff16",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Articles in the same series take up only one line on the homepage and in the article list; click the collection to read them in order.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Articles in the same series take up only one line on the homepage and in the article list; click the collection to read them in order.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81a9-b481-d6ccfa3b556d",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Optimize",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Optimize",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8127-acdf-f50260235ffd",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Prefer PingFang for Chinese, Hiragino Sans for Japanese, and the system font for English. On mobile, you can pinch with two fingers to zoom.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Prefer PingFang for Chinese, Hiragino Sans for Japanese, and the system font for English. On mobile, you can pinch with two fingers to zoom.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8119-8fa6-c903b8bf7c2f",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Papers and changelogs are maintained in Notion; the automated translation task fills in missing English and Japanese content.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Papers and changelogs are maintained in Notion; the automated translation task fills in missing English and Japanese content.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-814e-9058-d6069945a031",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Reduce homepage data requests, cache public content, and improve the sitemap and paper citation information.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Reduce homepage data requests, cache public content, and improve the sitemap and paper citation information.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8172-86bc-d4c446621a08",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Fix",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Fix",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8190-b67c-ef720281e368",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Fixed the issue where oversized translation files caused scheduled tasks to fail, and reading statistics now exclude preload requests.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Fixed the issue where oversized translation files caused scheduled tasks to fail, and reading statistics now exclude preload requests.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
+          }
+        }
+      },
+      "ja": {
+        "segments": {
+          "title": {
+            "hash": "5f299e67c81267d0c6b68f2fdd14b64d583bebc0294d72890052acd43fc1116f",
+            "texts": [
+              "学術、個別メッセージ、記事まとめ"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8134-b92c-d6223461eab7": {
+            "hash": "42446876789152f7735643d4d0ae6111bde3f26455383d5b004298726698ecbd",
+            "texts": [
+              "新規追加"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81ad-b8eb-e43e2aba6232": {
+            "hash": "8f917718288597c3cfd552baae4319b4e636253d8c58465e5ae2ada0053aa0ad",
+            "texts": [
+              "「作品」の下に「学術」を新設し、4本の論文を収録、中国語・日本語・英語の3言語の要旨を提供。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8198-a309-fbfe9575b848": {
+            "hash": "c4169816094a1701d4582ed509d2ba9d775382ec0533ffe91689204e9b1bc659",
+            "texts": [
+              "現在、サイト内で直接ダイレクトメッセージを送信できます。スマートフォンでのダイレクトメッセージと GitHub の入口は、設定ボタンの左側にあります。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81e0-a2f0-e777a7a8ff16": {
+            "hash": "1f6132c65659d6d75e5a83a21859636660acc9606fef151dd0002777ce77ccdd",
+            "texts": [
+              "同一シリーズの記事はトップページと記事一覧では1行だけを占め、コレクションを開けば順番に読めます。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81a9-b481-d6ccfa3b556d": {
+            "hash": "a344b3e752716263e25f1f9c9734e3f19796e021636ebfa348ddd8c53223c503",
+            "texts": [
+              "最適化"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8127-acdf-f50260235ffd": {
+            "hash": "56b7e4269ad76766ef7bca232d247c3582c328c50b46703df3d380dd961907c0",
+            "texts": [
+              "中国語は苹方を優先し、日本語は Hiragino Sans を優先し、英語はシステムフォントに従います。スマートフォンでは2本指で拡大縮小できます。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8119-8fa6-c903b8bf7c2f": {
+            "hash": "8ad765bddf0015d60903a5588ce0d0eaf648068da4680bc2315c7f3bf3f41853",
+            "texts": [
+              "論文と更新ログは Notion で一元管理し、自動翻訳タスクが不足している英語と日本語の内容を補完します。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-814e-9058-d6069945a031": {
+            "hash": "06a75e023157efff5206144b08bd16b74dd31c73618d120b972c38ce67428c46",
+            "texts": [
+              "ホームページのデータリクエストを減らし、公開本文をキャッシュし、サイトマップと論文引用情報を整備する。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8172-86bc-d4c446621a08": {
+            "hash": "2e596aafff178888337488990085ac930032cbf45814d73e6d459817b8ae72b8",
+            "texts": [
+              "修復"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8190-b67c-ef720281e368": {
+            "hash": "b31071616dbc3b0d5ca2d3d2196fd54d6f1719a0d5f9074761a3eff2594dde8b",
+            "texts": [
+              "翻訳ファイルが大きすぎて定期タスクが失敗する問題を修正しました。閲覧統計ではプリロードリクエストも除外されます。"
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "e10b28876c27b3c5c87f2b95cec473a44a0dc1e80018f81b9fd2ef8fe93a4c2c",
+          "policy": "10de8c063597994d1de33bafd8368ecd36ecc66cebf585c1b992410ee384e4b1",
+          "generatedAt": "2026-12-19T15:23:43.568Z",
+          "document": {
+            "id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903",
+            "slug": "log-1",
+            "title": "学術、個別メッセージ、記事まとめ",
+            "date": "2026-12-19",
+            "number": 1,
+            "sys": {
+              "publishedAt": "2026-12-19T15:12:00.000Z"
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8134-b92c-d6223461eab7",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "新規追加",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "新規追加",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81ad-b8eb-e43e2aba6232",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "「作品」の下に「学術」を新設し、4本の論文を収録、中国語・日本語・英語の3言語の要旨を提供。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "「作品」の下に「学術」を新設し、4本の論文を収録、中国語・日本語・英語の3言語の要旨を提供。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8198-a309-fbfe9575b848",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "現在、サイト内で直接ダイレクトメッセージを送信できます。スマートフォンでのダイレクトメッセージと GitHub の入口は、設定ボタンの左側にあります。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "現在、サイト内で直接ダイレクトメッセージを送信できます。スマートフォンでのダイレクトメッセージと GitHub の入口は、設定ボタンの左側にあります。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81e0-a2f0-e777a7a8ff16",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "同一シリーズの記事はトップページと記事一覧では1行だけを占め、コレクションを開けば順番に読めます。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "同一シリーズの記事はトップページと記事一覧では1行だけを占め、コレクションを開けば順番に読めます。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81a9-b481-d6ccfa3b556d",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "最適化",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "最適化",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8127-acdf-f50260235ffd",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "中国語は苹方を優先し、日本語は Hiragino Sans を優先し、英語はシステムフォントに従います。スマートフォンでは2本指で拡大縮小できます。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "中国語は苹方を優先し、日本語は Hiragino Sans を優先し、英語はシステムフォントに従います。スマートフォンでは2本指で拡大縮小できます。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8119-8fa6-c903b8bf7c2f",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "論文と更新ログは Notion で一元管理し、自動翻訳タスクが不足している英語と日本語の内容を補完します。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "論文と更新ログは Notion で一元管理し、自動翻訳タスクが不足している英語と日本語の内容を補完します。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-814e-9058-d6069945a031",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "ホームページのデータリクエストを減らし、公開本文をキャッシュし、サイトマップと論文引用情報を整備する。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "ホームページのデータリクエストを減らし、公開本文をキャッシュし、サイトマップと論文引用情報を整備する。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8172-86bc-d4c446621a08",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "修復",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "修復",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8190-b67c-ef720281e368",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81ae-bf0d-e9141f5cd903"
+                  },
+                  "created_time": "2026-12-19T15:12:00.000Z",
+                  "last_edited_time": "2026-12-19T15:12:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "翻訳ファイルが大きすぎて定期タスクが失敗する問題を修正しました。閲覧統計ではプリロードリクエストも除外されます。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "翻訳ファイルが大きすぎて定期タスクが失敗する問題を修正しました。閲覧統計ではプリロードリクエストも除外されます。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }
