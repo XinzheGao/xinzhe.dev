@@ -64,7 +64,13 @@ export async function metadata(path, seo, available, article = {}) {
   const locale = await getLocale()
   const c = copy[locale]
   const title = path === '/' ? c.home : path === '/about' ? c.about : seo.title + c.separator + c.name
-  const description = path === '/' ? c.intro : path === '/about' ? c.bio : seo.description
+  // Only replace generic defaults. Future custom descriptions remain editable in Notion.
+  const defaults = [
+    '关于 Xinzhe，以及最近的文章。', 'About Xinzhe, and recent articles.', 'Xinzheについて、そして最近の記事について。',
+    '认识 Xinzhe，以及这个博客。', 'Get to know Xinzhe, and this blog.', 'Xinzhe と、このブログについて知る。'
+  ]
+  const fallback = path === '/' ? c.intro : path === '/about' ? c.bio : seo.description
+  const description = !seo.description || defaults.includes(seo.description) ? fallback : seo.description
   const profile = absolute('/about', locale)
   const hidden = (await draftMode()).isEnabled || process.env.VERCEL_ENV === 'preview'
   return {

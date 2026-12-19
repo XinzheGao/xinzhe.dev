@@ -1,5 +1,4 @@
 import { notFound } from 'next/navigation'
-import { SITE } from '@/lib/site'
 import { ImageResponse } from 'next/og'
 
 import { OpenGraphImage } from '@/components/og-image'
@@ -27,7 +26,7 @@ export default async function Image({ params }) {
   return new ImageResponse(
     <OpenGraphImage
       title={ogImageTitle || title}
-      description={ogImageSubtitle || `作者：${SITE.shortName}`}
+      description={ogImageSubtitle || '高信哲 · Xinzhe Gao'}
       url="projects"
     />,
     {

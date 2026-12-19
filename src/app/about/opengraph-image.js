@@ -6,7 +6,7 @@ import { getMediumFont, getBoldFont } from '@/lib/og-fonts'
 import { sharedImage } from '@/app/shared-metadata'
 
 export const runtime = 'nodejs'
-export const alt = '关于'
+export const alt = '关于高信哲 · Xinzhe Gao'
 export const size = {
   width: sharedImage.width,
   height: sharedImage.height
@@ -18,7 +18,7 @@ export default async function Image() {
 
   return new ImageResponse(
     <OpenGraphImage
-      title={ogImageTitle || title}
+      title={ogImageTitle || title + ' · Xinzhe Gao'}
       description={ogImageSubtitle || description}
       icon={
         <svg

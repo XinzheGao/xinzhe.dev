@@ -84,10 +84,7 @@ export async function generateMetadata() {
     title: sharedTitle,
     description: sharedDescription,
     openGraph: {
-      title: {
-        template: `%s — ${sharedTitle}`,
-        default: sharedTitle
-      },
+      title: sharedTitle,
       description: sharedDescription,
       alt: sharedTitle,
       type: 'website',
