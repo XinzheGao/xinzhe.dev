@@ -11,13 +11,13 @@ import { LoadingSpinner } from '@/components/loading-spinner'
 import { WritingList } from '@/components/writing-list'
 import { FloatingHeader } from '@/components/floating-header'
 import { Button } from '@/components/ui/button.jsx'
-import { getAllPostsWithReadingTime, getPage, getPageSeo } from '@/lib/content'
+import { getAllPosts, getPage, getPageSeo } from '@/lib/content'
 import { getSortedPosts } from '@/lib/utils'
 import { SITE } from '@/lib/site'
 import { NotionContent } from '@/components/notion-content'
 
 async function fetchData() {
-  const [allPosts, home] = await Promise.all([getAllPostsWithReadingTime(), getPage('home')])
+  const [allPosts, home] = await Promise.all([getAllPosts(), getPage('home')])
   return { allPosts, home }
 }
 
