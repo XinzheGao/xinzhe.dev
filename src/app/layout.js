@@ -1,7 +1,8 @@
 import '@/globals.css'
 import { cookies, draftMode } from 'next/headers'
 import Script from 'next/script'
-import { GeistSans } from 'geist/font'
+import { Analytics } from '@vercel/analytics/next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import { JetBrains_Mono } from 'next/font/google'
 import { EyeIcon } from 'lucide-react'
 
@@ -18,6 +19,7 @@ import { localePath } from '@/lib/locale-routing.mjs'
 import { sharedTitle } from '@/app/shared-metadata'
 
 const jetbrainsMono = JetBrains_Mono({
+  preload: false,
   subsets: ['latin'],
   variable: '--font-jetbrains-mono',
   display: 'swap',
@@ -35,7 +37,7 @@ export default async function RootLayout({ children }) {
       lang={locale}
       data-theme={theme}
       data-scroll-behavior="smooth"
-      className={`${GeistSans.variable} ${jetbrainsMono.variable}`}
+      className={jetbrainsMono.variable}
       suppressHydrationWarning
     >
       <body>
@@ -67,6 +69,12 @@ export default async function RootLayout({ children }) {
             />
           )}
         </PreferencesProvider>
+        {!isEnabled && process.env.VERCEL_ENV === 'production' && (
+          <>
+            <Analytics />
+            <SpeedInsights />
+          </>
+        )}
       </body>
     </html>
   )
@@ -109,7 +117,6 @@ export async function generateViewport() {
     ...getBrowserTheme(preferences.get('site-theme')?.value),
     width: 'device-width',
     viewportFit: 'cover',
-    initialScale: 1,
-    maximumScale: 1
+    initialScale: 1
   }
 }
