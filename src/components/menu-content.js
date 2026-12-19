@@ -1,5 +1,6 @@
 'use client'
 
+import { MailIcon } from 'lucide-react'
 import { SidebarPreferences } from '@/components/sidebar-preferences'
 import { usePreferences } from '@/components/preferences'
 import Link from '@/components/locale-link'
@@ -10,6 +11,9 @@ import { SITE } from '@/lib/site'
 
 export const MenuContent = ({ mobile = false, onNavigate }) => {
   const { t } = usePreferences()
+  const contact = (
+    <NavigationLink href="/contact" label={t('contact')} icon={<MailIcon size={16} />} onClick={onNavigate} />
+  )
   if (mobile) {
     return (
       <div className="mobile-directory">
@@ -23,6 +27,7 @@ export const MenuContent = ({ mobile = false, onNavigate }) => {
               onClick={onNavigate}
             />
           ))}
+          {contact}
         </nav>
       </div>
     )
@@ -70,6 +75,7 @@ export const MenuContent = ({ mobile = false, onNavigate }) => {
             {t('findMe')}
           </span>
           <div className="flex flex-col gap-1">
+            {contact}
             {Object.values(PROFILES).map((profile) => (
               <NavigationLink key={profile.url} href={profile.url} label={profile.title} icon={profile.icon} />
             ))}
