@@ -18,22 +18,21 @@ const readPosts = cache((preview, slug) => client.posts(preview, slug))
 const readThoughts = cache((preview, slug) => client.thoughts(preview, slug))
 const readProjects = cache((preview, slug) => client.projects(preview, slug))
 const readPages = cache((preview, slug) => client.pages(preview, slug))
-const readBlocks = cache((id, preview) => client.blocks(id, preview))
+// Cache only source blocks. Publication checks happen before this read, translation afterwards.
+// Bypass the per-fetch cache on misses so a new revision never inherits older child blocks.
+const readBlocks = cache((id, revision, preview) => {
+  const load = () => client.blocks(id, true)
+  if (preview || !revision) return load()
+  return unstable_cache(load, ['notion-blocks-v2', id, revision], {
+    tags: ['notion-content'],
+    revalidate: 1800
+  })()
+})
 
-async function loadArticleContent(id) {
-  // Read fresh blocks on a cache miss: an older fetch cache must not populate a new revision's cache.
-  const blocks = await readBlocks(id, true)
+const readArticleContent = cache(async (id, revision, preview) => {
+  const blocks = await readBlocks(id, revision, preview)
   return { content: { blocks }, readingTime: calculateReadingTime(blocks) }
-}
-
-const readArticleContent = cache((id, revision, preview) =>
-  preview
-    ? loadArticleContent(id)
-    : unstable_cache(() => loadArticleContent(id), ['article-content-v1', id, revision], {
-        tags: ['notion-content'],
-        revalidate: false
-      })()
-)
+})
 
 // Share the cached home query with page/metadata reads, including draft preview rules.
 export async function getSiteDescription(preview) {
@@ -87,7 +86,8 @@ export async function getPage(slug, preview) {
   if (!getNavigationPage(slug)) return undefined
   const [page] = await readPages(preview, slug)
   if (!page) return undefined
-  return localize({ ...page, content: { blocks: await readBlocks(page.id, preview) } }, 'pages', { preview })
+  const blocks = await readBlocks(page.id, page.sys.publishedAt, preview)
+  return localize({ ...page, content: { blocks } }, 'pages', { preview })
 }
 
 export async function getPageSeo(slug, preview) {
@@ -152,7 +152,8 @@ export async function getProject(slug, preview) {
   preview ??= await previewEnabled()
   const project = await getProjectSeo(slug, preview)
   if (!project) return undefined
-  return localize({ ...project, content: { blocks: await readBlocks(project.id, preview) } }, 'projects', { preview })
+  const blocks = await readBlocks(project.id, project.sys.publishedAt, preview)
+  return localize({ ...project, content: { blocks } }, 'projects', { preview })
 }
 
 export async function getAllThoughts(preview, locale) {
@@ -180,5 +181,6 @@ export async function getThought(slug, preview) {
   preview ??= await previewEnabled()
   const thought = await getThoughtSeo(slug, preview)
   if (!thought) return undefined
-  return localize({ ...thought, content: { blocks: await readBlocks(thought.id, preview) } }, 'thoughts', { preview })
+  const blocks = await readBlocks(thought.id, thought.sys.publishedAt, preview)
+  return localize({ ...thought, content: { blocks } }, 'thoughts', { preview })
 }
