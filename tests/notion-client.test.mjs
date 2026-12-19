@@ -70,13 +70,14 @@ test('all three content detail queries filter the formula result; navigation sti
   assert.deepEqual(calls[3], { property: '链接名', rich_text: { equals: 'about' } })
 })
 
-test('navigation contains exactly the six supported destinations, in sidebar order', () => {
+test('navigation contains exactly the seven supported destinations, in sidebar order', () => {
   assert.deepEqual(
     NAVIGATION.map((route) => [route.label, route.href]),
     [
       ['首页', '/'],
       ['文章', '/writing'],
       ['作品', '/projects'],
+      ['学术', '/research'],
       ['随想', '/thoughts'],
       ['旅程', '/journey'],
       ['关于', '/about']

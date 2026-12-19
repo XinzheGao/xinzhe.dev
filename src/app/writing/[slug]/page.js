@@ -13,7 +13,9 @@ import { ScrollArea } from '@/components/scroll-area'
 import { NotionContent } from '@/components/notion-content'
 import { PageTitle } from '@/components/page-title'
 import { WritingViews } from '@/components/writing-views'
-import { getPost, getWritingSeo } from '@/lib/content'
+import Link from '@/components/locale-link'
+import { groupWriting, seriesSlug } from '@/lib/series.mjs'
+import { getAllPosts, getPost, getWritingSeo } from '@/lib/content'
 
 async function fetchData(slug) {
   const { isEnabled } = await draftMode()
@@ -43,6 +45,11 @@ export default async function WritingSlug({ params }) {
   const dateModified = new Date(updatedAt).toISOString()
 
   const locale = await getLocale()
+  const key = seriesSlug(data.series)
+  const folder = key && groupWriting(await getAllPosts(), locale).folders.get(key)
+  const index = folder?.members.findIndex(item => item.slug === slug) ?? -1
+  const previous = folder?.members[index - 1]
+  const next = index >= 0 && folder.members[index + 1]
   const path = '/writing/' + slug
   const jsonLd = {
     '@type': 'BlogPosting',
@@ -58,7 +65,7 @@ export default async function WritingSlug({ params }) {
   return (
     <>
       <ScrollArea className="flex flex-col bg-white dark:bg-zinc-950">
-        <FloatingHeader backHref="/writing" />
+        <FloatingHeader backHref={folder ? '/writing/' + key : '/writing'} backLabel={folder?.title} />
         <div className="content-wrapper">
           <article className="content" lang={data.contentLocale}>
             <PageTitle
@@ -78,6 +85,12 @@ export default async function WritingSlug({ params }) {
             <TranslationNotice missing={data?.translationMissing} />
             <NotionContent content={content} />
           </article>
+          {(previous || next) && (
+            <nav className="mt-8 flex justify-between gap-4 border-t pt-4 text-sm" aria-label={folder.title}>
+              {previous && <Link rel="prev" className="hover:underline" href={'/writing/' + previous.slug}>← {previous.title}</Link>}
+              {next && <Link rel="next" className="ml-auto text-right hover:underline" href={'/writing/' + next.slug}>{next.title} →</Link>}
+            </nav>
+          )}
         </div>
       </ScrollArea>
       {!data.translationMissing && (

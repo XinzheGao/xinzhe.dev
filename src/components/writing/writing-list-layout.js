@@ -1,5 +1,10 @@
 'use client'
 
+import { usePathname } from 'next/navigation'
+import { ChevronLeftIcon } from 'lucide-react'
+import Link from '@/components/locale-link'
+import { splitLocale } from '@/lib/locale-routing.mjs'
+import { groupWriting, seriesSlug } from '@/lib/series.mjs'
 import { usePreferences } from '@/components/preferences'
 
 import { WritingLink } from '@/components/writing-link'
@@ -7,7 +12,13 @@ import { useViewData } from '@/hooks/useViewData'
 import { cn } from '@/lib/utils'
 
 export const WritingListLayout = ({ list, isMobile, basePath = '/writing' }) => {
-  const { t } = usePreferences()
+  const { t, locale } = usePreferences()
+  const path = splitLocale(usePathname()).pathname
+  const writing = basePath === '/writing'
+  const { entries, folders } = groupWriting(writing ? list : [], locale)
+  const current = list.find(post => path === '/writing/' + post.slug)
+  const folder = folders.get(path.slice('/writing/'.length)) || folders.get(seriesSlug(current?.series))
+  const rows = writing ? folder?.members ?? entries : list
   const emptyKey =
     { '/writing': 'emptyWriting', '/thoughts': 'emptyThoughts', '/projects': 'emptyProjects' }[basePath] ||
     'emptyWriting'
@@ -21,7 +32,13 @@ export const WritingListLayout = ({ list, isMobile, basePath = '/writing' }) => 
 
   return (
     <div className={cn(isMobile ? 'mobile-entry-list' : 'flex flex-col gap-1 text-sm')}>
-      {list.map((post) => {
+      {folder && !isMobile && (
+        <Link href="/writing" className="flex items-center gap-1 p-2 text-gray-500 hover:underline dark:text-zinc-400">
+          <ChevronLeftIcon size={16} aria-hidden="true" />
+          {t('writing')} / {folder.title}
+        </Link>
+      )}
+      {rows.map((post) => {
         const viewCount = viewData?.find((item) => item.slug === post.slug)?.view_count
         return <WritingLink key={post.slug} post={post} viewCount={viewCount} isMobile={isMobile} basePath={basePath} />
       })}

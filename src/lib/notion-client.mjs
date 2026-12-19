@@ -52,6 +52,10 @@ export function mapPost(page, preview = false, now = new Date()) {
     id: page.id,
     title,
     slug,
+    ...(page.properties?.['合集']?.select && {
+      series: page.properties['合集'].select,
+      seriesOrder: page.properties['合集序号']?.number ?? null
+    }),
     date: validDate(date) ? date : page.created_time,
     seo: { title: textProperty(page, 'SEO 标题') || title, description: textProperty(page, '摘要') },
     sys: { firstPublishedAt: date || page.created_time, publishedAt: page.last_edited_time }
