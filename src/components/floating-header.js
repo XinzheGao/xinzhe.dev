@@ -6,7 +6,7 @@ import { MobileDrawer } from '@/components/drawer'
 import Link from '@/components/locale-link'
 import { usePreferences } from '@/components/preferences'
 
-export const FloatingHeader = memo(({ title, backHref }) => {
+export const FloatingHeader = memo(({ title, backHref, backLabel }) => {
   const { t } = usePreferences()
 
   return (
@@ -15,7 +15,7 @@ export const FloatingHeader = memo(({ title, backHref }) => {
         {backHref ? (
           <Link href={backHref} className="mobile-header-back">
             <ChevronLeftIcon size={16} aria-hidden="true" />
-            <span>{t(backHref === '/' ? 'home' : backHref.split('/')[1])}</span>
+            <span>{backLabel || t(backHref === '/' ? 'home' : backHref.split('/')[1])}</span>
           </Link>
         ) : (
           <Link href="/" className="mobile-brand">

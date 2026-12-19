@@ -2,6 +2,7 @@
 
 import { usePreferences } from '@/components/preferences'
 
+import { SeriesLabel } from '@/components/writing/series-label'
 import Link from '@/components/locale-link'
 import { usePathname } from 'next/navigation'
 import { LazyMotion, domAnimation, m } from 'framer-motion'
@@ -33,7 +34,7 @@ export const WritingLink = ({ post, viewCount, isMobile, basePath = '/writing' }
             : 'rounded-lg p-2'
         )}
       >
-        <span className={isActive ? 'font-semibold' : 'font-medium'}>{post.title}</span>
+        <span className={isActive ? 'font-semibold' : 'font-medium'}>{post.members ? <SeriesLabel folder={post} /> : post.title}</span>
         <span
           className={cn(
             'text-slate-500 transition-colors duration-300 dark:text-zinc-400',

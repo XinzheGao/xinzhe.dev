@@ -2,16 +2,19 @@
 
 import { usePreferences } from '@/components/preferences'
 
+import { SeriesLabel } from '@/components/writing/series-label'
 import Link from '@/components/locale-link'
 
 import { cn } from '@/lib/utils'
+
+import { groupWriting } from '@/lib/series.mjs'
 
 export const WritingList = ({ items }) => {
   const { t, locale } = usePreferences()
   if (items.length === 0) {
     return <p className="py-6 text-sm text-gray-500 dark:text-zinc-400">{t('emptyWriting')}</p>
   }
-  const itemsByYear = items.reduce((acc, item) => {
+  const itemsByYear = groupWriting(items, locale).entries.reduce((acc, item) => {
     const year = new Date(item.date || item.sys.firstPublishedAt).getFullYear()
     const yearArr = acc.find((item) => item[0] === year)
     if (!yearArr) {
@@ -91,7 +94,7 @@ export const WritingList = ({ items }) => {
                           </time>
                         </span>
                         <span className="col-span-1 min-w-0 text-sm leading-relaxed font-normal lg:row-auto lg:text-sm lg:leading-5 lg:font-normal">
-                          <span className="line-clamp-4">{title}</span>
+                          {item.members ? <SeriesLabel folder={item} /> : <span className="line-clamp-4">{title}</span>}
                         </span>
                       </span>
                     </Link>
