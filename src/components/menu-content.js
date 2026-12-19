@@ -27,7 +27,6 @@ export const MenuContent = ({ mobile = false, onNavigate }) => {
               onClick={onNavigate}
             />
           ))}
-          {contact}
         </nav>
       </div>
     )

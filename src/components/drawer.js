@@ -3,11 +3,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { usePreferences } from '@/components/preferences'
 import { Drawer } from 'vaul'
-import { CommandIcon } from 'lucide-react'
+import { GithubIcon } from '@/components/github-icon'
+import { CommandIcon, MailIcon } from 'lucide-react'
 import { MenuContent } from '@/components/menu-content'
 import { SidebarPreferences } from '@/components/sidebar-preferences'
 import Link from '@/components/locale-link'
 import { SITE } from '@/lib/site'
+
+const actionClass =
+  'mobile-menu-button text-gray-500 hover:bg-gray-100 dark:text-zinc-400 dark:hover:bg-zinc-800/60'
 
 export function MobileDrawer() {
   const { t } = usePreferences()
@@ -54,14 +58,29 @@ export function MobileDrawer() {
           <Drawer.Description className="sr-only">{t('openMenu')}</Drawer.Description>
           <div className="mobile-sheet-handle" aria-hidden="true" />
           <div className="mobile-navigation-bar">
-            <Link href="/" onClick={() => setOpen(false)} className="mobile-menu-identity">
-              <img src={SITE.avatar} alt="" width={36} height={36} />
+            <Link href="/" onClick={() => setOpen(false)} className="mobile-menu-identity min-w-0">
+              <img src={SITE.avatar} alt="" className="shrink-0" width={36} height={36} />
               <span>
                 <strong>{t('displayName')}</strong>
                 <span>{t('role')}</span>
               </span>
             </Link>
-            <SidebarPreferences side="bottom" align="end" />
+            <div className="flex shrink-0 items-center [&>button]:size-11">
+              <Link href="/contact" aria-label={t('contact')} onClick={() => setOpen(false)} className={actionClass}>
+                <MailIcon size={18} aria-hidden="true" />
+              </Link>
+              <a
+                href={SITE.github}
+                aria-label="GitHub"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setOpen(false)}
+                className={actionClass}
+              >
+                <GithubIcon size={18} aria-hidden="true" />
+              </a>
+              <SidebarPreferences side="bottom" align="end" />
+            </div>
           </div>
           <div className="mobile-navigation-body overflow-y-auto">
             <MenuContent mobile onNavigate={() => setOpen(false)} />
