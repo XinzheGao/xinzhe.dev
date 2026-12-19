@@ -3,7 +3,7 @@
 import { memo } from 'react'
 import Link from '@/components/locale-link'
 import { usePathname } from 'next/navigation'
-import { ArrowUpRightIcon, AtSignIcon } from 'lucide-react'
+import { AtSignIcon } from 'lucide-react'
 
 import { splitLocale } from '@/lib/locale-routing.mjs'
 import { cn } from '@/lib/utils'
@@ -25,7 +25,6 @@ export const NavigationLink = memo(({ href, label, icon, shortcutNumber, onClick
         <span className="inline-flex items-center gap-2 font-medium">
           {iconCmp} {label}
         </span>
-        <ArrowUpRightIcon size={16} />
       </a>
     )
   }
