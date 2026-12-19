@@ -113,7 +113,7 @@ export async function getPageSeo(slug, preview) {
 
 export async function getAllPageSlugs() {
   const pages = await readPages(false)
-  return NAVIGATION.filter((page) => page.slug !== 'home').map(
+  return NAVIGATION.filter((page) => page.slug !== 'home' && page.slug !== 'research').map(
     (route) =>
       pages.find((page) => page.slug === route.slug) || {
         slug: route.slug,

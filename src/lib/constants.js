@@ -2,7 +2,7 @@ import { SITE } from '@/lib/site'
 import { NAVIGATION } from './navigation.mjs'
 import { GithubIcon } from '@/components/github-icon'
 
-import { HomeIcon, BookOpenIcon, LayoutGridIcon, FeatherIcon, CompassIcon, UserCircle2Icon } from 'lucide-react'
+import { HomeIcon, BookOpenIcon, LayoutGridIcon, GraduationCapIcon, FeatherIcon, CompassIcon, UserCircle2Icon } from 'lucide-react'
 
 export const PROFILES = {
   github: {
@@ -16,6 +16,7 @@ const NAVIGATION_ICONS = {
   home: HomeIcon,
   writing: BookOpenIcon,
   projects: LayoutGridIcon,
+  research: GraduationCapIcon,
   thoughts: FeatherIcon,
   journey: CompassIcon,
   about: UserCircle2Icon

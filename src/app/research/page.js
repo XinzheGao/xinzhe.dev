@@ -6,7 +6,7 @@ import { getLocale } from '@/lib/locale-server'
 import { metadata as buildMetadata, absolute, person, researchTitle } from '@/lib/identity'
 
 import Link from '@/components/locale-link'
-import { papers } from '@/lib/papers.mjs'
+import { getPapers } from '@/lib/research'
 import { SITE } from '@/lib/site'
 
 const summary = {
@@ -22,6 +22,7 @@ export async function generateMetadata() {
 
 export default async function Research() {
   const locale = await getLocale()
+  const papers = await getPapers()
   const title = researchTitle(locale)
   const item = {
     '@type': 'CollectionPage', name: title, inLanguage: locale,

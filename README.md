@@ -27,7 +27,7 @@ npm run dev
 启动前在 `.env.local` 填写自己的配置，本地访问 [localhost:3000](http://localhost:3000)。
 
 - 创建 Notion 集成，设置 `NOTION_API_TOKEN`，并授予对应数据库的读取权限。
-- 内容分为文章、作品、随想、导航页面与旅程五个数据源；按自己的数据库字段与 ID 调整 `src/lib/notion-client.mjs`。
+- 内容分为文章、作品、随想、导航页面、旅程与学术六个数据源，在环境变量中配置各库 ID。
 - 在 `src/lib/site.js` 修改站点名称、头像与社交链接，通过 `NEXT_PUBLIC_SITE_URL` 设置站点地址。
 - 草稿预览与手动刷新缓存需分别配置 `NOTION_PREVIEW_SECRET`、`NEXT_REVALIDATE_SECRET`。
 
@@ -48,6 +48,8 @@ AI 翻译、阅读统计和分析服务按需配置，变量说明见 [.env.exam
 每个库添加「编号」（Notion ID 属性），设置对应前缀；「链接名」使用公式
 `lower(format(prop("编号")))`。两项属性都在视图和页面详情中隐藏，网站仍读取公式结果。编号由 Notion 分配且固定，删除记录可能留下断号，不能按行数重新计算。导航页面库继续使用文本链接名（如
 `home`、`about`）。
+
+学术库使用 `NOTION_RESEARCH_DATA_SOURCE_ID`，仅读取「已发布」。填写论文标题、发表时间（YYYY 或 YYYY/MM）、发表会议、作者（按顺序以「；」分隔）、论文语言、论文原文、链接名和至少一份摘要。中文摘要、英文摘要、日文摘要在 Notion 内分别维护，不经过博客翻译任务。会议简称与编号、来源、起始页、结束页及 DOI 可选。已收录论文应保持原链接名。未配置或查询失败时使用 `papers.mjs` 中的公开快照，撤稿时须同步移除快照中的记录。
 
 ```text
 src/app/          页面、路由与接口
