@@ -7,7 +7,6 @@ import { metadata as buildMetadata, absolute, person, researchTitle } from '@/li
 
 import Link from '@/components/locale-link'
 import { getPapers } from '@/lib/research'
-import { SITE } from '@/lib/site'
 
 const summary = {
   'zh-CN': '高信哲（Xinzhe Gao）在第一工科大学参与的研究，涵盖游戏 NPC 人格建模、大语言模型对话生成与分布式物联网。',
@@ -39,10 +38,7 @@ export default async function Research() {
       <div className="content-wrapper">
         <div className="content">
           <PageTitle title={title} />
-          <p>{summary[locale]}</p>
-          <p className="mt-2 mb-8">
-            <a className="underline underline-offset-4" href={SITE.scholar}>Google Scholar ↗</a>
-          </p>
+          <p className="mb-8">{summary[locale]}</p>
           {papers.map(paper => (
             <section key={paper.title} className="mb-6">
               <p className="mb-1 text-sm text-gray-500 dark:text-zinc-400">{paper.venue}</p>
