@@ -3,19 +3,14 @@ import { splitLocale } from '@/lib/locale-routing.mjs'
 
 export function proxy(request, event) {
   const { locale, pathname } = splitLocale(request.nextUrl.pathname)
-  const requestHeaders = new Headers(request.headers)
-  // Always overwrite caller-supplied headers. URL, never a cookie, determines content language.
-  requestHeaders.set('x-site-locale', locale)
   if (request.nextUrl.pathname === '/zh-CN' || request.nextUrl.pathname.startsWith('/zh-CN/')) {
     const canonical = new URL(request.url)
     canonical.pathname = pathname
     return NextResponse.redirect(canonical, 308)
   }
-  const writingSlug = pathname.match(/\/writing\/(.*)/)?.[1]
+  const writingSlug = pathname.match(/^\/writing\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/)?.[1]
 
   async function sendAnalytics() {
-    if (!writingSlug || !process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) return
-
     const url = new URL('/api/increment-views', request.url)
     url.searchParams.set('slug', writingSlug)
 
@@ -33,7 +28,23 @@ export function proxy(request, event) {
     }
   }
 
-  if (writingSlug) event.waitUntil(sendAnalytics())
+  if (
+    writingSlug &&
+    request.method === 'GET' &&
+    process.env.SUPABASE_URL &&
+    process.env.SUPABASE_SERVICE_ROLE_KEY &&
+    !request.headers.has('next-router-prefetch') &&
+    !request.headers.has('next-router-segment-prefetch') &&
+    !/prefetch/i.test(request.headers.get('purpose') || '') &&
+    !/prefetch/i.test(request.headers.get('sec-purpose') || '')
+  ) {
+    event.waitUntil(sendAnalytics())
+  }
+
+  // An absent locale header already means Chinese. Never trust a supplied one.
+  if (locale === 'zh-CN' && !request.headers.has('x-site-locale')) return NextResponse.next()
+  const requestHeaders = new Headers(request.headers)
+  requestHeaders.set('x-site-locale', locale)
   if (pathname !== request.nextUrl.pathname) {
     const destination = new URL(request.url)
     destination.pathname = pathname
@@ -43,5 +54,12 @@ export function proxy(request, event) {
 }
 
 export const config = {
-  matcher: '/((?!api|_next|assets|.*\\.).*)'
+  matcher: [
+    '/en/:path*',
+    '/ja/:path*',
+    '/zh-CN/:path*',
+    '/writing/:slug',
+    // Unprefixed pages only need locale handling when a client supplied the internal header.
+    { source: '/((?!api|_next|assets|.*\\.).*)', has: [{ type: 'header', key: 'x-site-locale' }] }
+  ]
 }
