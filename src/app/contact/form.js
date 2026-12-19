@@ -53,7 +53,6 @@ export default function ContactForm({ labels: t }) {
           <textarea className={field} rows={7} name="message" required maxLength={3000} placeholder={t.start} onChange={e => setCount(e.target.value.length)} />
         </label>
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <span className="min-w-48 flex-1 text-xs leading-relaxed font-normal text-gray-600 dark:text-zinc-400">{t.privacy}</span>
           <button type="submit" className="ml-auto inline-flex items-center gap-2 rounded-lg bg-zinc-900 px-4 py-2.5 text-white transition-opacity hover:opacity-80 disabled:opacity-60 dark:bg-zinc-100 dark:text-zinc-950">
             {pending ? <>{t.sending}<MailIcon size={16} className="motion-safe:animate-pulse" /></> : <>{t.send}<ArrowUpRightIcon size={16} /></>}
           </button>
