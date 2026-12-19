@@ -13,7 +13,7 @@ on:
       kind:
         description: Content type
         type: choice
-        options: [posts, pages, projects, thoughts, journey]
+        options: [posts, pages, projects, thoughts, journey, research]
         default: posts
       dry_run:
         description: Validate Notion access without calling the model or publishing
@@ -59,6 +59,7 @@ jobs:
           NOTION_PROJECTS_DATA_SOURCE_ID: ${{ vars.NOTION_PROJECTS_DATA_SOURCE_ID }}
           NOTION_JOURNEY_DATA_SOURCE_ID: ${{ vars.NOTION_JOURNEY_DATA_SOURCE_ID }}
           NOTION_THOUGHTS_DATA_SOURCE_ID: ${{ vars.NOTION_THOUGHTS_DATA_SOURCE_ID }}
+          NOTION_RESEARCH_DATA_SOURCE_ID: ${{ vars.NOTION_RESEARCH_DATA_SOURCE_ID }}
           PILOT_SLUG: ${{ inputs.slug || vars.FIRST_TRANSLATION_SLUG }}
           CONTENT_KIND: ${{ inputs.kind }}
           TARGET_LOCALE: ${{ inputs.locale }}

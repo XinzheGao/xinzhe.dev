@@ -24,8 +24,15 @@ export async function translateKind({ directory, client, values, translatorFacto
   let failed = false
   for (const entry of documents) {
     const key = documentKey(values.kind, entry.slug)
-    const document =
-      values.kind === 'journey' ? entry : { ...entry, content: { blocks: await client.blocks(entry.id, true) } }
+    const research = values.kind === 'research'
+    const targets = locales.filter(locale => !research || !entry.sys.manual[locale])
+    if (!targets.length) {
+      console.log(`${key}: keeping Notion abstracts`)
+      continue
+    }
+    const document = research
+      ? { id: entry.id, slug: entry.slug, description: entry.description }
+      : values.kind === 'journey' ? entry : { ...entry, content: { blocks: await client.blocks(entry.id, true) } }
     // Refetch metadata after recursively loading blocks to avoid publishing a mixed revision.
     const [current] = await client[values.kind](false, entry.slug)
     if (!current || current.sys.publishedAt !== entry.sys.publishedAt) {
@@ -34,11 +41,11 @@ export async function translateKind({ directory, client, values, translatorFacto
       continue
     }
     if (values['dry-run']) {
-      console.log(JSON.stringify({ key, sourceHash: sourceHash(document), locales }))
+      console.log(JSON.stringify({ key, sourceHash: sourceHash(document), locales: targets }))
       continue
     }
     catalog.documents[key] ??= {}
-    for (const locale of locales) {
+    for (const locale of targets) {
       const jobKey = `${key}:${locale}`
       const previous = catalog.documents[key][locale]
       const providerVersion = `${process.env.TRANSLATION_BASE_URL || 'https://api.deepseek.com'}/${process.env.TRANSLATION_MODEL}`
@@ -75,7 +82,7 @@ export async function translateKind({ directory, client, values, translatorFacto
           previous,
           glossary: glossary[locale] || {},
           providerVersion,
-          translate,
+          translate: research ? (texts, options) => translate(texts, { ...options, academic: true }) : translate,
           checkpoint: async (segments) => {
             catalog.documents[key][locale] = { ...previous, segments }
             await writeJSON(catalogPath, catalog)
@@ -83,7 +90,8 @@ export async function translateKind({ directory, client, values, translatorFacto
         })
         // Check publication visibility and revision once more before promoting a complete version.
         const [latest] = await client[values.kind](false, entry.slug)
-        if (!latest || latest.sys.publishedAt !== entry.sys.publishedAt)
+        if (!latest || latest.sys.publishedAt !== entry.sys.publishedAt ||
+            (research && (latest.sys.manual[locale] || sourceHash(latest) !== sourceHash(document))))
           throw new Error('Source changed during translation; previous published translation retained')
         if (result.published) result.published.document = stripMediaURLs(result.published.document)
         catalog.documents[key][locale] = result
