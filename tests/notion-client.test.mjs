@@ -354,6 +354,7 @@ test('thoughts use their own source, preserve publication boundaries and support
 
 test('data source IDs come only from the supplied environment', () => {
   assert.deepEqual(getNotionSources({}), {
+    changelog: undefined,
     thoughts: undefined,
     projects: undefined,
     posts: undefined,
@@ -365,7 +366,7 @@ test('data source IDs come only from the supplied environment', () => {
 
 test('configured token with a missing source fails before making a network request', async () => {
   const client = createClient({ token: 'test', sources: {}, fetcher: () => assert.fail('unexpected network call') })
-  for (const kind of ['posts', 'pages', 'projects', 'thoughts', 'journey']) {
+  for (const kind of ['posts', 'pages', 'projects', 'thoughts', 'journey', 'changelog']) {
     await assert.rejects(client[kind](), new RegExp(`NOTION_${kind.toUpperCase()}_DATA_SOURCE_ID is not configured`))
   }
 })

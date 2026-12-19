@@ -184,3 +184,16 @@ export async function getThought(slug, preview) {
   const blocks = await readBlocks(thought.id, thought.sys.publishedAt, preview)
   return localize({ ...thought, content: { blocks } }, 'thoughts', { preview })
 }
+
+export async function getChangelog(after) {
+  if (!process.env.NOTION_CHANGELOG_DATA_SOURCE_ID) return { items: [], more: false }
+  const preview = await previewEnabled()
+  const rows = await client.changelog(preview)
+  const start = after ? rows.findIndex(row => row.slug === after) + 1 : 0
+  const items = []
+  for (const row of rows.slice(start, start + 5)) {
+    const blocks = await readBlocks(row.id, row.sys.publishedAt, preview)
+    items.push(await localize({ ...row, content: { blocks } }, 'changelog', { preview }))
+  }
+  return { items, more: start + 5 < rows.length }
+}
