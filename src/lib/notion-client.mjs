@@ -160,8 +160,9 @@ export function createNotionClient({
   }
 
   return {
-    async research() {
-      return (await query('research', false)).filter((page) => visiblePage(page))
+    async research(slug) {
+      const filter = slug ? [{ property: '链接名', rich_text: { equals: slug } }] : []
+      return (await query('research', false, filter)).filter((page) => visiblePage(page))
     },
     async thoughts(preview = false, slug) {
       return entries('thoughts', preview, slug)

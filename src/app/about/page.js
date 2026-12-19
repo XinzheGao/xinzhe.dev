@@ -1,6 +1,4 @@
-import { metadata as buildMetadata, introduction, researchTitle } from '@/lib/identity'
-import { localePath } from '@/lib/locale-routing.mjs'
-import { getLocale } from '@/lib/locale-server'
+import { metadata as buildMetadata, introduction } from '@/lib/identity'
 import { IdentityData } from '@/components/identity-data'
 import { TranslationNotice } from '@/components/preferences'
 import { Text } from '@/components/preferences'
@@ -12,7 +10,6 @@ import { getPage, getPageSeo } from '@/lib/content'
 
 export default async function About() {
   const page = await getPage('about')
-  const locale = await getLocale()
 
   return (
     <ScrollArea className="flex flex-col" hasScrollTitle>
@@ -25,7 +22,6 @@ export default async function About() {
           <div lang={page?.contentLocale}>
             <NotionContent content={introduction(page?.content)} />
           </div>
-          <a className="underline underline-offset-4" href={localePath('/research', locale)}>{researchTitle(locale)}</a>
         </div>
       </div>
     </ScrollArea>

@@ -16,7 +16,8 @@ async function publication(params) {
   const papers = await getPapers()
   const paper = papers.find(entry => entry.slug === slug)
   if (!paper) notFound()
-  return { paper, locale, path: '/research/' + slug, description: paper.abstract[locale] || Object.values(paper.abstract).find(Boolean) }
+  const abstractLocale = paper.abstract[locale] ? locale : Object.keys(paper.abstract).find(key => paper.abstract[key])
+  return { paper, locale, path: '/research/' + slug, description: paper.abstract[abstractLocale], abstractLocale }
 }
 
 export async function generateMetadata({ params }) {
@@ -43,12 +44,12 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function Publication({ params }) {
-  const { paper, locale, path, description } = await publication(params)
+  const { paper, locale, path, description, abstractLocale } = await publication(params)
   const section = { title: researchTitle(locale), path: '/research' }
   const item = {
     '@type': 'ScholarlyArticle', headline: paper.title, inLanguage: paper.lang,
     url: absolute(path, locale), sameAs: paper.url, datePublished: paper.date.replace('/', '-'),
-    abstract: { '@value': description, '@language': locale },
+    abstract: { '@value': description, '@language': abstractLocale },
     isPartOf: { '@type': 'CreativeWork', name: paper.conference },
     author: paper.authors.map(name => ['高 信哲', 'Xinzhe Gao'].includes(name)
       ? { ...person(locale), name } : { '@type': 'Person', name })
@@ -65,7 +66,7 @@ export default async function Publication({ params }) {
           <PageTitle title={paper.title} lang={paper.lang} className="mb-3 text-balance" />
           <p lang={paper.lang}>{paper.authors.join(' · ')}</p>
           <h2 className="mt-8 mb-2">{headings[locale]}</h2>
-          <p className="leading-relaxed">{description}</p>
+          <p lang={abstractLocale} className="leading-relaxed">{description}</p>
           <div className="mt-6 flex flex-wrap gap-5 underline underline-offset-4">
             <a href={paper.url}>{paper.source} ↗</a>
             <a href={SITE.scholar}>Google Scholar ↗</a>

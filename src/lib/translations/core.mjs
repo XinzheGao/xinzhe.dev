@@ -6,7 +6,7 @@ export const policyHash = (locale, glossary, providerVersion) =>
   hash([ENGINE_VERSION, locale, glossary, providerVersion])
 const targets = new Set(['en', 'ja'])
 export const documentKey = (kind, slug) => {
-  if (!['posts', 'pages', 'projects', 'thoughts', 'journey'].includes(kind) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))
+  if (!['posts', 'pages', 'projects', 'thoughts', 'journey', 'research'].includes(kind) || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))
     throw new Error('Invalid translation document key')
   return `${kind}:${slug}`
 }

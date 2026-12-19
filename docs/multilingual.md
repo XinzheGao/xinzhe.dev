@@ -115,7 +115,7 @@ npm run translate:review -- --slug post-1 --locale en --segment title --unlock
 | Secret   | VERCEL_DEPLOY_HOOK           | 当前默认分支的 Vercel Deploy Hook |
 | Variable | TRANSLATION_MODEL            | 账户可用模型 ID                   |
 | Variable | TRANSLATION_BASE_URL         | 可选，留空默认 DeepSeek           |
-| Variable | 五个 NOTION_*_DATA_SOURCE_ID | 与网站相同的 Notion 数据源        |
+| Variable | 六个 NOTION_*_DATA_SOURCE_ID | 与网站相同的 Notion 数据源        |
 | Variable | FIRST_TRANSLATION_SLUG       | 可选，手动单篇任务的默认链接名    |
 
 每次先比较整篇和逐段 hash，无变化不请求模型，也不改写 catalog/jobs/verification。模型客户端按需创建，因此命中缓存不要求实际发起任何模型请求。变化内容逐段 checkpoint，失败保留旧完整译文，下次检查续跑；人工锁定内容进入待复核。
@@ -143,3 +143,9 @@ artifact。
 现在可通过 `/admin/translations`
 查看状态、提交单篇任务、对照修订和锁定译文。专用管理口令、本地 worker 和 GitHub 后端的说明见
 [管理后台说明](translation-admin.md)。
+
+## 学术摘要
+
+GitHub Actions 和网站使用同一个 `NOTION_RESEARCH_DATA_SOURCE_ID`。自动检查只读取已发布且有中文摘要的记录，按语言跳过 Notion 中已有的英文摘要和日文摘要。自动译文沿用 `translations/catalog.json`，不写回 Notion。中文变更后，自动译文重新生成前显示中文。手填译文需自行同步。论文题名、作者、会议、引用信息均不参与翻译。
+
+单篇只读检查可运行 `npm run translate -- --kind research --slug npc-dialogue --dry-run`。
