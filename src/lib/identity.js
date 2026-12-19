@@ -34,7 +34,7 @@ export function person(locale) {
     givenName: locale === 'en' ? 'Xinzhe' : '信哲', familyName: locale === 'en' ? 'Gao' : '高',
     alternateName: ['高信哲', '高 信哲', '信哲', 'Xinzhe Gao', 'Xinzhe', 'XinzheGao', 'Gao Xinzhe', 'コウ シンテツ']
       .filter(name => name !== copy[locale].name),
-    url: absolute('/about', locale), sameAs: [SITE.github],
+    url: absolute('/about', locale), sameAs: [SITE.github, SITE.scholar],
     affiliation: { '@type': 'CollegeOrUniversity', name: '第一工科大学' }
   }
 }
