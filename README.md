@@ -1,18 +1,60 @@
 # xinzhe.dev
 
-一个简洁的个人网站，记录文章、作品、随想与旅程。
+[简体中文](https://xinzhe.dev) · [English](https://xinzhe.dev/en) · [日本語](https://xinzhe.dev/ja) · [关于本站](https://xinzhe.dev/about)
 
-[访问网站](https://xinzhe.dev) · [多语言说明](docs/multilingual.md) · [部署说明](docs/deployment.md)
+## 关于本站
 
-## 特性
+[xinzhe.dev](https://xinzhe.dev) 是高信哲（Xinzhe Gao）的个人网站，收录技术文章、学术成果、个人作品与日常随想。
 
-- **Notion 写作** — 在 Notion 维护正文与栏目介绍，按发布状态展示内容，支持草稿预览。
-- **三种语言** — 简体中文、English、日本語；译文由独立任务生成，支持人工修订与锁定。
-- **主题切换** — 浅色、深色与跟随系统，适配桌面和移动端。
-- **内容呈现** — 支持代码高亮、图片、表格与嵌套列表，自动估算文章阅读时长。
-- **订阅与发现** — RSS、站点地图及多语言 SEO 元数据。
+网站由高信哲开发与维护。后端由高信哲独立设计与实现，涵盖 Notion 内容接入、多语言发布、缓存管理与私信处理。
 
-使用 Next.js 16 App Router、React 19、JavaScript 与 Tailwind CSS 4 构建。
+日常写作和发布都在 Notion 中完成。中文原文更新后，后台任务识别发生变化的内容，生成英文和日文译文。读者打开页面时，网站直接读取已发布的译文，无需等待模型响应。
+
+## 技术架构
+
+| 模块 | 技术选型 | 主要职责 |
+| --- | --- | --- |
+| 页面与路由 | Next.js 16 App Router、React 19 | 服务端渲染、多语言路由与 API |
+| 界面与动效 | Tailwind CSS 4、Framer Motion | 响应式布局、主题切换与页面过渡 |
+| 内容管理 | Notion API | 读取页面、正文块与发布状态 |
+| 自动翻译 | GitHub Actions、DeepSeek | 检测内容变更、生成与更新译文 |
+| 技术写作 | Mermaid、Sugar High | 图表渲染与代码高亮 |
+| 私信 | Notion、Resend | 留言存储与邮件通知 |
+| 部署与域名 | Vercel、Cloudflare | 应用部署与 DNS 解析 |
+
+## 内容如何发布
+
+```mermaid
+flowchart TD
+    N[Notion 中文原文] --> A[GitHub Actions 检测变更]
+    A -->|需要翻译| D[DeepSeek 翻译]
+    D --> T[Git 版本管理的译文目录]
+    N -->|已发布内容| R[Next.js 服务端渲染]
+    T -->|读取目标语言译文| R
+    R --> P[中文、英文与日文页面]
+```
+
+### 内容管理与稳定链接
+
+文章、作品和随想分别使用独立的 Notion 数据库。网站通过记录编号识别内容，因此修改标题或调整文章合集时，已有链接仍然有效。正文由 React 组件直接渲染 Notion 内容块，保留代码、表格与嵌套列表的结构。
+
+### 多语言与人工校订
+
+中文使用默认路径，英文和日文分别使用 `/en` 和 `/ja` 前缀。三种语言共用页面组件。翻译任务通过内容哈希识别变更，支持人工修订与锁定。目标语言的译文尚未发布时，页面显示中文原文并提示读者。
+
+学术页面单独管理论文题名、作者顺序、会议与原文链接。翻译任务仅补充缺失的英文和日文摘要，优先保留作者提供的译文。
+
+### 阅读与发现
+
+网站支持浅色、深色与跟随系统三种主题。技术文章中的 Mermaid 图表进入视口后按需加载，渲染失败时保留源码。读者可通过 RSS 订阅更新，搜索引擎可通过站点地图和多语言元数据发现公开页面。
+
+## 技术文档
+
+- [基于 Next.js 与 Notion 的个人博客设计与实现](https://xinzhe.dev/writing/post-33)
+- [基于 LLM 的多语言内容自动翻译与发布系统设计与实现](https://xinzhe.dev/writing/post-34)
+- [基于 Next.js 的私信系统设计与实现](https://xinzhe.dev/writing/post-19)
+
+[部署说明](docs/deployment.md) · [多语言配置](docs/multilingual.md) · [翻译管理](docs/translation-admin.md) · [更新日志](https://xinzhe.dev/about#changelog)
 
 ## 本地运行
 
@@ -27,7 +69,7 @@ npm run dev
 启动前在 `.env.local` 填写自己的配置，本地访问 [localhost:3000](http://localhost:3000)。
 
 - 创建 Notion 集成，设置 `NOTION_API_TOKEN`，并授予对应数据库的读取权限。
-- 内容分为文章、作品、随想、导航页面、旅程、学术与更新日志七个数据源，在环境变量中配置各库 ID。
+- 内容分为文章、作品、随想、导航页面、关于、旅程、学术与更新日志等数据源，在环境变量中配置各库 ID。
 - 在 `src/lib/site.js` 修改站点名称、头像与社交链接，通过 `NEXT_PUBLIC_SITE_URL` 设置站点地址。
 - 草稿预览与手动刷新缓存需分别配置 `NOTION_PREVIEW_SECRET`、`NEXT_REVALIDATE_SECRET`。
 
@@ -75,14 +117,7 @@ npm run build
 npm start
 ```
 
-## 来源与许可
-
-基于 [Onur Şuyalçınkaya 的 onur.dev](https://github.com/suyalcinkaya/onur.dev) 开发，保留部分上游组件与样式。
-
-原创代码及修改采用 [MIT 许可证](LICENSE.txt)；保留的上游代码与第三方依赖适用各自条款，详见
-[第三方声明](THIRD_PARTY_NOTICES.md)。
-
-### Mermaid 图表
+## Mermaid 图表
 
 在 Notion 中创建代码块，将语言设为 Mermaid，直接粘贴图表定义（不含 Markdown 围栏）。可在图表中使用 `accTitle` 和 `accDescr` 提供无障碍说明。示例：
 
@@ -93,3 +128,11 @@ flowchart LR
 ```
 
 图表进入视口时才会按需加载 Mermaid，并跟随浅色、深色或系统偏好重新绘制。窄屏可在图内横向滚动。展开「查看源码」即可复制原文。渲染失败时自动显示源码。图表以静态 SVG 图片呈现，不执行图内点击回调。
+
+## 致谢
+
+感谢 [Onur Şuyalçınkaya](https://github.com/suyalcinkaya) 的 [onur.dev](https://github.com/suyalcinkaya/onur.dev) 为本站的界面设计提供灵感。
+
+## License
+
+[MIT License](LICENSE.txt) © 2026 Xinzhe Gao · [第三方声明](THIRD_PARTY_NOTICES.md)

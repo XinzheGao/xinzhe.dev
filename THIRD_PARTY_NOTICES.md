@@ -4,12 +4,13 @@
 
 Original author: Onur Şuyalçınkaya  
 Source: https://github.com/suyalcinkaya/onur.dev  
-Base revision: 7bd9331
+Referenced revision: 7bd9331
 
-This project originated from onur.dev and retains some upstream components and
-styles. Xinzhe's original contributions and modifications are licensed under
-MIT; this does not replace the terms applicable to retained upstream material.
-The upstream license notice is reproduced verbatim below.
+The interface design of xinzhe.dev draws inspiration from onur.dev.
+The backend was independently designed and implemented by Xinzhe Gao.
+The MIT license covers Xinzhe Gao's original code and modifications.
+Any retained third-party components and styles remain subject to their
+original terms. The original onur.dev notice is reproduced below.
 
 ```text
 1. Feel free to take inspiration from this code.
