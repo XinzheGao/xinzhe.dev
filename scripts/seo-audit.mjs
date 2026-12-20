@@ -1,3 +1,5 @@
+import { execFile } from 'node:child_process'
+import { promisify } from 'node:util'
 import { appendFile } from 'node:fs/promises'
 import { published, notion, update, select } from './seo-notion.mjs'
 import registry from '../src/lib/writing-routes.json' with { type: 'json' }
@@ -13,17 +15,20 @@ const fail = (path, reason) => {
   const slug = path.match(/\/writing\/([^/?]+)/)?.[1]
   if (slug) affected.add(stableKey(slug))
 }
+const request = promisify(execFile)
 async function read(path) {
   const url = new URL(path, origin)
   if (url.origin !== origin) throw Error('Off-site URL')
   for (let i = 0; i < 3; i++) {
     try {
-      const start = Date.now()
-      const res = await fetch(url, { redirect: 'manual', signal: AbortSignal.timeout(30000),
-        headers: { 'user-agent': 'XinzheSiteCheck/1.0' } })
-      const ms = Date.now() - start
-      if (res.status === 429 || res.status >= 500) throw Error('Temporary failure')
-      return { status: res.status, location: res.headers.get('location'), ms, html: await res.text() }
+      const { stdout, stderr } = await request('curl', [
+        '--silent', '--compressed', '--max-time', '30', '--user-agent', 'XinzheSiteCheck/1.0',
+        '--write-out', '%{stderr}%{http_code}\\n%{time_starttransfer}\\n%{redirect_url}', url.href
+      ], { maxBuffer: 16 * 1024 * 1024 })
+      const [code, seconds, location] = stderr.trim().split('\n')
+      const status = Number(code)
+      if (status === 429 || status >= 500) throw Error('Temporary failure')
+      return { status, location, ms: Math.round(Number(seconds) * 1000), html: stdout }
     } catch {
       if (i === 2) return { status: 0, html: '' }
       await new Promise(resolve => setTimeout(resolve, 2500 * (i + 1)))
@@ -49,7 +54,7 @@ for (const [entry] of xml.html.matchAll(/<url>[\s\S]*?<\/url>/g)) {
   const languages = [...entry.matchAll(/hreflang="([^"]+)"\s+href="([^"]+)"/gi)].map(m => m.slice(1))
   pages.set(url.pathname, languages)
 }
-if (xml.status !== 200 || !pages.has('/') || !pages.has('/writing')) throw Error('Invalid sitemap')
+if (xml.status !== 200 || !pages.has('/') || !pages.has('/writing')) throw Error('Sitemap HTTP ' + xml.status + ', bytes ' + xml.html.length + ', entries ' + pages.size)
 const attr = (tag, name) => tag?.match(new RegExp('\\s' + name + '="([^"]*)"', 'i'))?.[1]
 await pool(pages.keys(), async path => {
   const { status, html, ms } = await read(path)
@@ -109,7 +114,8 @@ await pool([...links].filter(path => !old.has(path)), async path => {
 })
 
 const now = new Date().toISOString()
-const posts = await published()
+const checkOnly = process.argv.includes('--check-only')
+const posts = checkOnly ? [] : await published()
 for (const post of posts) {
   const slug = publicSlug(post.slug)
   if (!pages.has('/writing/' + slug)) fail('/writing/' + slug, '未列入站点地图')
@@ -130,7 +136,8 @@ const details = [...errors].map(([path, issues]) => path + ' ' + issues.join('�
 console.log(summary)
 if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary + '\n\n' + details.map(line => '    ' + line.replace(/[\r\n]/g,' ')).join('\n'))
 const body = [summary, ...details.slice(0, 6)].join('\n').slice(0, 1800)
-await notion('blocks/43c2f6e1-253b-8138-8a8e-e3d2745d0d79/children', {
+for (const line of details.slice(0,12)) console.log('Site check: ' + line.replace(/[\r\n]/g, ' '))
+if (!checkOnly) await notion('blocks/43c2f6e1-253b-8138-8a8e-e3d2745d0d79/children', {
   children: [{ object: 'block', type: 'paragraph', paragraph: { rich_text: [
     { type: 'text', text: { content: body, link: { url: 'https://github.com/XinzheGao/xinzhe.dev/actions/runs/' + process.env.GITHUB_RUN_ID } } }
   ] } }]
