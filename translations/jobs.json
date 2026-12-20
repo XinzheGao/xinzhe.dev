@@ -425,16 +425,20 @@
   },
   "posts:post-34:en": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:24:57.351Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:14:31.107Z",
     "errors": [
       {
         "at": "2026-12-19T19:25:23.919Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-20T22:14:39.836Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "ea49acb12517acf67bd1d142cd44a2ee69c66dda8dfb48747673a05d914345d3",
-    "finishedAt": "2026-12-19T19:25:23.919Z",
+    "finishedAt": "2026-12-20T22:14:39.836Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-34:ja": {
@@ -448,16 +452,20 @@
   },
   "posts:post-33:en": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:30:09.527Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:14:40.321Z",
     "errors": [
       {
         "at": "2026-12-19T19:33:37.064Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-20T22:14:54.593Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "d4f51d5089e2c054c5639d49b0ffc48edfcf3a4e811208010bd78d4e6f4f427e",
-    "finishedAt": "2026-12-19T19:33:37.064Z",
+    "finishedAt": "2026-12-20T22:14:54.593Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-33:ja": {
@@ -471,166 +479,182 @@
   },
   "posts:post-29:en": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:37:33.565Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:14:55.045Z",
     "errors": [
       {
         "at": "2026-12-19T19:37:54.349Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-20T22:15:05.836Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
-    "sourceHash": "8f738d2de17f98f28369d3802bf04c011c9a6b518c6e5709bc0e5f1bebae3766",
-    "finishedAt": "2026-12-19T19:37:54.349Z",
+    "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
+    "finishedAt": "2026-12-20T22:15:05.836Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-29:ja": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:37:54.351Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:05.837Z",
     "errors": [
       {
         "at": "2026-12-19T19:38:10.389Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-20T22:15:23.464Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
-    "sourceHash": "8f738d2de17f98f28369d3802bf04c011c9a6b518c6e5709bc0e5f1bebae3766",
-    "finishedAt": "2026-12-19T19:38:10.389Z",
+    "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
+    "finishedAt": "2026-12-20T22:15:23.464Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-32:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:38:10.792Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:23.879Z",
     "errors": [],
-    "sourceHash": "cb02093b37cca0337110c90cb208ae49801dae8364a9e9028180ae4c178de6e6",
-    "finishedAt": "2026-12-19T19:38:43.176Z",
+    "sourceHash": "c75c953b9ed2aa59878120054023660cf5640e4ead109900ae562930d33ce0a1",
+    "finishedAt": "2026-12-20T22:15:24.148Z",
     "error": null
   },
   "posts:post-32:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:38:43.177Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:24.149Z",
     "errors": [],
-    "sourceHash": "cb02093b37cca0337110c90cb208ae49801dae8364a9e9028180ae4c178de6e6",
-    "finishedAt": "2026-12-19T19:39:29.916Z",
+    "sourceHash": "c75c953b9ed2aa59878120054023660cf5640e4ead109900ae562930d33ce0a1",
+    "finishedAt": "2026-12-20T22:15:24.430Z",
     "error": null
   },
   "posts:post-31:en": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:39:30.388Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:24.829Z",
     "errors": [
       {
         "at": "2026-12-19T19:39:58.212Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-20T22:15:32.636Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
-    "sourceHash": "85d53659f8e68aeb3b50da97a3557560acdcf46078f619cbdf5116ac460e064e",
-    "finishedAt": "2026-12-19T19:39:58.212Z",
+    "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
+    "finishedAt": "2026-12-20T22:15:32.636Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-31:ja": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:39:58.213Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:32.668Z",
     "errors": [
       {
         "at": "2026-12-19T19:40:20.785Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-20T22:15:40.055Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
-    "sourceHash": "85d53659f8e68aeb3b50da97a3557560acdcf46078f619cbdf5116ac460e064e",
-    "finishedAt": "2026-12-19T19:40:20.785Z",
+    "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
+    "finishedAt": "2026-12-20T22:15:40.055Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-30:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:40:21.483Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:40.627Z",
     "errors": [],
-    "sourceHash": "e906f3d92de14f7c85073ff294540e37d947be5052be06950260c5d9dc0e5709",
-    "finishedAt": "2026-12-19T19:40:36.373Z",
+    "sourceHash": "9ee569348ec194a636f7e5f339dc3e94d72cdac470d97f3de1e1e3b9a58ed7fa",
+    "finishedAt": "2026-12-20T22:15:40.920Z",
     "error": null
   },
   "posts:post-30:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:40:36.374Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:40.921Z",
     "errors": [],
-    "sourceHash": "e906f3d92de14f7c85073ff294540e37d947be5052be06950260c5d9dc0e5709",
-    "finishedAt": "2026-12-19T19:40:59.976Z",
+    "sourceHash": "9ee569348ec194a636f7e5f339dc3e94d72cdac470d97f3de1e1e3b9a58ed7fa",
+    "finishedAt": "2026-12-20T22:15:41.243Z",
     "error": null
   },
   "posts:post-25:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:41:00.395Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:41.670Z",
     "errors": [],
-    "sourceHash": "eedfb4f88c422b12fffe7848e58b758934b9ff0b8f1f53a793c426bec2c63a81",
-    "finishedAt": "2026-12-19T19:41:19.218Z",
+    "sourceHash": "23f37831d0693a119097f6fb9cb9a2fc466ebbdd79d463e2d07a08935d7a3551",
+    "finishedAt": "2026-12-20T22:15:41.973Z",
     "error": null
   },
   "posts:post-25:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:41:19.219Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:41.974Z",
     "errors": [],
-    "sourceHash": "eedfb4f88c422b12fffe7848e58b758934b9ff0b8f1f53a793c426bec2c63a81",
-    "finishedAt": "2026-12-19T19:41:42.717Z",
+    "sourceHash": "23f37831d0693a119097f6fb9cb9a2fc466ebbdd79d463e2d07a08935d7a3551",
+    "finishedAt": "2026-12-20T22:15:42.309Z",
     "error": null
   },
   "posts:post-28:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:41:43.088Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:42.774Z",
     "errors": [],
-    "sourceHash": "3df2a3322eadec1a510f96dd6fd1b43732ef441baee2b80ea0a59e23b8552b67",
-    "finishedAt": "2026-12-19T19:42:07.481Z",
+    "sourceHash": "cf3b911f2476133bb405031ad14c58bdeb2c12e08403d83434b377d4739c9fbc",
+    "finishedAt": "2026-12-20T22:15:43.067Z",
     "error": null
   },
   "posts:post-28:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:42:07.483Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:43.069Z",
     "errors": [],
-    "sourceHash": "3df2a3322eadec1a510f96dd6fd1b43732ef441baee2b80ea0a59e23b8552b67",
-    "finishedAt": "2026-12-19T19:42:32.720Z",
+    "sourceHash": "cf3b911f2476133bb405031ad14c58bdeb2c12e08403d83434b377d4739c9fbc",
+    "finishedAt": "2026-12-20T22:15:43.361Z",
     "error": null
   },
   "posts:post-27:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:42:33.116Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:43.765Z",
     "errors": [],
-    "sourceHash": "ce4b0141e6d1c358436744e9de2cdcc39afdee1932d2fbd0ddb851984806bcb0",
-    "finishedAt": "2026-12-19T19:42:49.215Z",
+    "sourceHash": "775f3ede442e906e75d8e714d92a3a07667c08796d2ddbd8fe0d0bad0e828387",
+    "finishedAt": "2026-12-20T22:15:44.148Z",
     "error": null
   },
   "posts:post-27:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:42:49.216Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:44.149Z",
     "errors": [],
-    "sourceHash": "ce4b0141e6d1c358436744e9de2cdcc39afdee1932d2fbd0ddb851984806bcb0",
-    "finishedAt": "2026-12-19T19:43:12.840Z",
+    "sourceHash": "775f3ede442e906e75d8e714d92a3a07667c08796d2ddbd8fe0d0bad0e828387",
+    "finishedAt": "2026-12-20T22:15:44.423Z",
     "error": null
   },
   "posts:post-26:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:43:13.452Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:44.841Z",
     "errors": [],
-    "sourceHash": "07c18d60a99126ed6ba2ba8910a4c15802ecd1dec96df8be65b4109be7c3421e",
-    "finishedAt": "2026-12-19T19:43:38.246Z",
+    "sourceHash": "a3e9e6e7a7ac6d9c21f8593b740a61cee6afd6688f1c85f3ce8208c3be0a1fd1",
+    "finishedAt": "2026-12-20T22:15:45.085Z",
     "error": null
   },
   "posts:post-26:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:43:38.247Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:45.086Z",
     "errors": [],
-    "sourceHash": "07c18d60a99126ed6ba2ba8910a4c15802ecd1dec96df8be65b4109be7c3421e",
-    "finishedAt": "2026-12-19T19:44:04.060Z",
+    "sourceHash": "a3e9e6e7a7ac6d9c21f8593b740a61cee6afd6688f1c85f3ce8208c3be0a1fd1",
+    "finishedAt": "2026-12-20T22:15:45.389Z",
     "error": null
   },
   "posts:post-23:en": {
@@ -689,16 +713,20 @@
   },
   "posts:post-22:en": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:48:24.199Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:47.169Z",
     "errors": [
       {
         "at": "2026-12-19T19:48:39.387Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-20T22:15:56.709Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "b7f4bd359128f7ebf7e55094082f6db56e4c54a33ea5f64d06cd757d1690169c",
-    "finishedAt": "2026-12-19T19:48:39.387Z",
+    "finishedAt": "2026-12-20T22:15:56.709Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-22:ja": {
@@ -738,9 +766,9 @@
     "error": null
   },
   "posts:post-19:ja": {
-    "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-19T19:51:41.072Z",
+    "state": "succeeded",
+    "attempts": 2,
+    "startedAt": "2026-12-20T22:15:58.890Z",
     "errors": [
       {
         "at": "2026-12-19T19:53:24.098Z",
@@ -748,8 +776,8 @@
       }
     ],
     "sourceHash": "a3ba655a57065c225486f533611e42cf71212d28bfe9093650278808bee95602",
-    "finishedAt": "2026-12-19T19:53:24.098Z",
-    "error": "Invalid translation shape or empty text"
+    "finishedAt": "2026-12-20T22:17:32.089Z",
+    "error": null
   },
   "posts:post-17:en": {
     "state": "succeeded",
@@ -1037,6 +1065,196 @@
     "errors": [],
     "sourceHash": "f186d8cf9b1a5b74434d02fc3fcc0e388b5ea8f21ef6f49a6037a9e8ab04da84",
     "finishedAt": "2026-12-20T06:15:52.956Z",
+    "error": null
+  },
+  "posts:post-43:en": {
+    "state": "failed",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:00:15.115Z",
+    "errors": [
+      {
+        "at": "2026-12-20T22:00:39.593Z",
+        "message": "Invalid translation shape or empty text"
+      }
+    ],
+    "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
+    "finishedAt": "2026-12-20T22:00:39.593Z",
+    "error": "Invalid translation shape or empty text"
+  },
+  "posts:post-43:ja": {
+    "state": "failed",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:00:39.597Z",
+    "errors": [
+      {
+        "at": "2026-12-20T22:03:22.295Z",
+        "message": "Invalid translation shape or empty text"
+      }
+    ],
+    "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
+    "finishedAt": "2026-12-20T22:03:22.295Z",
+    "error": "Invalid translation shape or empty text"
+  },
+  "posts:post-40:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:03:23.123Z",
+    "errors": [],
+    "sourceHash": "e39c9497585a13c12f1625d65a6f54769e41d4d557664bd8a6d81858e6442324",
+    "finishedAt": "2026-12-20T22:03:50.440Z",
+    "error": null
+  },
+  "posts:post-40:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:03:50.509Z",
+    "errors": [],
+    "sourceHash": "e39c9497585a13c12f1625d65a6f54769e41d4d557664bd8a6d81858e6442324",
+    "finishedAt": "2026-12-20T22:04:32.841Z",
+    "error": null
+  },
+  "posts:post-41:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:04:33.697Z",
+    "errors": [],
+    "sourceHash": "de920c9005b47f38646e98a40ff4c723cb9b2e921a6efab9c62348f02a0ca3dc",
+    "finishedAt": "2026-12-20T22:05:05.037Z",
+    "error": null
+  },
+  "posts:post-41:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:05:05.039Z",
+    "errors": [],
+    "sourceHash": "de920c9005b47f38646e98a40ff4c723cb9b2e921a6efab9c62348f02a0ca3dc",
+    "finishedAt": "2026-12-20T22:05:46.872Z",
+    "error": null
+  },
+  "posts:post-42:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:05:48.010Z",
+    "errors": [],
+    "sourceHash": "dbae428ae02ffb0e560d51e037104878521491a266c3fb319a490c0d48e612ae",
+    "finishedAt": "2026-12-20T22:06:29.420Z",
+    "error": null
+  },
+  "posts:post-42:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:06:29.421Z",
+    "errors": [],
+    "sourceHash": "dbae428ae02ffb0e560d51e037104878521491a266c3fb319a490c0d48e612ae",
+    "finishedAt": "2026-12-20T22:07:23.339Z",
+    "error": null
+  },
+  "posts:post-39:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:07:24.383Z",
+    "errors": [],
+    "sourceHash": "30a7e810573e7bcbb5e2d562b3c1891b40f77e32a5203937ad1b42cefc7ba67f",
+    "finishedAt": "2026-12-20T22:07:54.944Z",
+    "error": null
+  },
+  "posts:post-39:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:07:54.945Z",
+    "errors": [],
+    "sourceHash": "30a7e810573e7bcbb5e2d562b3c1891b40f77e32a5203937ad1b42cefc7ba67f",
+    "finishedAt": "2026-12-20T22:08:41.157Z",
+    "error": null
+  },
+  "posts:post-37:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:08:41.713Z",
+    "errors": [],
+    "sourceHash": "78b5612525237a2bd2a87ae3c77b72697f98e21070f3048c2b4670fd68721947",
+    "finishedAt": "2026-12-20T22:09:25.236Z",
+    "error": null
+  },
+  "posts:post-37:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:09:25.237Z",
+    "errors": [],
+    "sourceHash": "78b5612525237a2bd2a87ae3c77b72697f98e21070f3048c2b4670fd68721947",
+    "finishedAt": "2026-12-20T22:10:11.626Z",
+    "error": null
+  },
+  "posts:post-38:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:10:12.464Z",
+    "errors": [],
+    "sourceHash": "a6aeff53e5d3e6da0b2600c8440b88637ab409031a46e3019bb8eb1ca614d503",
+    "finishedAt": "2026-12-20T22:10:49.070Z",
+    "error": null
+  },
+  "posts:post-38:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:10:49.072Z",
+    "errors": [],
+    "sourceHash": "a6aeff53e5d3e6da0b2600c8440b88637ab409031a46e3019bb8eb1ca614d503",
+    "finishedAt": "2026-12-20T22:11:38.232Z",
+    "error": null
+  },
+  "posts:post-36:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:11:39.212Z",
+    "errors": [],
+    "sourceHash": "496d61f3d8900dfd13e4dad42c476399624ed06c63353d4c06cd88e3a47b183b",
+    "finishedAt": "2026-12-20T22:12:27.228Z",
+    "error": null
+  },
+  "posts:post-36:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:12:27.230Z",
+    "errors": [],
+    "sourceHash": "496d61f3d8900dfd13e4dad42c476399624ed06c63353d4c06cd88e3a47b183b",
+    "finishedAt": "2026-12-20T22:13:05.328Z",
+    "error": null
+  },
+  "posts:post-35:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:13:06.121Z",
+    "errors": [],
+    "sourceHash": "a501f70ab9b25ab19aa6116b8b006642d783a41cac2521476489ae4eb38a1251",
+    "finishedAt": "2026-12-20T22:13:39.906Z",
+    "error": null
+  },
+  "posts:post-35:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:13:39.907Z",
+    "errors": [],
+    "sourceHash": "a501f70ab9b25ab19aa6116b8b006642d783a41cac2521476489ae4eb38a1251",
+    "finishedAt": "2026-12-20T22:14:30.663Z",
+    "error": null
+  },
+  "changelog:log-2:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:17:40.440Z",
+    "errors": [],
+    "sourceHash": "a374fc0a2f99c93667ac7c59b69804ae320110a1480356d58048997c2d3443a1",
+    "finishedAt": "2026-12-20T22:17:52.276Z",
+    "error": null
+  },
+  "changelog:log-2:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T22:17:52.277Z",
+    "errors": [],
+    "sourceHash": "a374fc0a2f99c93667ac7c59b69804ae320110a1480356d58048997c2d3443a1",
+    "finishedAt": "2026-12-20T22:18:15.575Z",
     "error": null
   }
 }
