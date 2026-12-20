@@ -1005,20 +1005,20 @@
   },
   "about:me:en": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-20T05:22:58.541Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T06:00:52.227Z",
     "errors": [],
-    "sourceHash": "33d6f0c7b7023f1cc21da2ef95680ae98e13af567d4e392b9ec3c6fae365c8e8",
-    "finishedAt": "2026-12-20T05:23:07.001Z",
+    "sourceHash": "14fba9a23b474e552ddfd79df3a94fb8d16d1e345fb2ab1d128790eb3b57ca6a",
+    "finishedAt": "2026-12-20T06:00:58.226Z",
     "error": null
   },
   "about:me:ja": {
     "state": "succeeded",
-    "attempts": 1,
-    "startedAt": "2026-12-20T05:23:07.002Z",
+    "attempts": 2,
+    "startedAt": "2026-12-20T06:00:58.227Z",
     "errors": [],
-    "sourceHash": "33d6f0c7b7023f1cc21da2ef95680ae98e13af567d4e392b9ec3c6fae365c8e8",
-    "finishedAt": "2026-12-20T05:23:20.693Z",
+    "sourceHash": "14fba9a23b474e552ddfd79df3a94fb8d16d1e345fb2ab1d128790eb3b57ca6a",
+    "finishedAt": "2026-12-20T06:01:04.210Z",
     "error": null
   },
   "about:site:en": {

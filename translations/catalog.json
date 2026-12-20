@@ -111499,45 +111499,38 @@
             ],
             "locked": false
           },
-          "block:43c2f6e1-253b-81cd-bb85-d4f98e59fce6": {
-            "hash": "62764353ab48c0e3bc96016dcd33003f6b06269c847a9bd770eed0e0d5fcfec9",
-            "texts": [
-              "Hello 👋 I'm Xinzhe Gao, currently studying at Daiichi Institute of Technology in Japan."
-            ],
-            "locked": false
-          },
           "block:43c2f6e1-253b-81f8-923f-e22a2e124140": {
-            "hash": "91255b478af7dfc1d7cce4b08bdde8b17263a23403b6b53564e180fa765b9705",
+            "hash": "8f395cc3d0c7356e2fa530d16b5e08456027f3e4d11829d00b188c0bfa253ded",
             "texts": [
-              "I like playing Stardew Valley. In the town, I can decide freely what to plant today and where to fish. But when I walk up to familiar villagers, sometimes before I even open my mouth, I already know what they're going to say."
+              "Hello 👋 I'm Xinzhe Gao (高信哲), a developer and AI researcher."
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-816f-8e97-d9f759834eb1": {
-            "hash": "0a5fd80cf7f9ed1b13c05c709a4f525b26f9dec75ae41a111cf2f32b287476bc",
+            "hash": "e291fd9f87afb1b8d1c1e587a48bc9107272b63a7ce4b3733f7f4df91cf58425",
             "texts": [
-              "I've always been curious: if I could chat freely with a character in a game, after a dozen or so rounds of conversation, would he still be the person I first came to know?"
+              "Currently studying at the Daiichi Institute of Technology in Japan, with main research directions in large language models (LLM), agents (AI Agent), personality modeling, and intelligent interaction systems."
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-814d-a2a8-d485c769d0a0": {
-            "hash": "3345602e674d9931ca622575bb60473b7dffa9dabea0860791b9ddcd7a6f879f",
+            "hash": "e7032151560450c8611c347d653caa9fa59ab60fb8f65993e608034b3340eb7b",
             "texts": [
-              "Later, this question became my undergraduate research topic. I used a large language model to have five characters with different personalities sit in the same small tavern and talk about the people they each liked. As I read, I noticed that Rina, who had always been rational, began comforting others. At that moment, I became unsure instead. Had she deviated from her setting, or had she grown familiar with everyone?"
+              "My research focuses on the personality consistency, behavioral performance, and evaluation methods of large language models in multi-turn dialogue. Related research results have been presented at academic conferences of the Information Processing Society of Japan (IPSJ) and the Japan Society for Software Science and Technology (JSSST)."
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-8155-86a6-d9b789b053ed": {
-            "hash": "4d028c70813436ce7b39f189718bec2a1cbfbca7b561571b197e672170d4e81e",
+            "hash": "cfc00ab2187cdddbf66bfff335eb99a874e6b7b0df64423c7ff17e622bfbcff1",
             "texts": [
-              "In addition to researching NPC dialogue and personality, I am also working on AI Agent, trying to have it break a task down into several steps and, when it reaches a point where a human needs to make a decision, stop and ask."
+              "In my spare time, I enjoy exploring new technologies, developing interesting projects, and also enjoy the process of turning research results into practical applications."
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-81c0-ad84-e1faf280694d": {
-            "hash": "1268bbb3a172c75124630b2d3bb90771399b074d6d9dac3f2411fad145206244",
+            "hash": "1eeb2010353b69544ea2f917fc142bb05b1cbf8438cc8c9135e90030a49ee284",
             "texts": [
-              "We travel through time and space every day, and all we can do is try our best to cherish this extraordinary journey."
+              "I have always believed that technology has the power to change the world."
             ],
             "locked": false
           }
@@ -111545,65 +111538,19 @@
         "status": "succeeded",
         "locked": false,
         "published": {
-          "sourceHash": "33d6f0c7b7023f1cc21da2ef95680ae98e13af567d4e392b9ec3c6fae365c8e8",
+          "sourceHash": "14fba9a23b474e552ddfd79df3a94fb8d16d1e345fb2ab1d128790eb3b57ca6a",
           "policy": "e3e9d04be698df8e36999e971e845bba2a83049e7928e3ce9db547a882541a98",
-          "generatedAt": "2026-12-20T05:23:06.739Z",
+          "generatedAt": "2026-12-20T06:00:57.935Z",
           "document": {
             "id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a",
             "slug": "me",
             "title": "About Me",
             "sys": {
-              "publishedAt": "2026-12-20T05:17:00.000Z",
+              "publishedAt": "2026-12-20T05:59:00.000Z",
               "order": 1
             },
             "content": {
               "blocks": [
-                {
-                  "object": "block",
-                  "id": "43c2f6e1-253b-81cd-bb85-d4f98e59fce6",
-                  "parent": {
-                    "type": "page_id",
-                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
-                  },
-                  "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
-                  "created_by": {
-                    "object": "user",
-                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
-                  },
-                  "last_edited_by": {
-                    "object": "user",
-                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
-                  },
-                  "has_children": false,
-                  "in_trash": false,
-                  "type": "paragraph",
-                  "paragraph": {
-                    "rich_text": [
-                      {
-                        "type": "text",
-                        "text": {
-                          "content": "Hello 👋 I'm Xinzhe Gao, currently studying at Daiichi Institute of Technology in Japan.",
-                          "link": null
-                        },
-                        "annotations": {
-                          "bold": false,
-                          "italic": false,
-                          "strikethrough": false,
-                          "underline": false,
-                          "code": false,
-                          "color": "default"
-                        },
-                        "plain_text": "Hello 👋 I'm Xinzhe Gao, currently studying at Daiichi Institute of Technology in Japan.",
-                        "href": null
-                      }
-                    ],
-                    "icon": null,
-                    "color": "default"
-                  },
-                  "archived": false,
-                  "children": []
-                },
                 {
                   "object": "block",
                   "id": "43c2f6e1-253b-81f8-923f-e22a2e124140",
@@ -111612,7 +111559,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -111629,7 +111576,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "I like playing Stardew Valley. In the town, I can decide freely what to plant today and where to fish. But when I walk up to familiar villagers, sometimes before I even open my mouth, I already know what they're going to say.",
+                          "content": "Hello 👋 I'm Xinzhe Gao (高信哲), a developer and AI researcher.",
                           "link": null
                         },
                         "annotations": {
@@ -111640,7 +111587,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "I like playing Stardew Valley. In the town, I can decide freely what to plant today and where to fish. But when I walk up to familiar villagers, sometimes before I even open my mouth, I already know what they're going to say.",
+                        "plain_text": "Hello 👋 I'm Xinzhe Gao (高信哲), a developer and AI researcher.",
                         "href": null
                       }
                     ],
@@ -111658,7 +111605,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -111675,7 +111622,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "I've always been curious: if I could chat freely with a character in a game, after a dozen or so rounds of conversation, would he still be the person I first came to know?",
+                          "content": "Currently studying at the Daiichi Institute of Technology in Japan, with main research directions in large language models (LLM), agents (AI Agent), personality modeling, and intelligent interaction systems.",
                           "link": null
                         },
                         "annotations": {
@@ -111686,7 +111633,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "I've always been curious: if I could chat freely with a character in a game, after a dozen or so rounds of conversation, would he still be the person I first came to know?",
+                        "plain_text": "Currently studying at the Daiichi Institute of Technology in Japan, with main research directions in large language models (LLM), agents (AI Agent), personality modeling, and intelligent interaction systems.",
                         "href": null
                       }
                     ],
@@ -111704,7 +111651,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -111721,7 +111668,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "Later, this question became my undergraduate research topic. I used a large language model to have five characters with different personalities sit in the same small tavern and talk about the people they each liked. As I read, I noticed that Rina, who had always been rational, began comforting others. At that moment, I became unsure instead. Had she deviated from her setting, or had she grown familiar with everyone?",
+                          "content": "My research focuses on the personality consistency, behavioral performance, and evaluation methods of large language models in multi-turn dialogue. Related research results have been presented at academic conferences of the Information Processing Society of Japan (IPSJ) and the Japan Society for Software Science and Technology (JSSST).",
                           "link": null
                         },
                         "annotations": {
@@ -111732,7 +111679,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "Later, this question became my undergraduate research topic. I used a large language model to have five characters with different personalities sit in the same small tavern and talk about the people they each liked. As I read, I noticed that Rina, who had always been rational, began comforting others. At that moment, I became unsure instead. Had she deviated from her setting, or had she grown familiar with everyone?",
+                        "plain_text": "My research focuses on the personality consistency, behavioral performance, and evaluation methods of large language models in multi-turn dialogue. Related research results have been presented at academic conferences of the Information Processing Society of Japan (IPSJ) and the Japan Society for Software Science and Technology (JSSST).",
                         "href": null
                       }
                     ],
@@ -111750,7 +111697,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -111767,7 +111714,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "In addition to researching NPC dialogue and personality, I am also working on AI Agent, trying to have it break a task down into several steps and, when it reaches a point where a human needs to make a decision, stop and ask.",
+                          "content": "In my spare time, I enjoy exploring new technologies, developing interesting projects, and also enjoy the process of turning research results into practical applications.",
                           "link": null
                         },
                         "annotations": {
@@ -111778,7 +111725,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "In addition to researching NPC dialogue and personality, I am also working on AI Agent, trying to have it break a task down into several steps and, when it reaches a point where a human needs to make a decision, stop and ask.",
+                        "plain_text": "In my spare time, I enjoy exploring new technologies, developing interesting projects, and also enjoy the process of turning research results into practical applications.",
                         "href": null
                       }
                     ],
@@ -111796,7 +111743,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -111807,13 +111754,13 @@
                   },
                   "has_children": false,
                   "in_trash": false,
-                  "type": "quote",
-                  "quote": {
+                  "type": "paragraph",
+                  "paragraph": {
                     "rich_text": [
                       {
                         "type": "text",
                         "text": {
-                          "content": "We travel through time and space every day, and all we can do is try our best to cherish this extraordinary journey.",
+                          "content": "I have always believed that technology has the power to change the world.",
                           "link": null
                         },
                         "annotations": {
@@ -111824,10 +111771,11 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "We travel through time and space every day, and all we can do is try our best to cherish this extraordinary journey.",
+                        "plain_text": "I have always believed that technology has the power to change the world.",
                         "href": null
                       }
                     ],
+                    "icon": null,
                     "color": "default"
                   },
                   "archived": false,
@@ -111847,45 +111795,38 @@
             ],
             "locked": false
           },
-          "block:43c2f6e1-253b-81cd-bb85-d4f98e59fce6": {
-            "hash": "c7ccffb48937ceae33a9c3352e56e2c08ff5dba4b54b584f301a7831b0f309d4",
-            "texts": [
-              "こんにちは 👋 高信哲（Xinzhe Gao）と申します。現在、日本第一工科大学に在学しています。"
-            ],
-            "locked": false
-          },
           "block:43c2f6e1-253b-81f8-923f-e22a2e124140": {
-            "hash": "24454d76e4379f49cdc43e15c57ecc50165e26673da35f7eb8c94ca7be1cd208",
+            "hash": "ca4e47bb0a3e1cde8de789cf8abddeb9c340c65f7ce1766b3693e378d2be2efb",
             "texts": [
-              "私は『スターデューバレー』を遊ぶのが好きだ。町の中では、今日何を植えるか、どこへ釣りに行くかを、自由に決められる。でも、よく知った村人の前に立つと、時には口を開く前から、その人が何を言うか分かってしまう。"
+              "こんにちは 👋 私は高信哲（Xinzhe Gao）、開発者兼人工知能研究者です。"
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-816f-8e97-d9f759834eb1": {
-            "hash": "3f815e6be9c278f3595a6f8c64f51dea4aa5febdaff667e8059033be3742535d",
+            "hash": "21643233eb7961b9fedbea0b3bb99625efc4dd923686aaa2671bfb2b5d5af14a",
             "texts": [
-              "ずっと気になっていたのですが、ゲーム内のキャラクターと自由に会話できて、十数ターンほど話した後でも、彼は私が最初に出会ったときのあの人のままでいられるのでしょうか？"
+              "現在、日本第一工科大学に在籍しており、主な研究分野は大規模言語モデル（LLM）、エージェント（AI Agent）、パーソナリティモデリング、およびインテリジェント対話システムです。"
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-814d-a2a8-d485c769d0a0": {
-            "hash": "46760697b00c0ef4eb37d0b161d86699f139b5b557f66852fa685b72874651f0",
+            "hash": "fe8de815ee5240b534855e60c117d38d2c72aa1f6b1307be226534816e7f68a9",
             "texts": [
-              "その後、この問題は私の学部の研究課題になった。私は大規模言語モデルを使って、性格の異なる五人のキャラクターを同じ小さな酒場に座らせ、それぞれが好きな人について語り合わせた。読み進めるうちに、普段は理性的な Rina が他人を慰め始めているのに気づいた。その瞬間、私はかえって確信が持てなくなった。彼女は設定から外れたのか、それともみんなと打ち解けたのか？"
+              "私は、大規模言語モデルが多輪対話において示す人格の一貫性、振る舞い、およびその評価手法に関心があります。関連する研究成果は、日本情報処理学会（IPSJ）および日本ソフトウェア科学会（JSSST）の学術会議で発表したことがあります。"
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-8155-86a6-d9b789b053ed": {
-            "hash": "f1ab9d3191e843b31fafd3964610915e60dd45f408281ab20cd3a3d6132adaa7",
+            "hash": "7012ad8f58159e8b67c5aa3276caaa1ae3dc006e07acd9bb958597a0e8fe7d60",
             "texts": [
-              "NPC の対話と人格の研究の傍ら、AI エージェントの開発もしており、一つの物事をいくつかのステップに分解させ、人が判断する必要がある箇所では、立ち止まって尋ねるように試みています。"
+              "普段は新しい技術を探索したり、面白いプロジェクトを開発したりするのが好きで、研究成果を実際の応用へと変換するプロセスも楽しんでいます。"
             ],
             "locked": false
           },
           "block:43c2f6e1-253b-81c0-ad84-e1faf280694d": {
-            "hash": "73d6068c9fc6d888fdeb9129a701ab7be87ccb749343a8c5e541bd0a8ec19ac0",
+            "hash": "013738174592f0be5926dce0a7b1c1568f79c48c43081616b5a2a372d995ac80",
             "texts": [
-              "私たちは毎日、時空を旅している。そして、私たちにできるのは、この非凡な旅をできる限り大切にすることだけだ。"
+              "私は常に、技術には世界を変える力があると信じています。"
             ],
             "locked": false
           }
@@ -111893,65 +111834,19 @@
         "status": "succeeded",
         "locked": false,
         "published": {
-          "sourceHash": "33d6f0c7b7023f1cc21da2ef95680ae98e13af567d4e392b9ec3c6fae365c8e8",
+          "sourceHash": "14fba9a23b474e552ddfd79df3a94fb8d16d1e345fb2ab1d128790eb3b57ca6a",
           "policy": "10de8c063597994d1de33bafd8368ecd36ecc66cebf585c1b992410ee384e4b1",
-          "generatedAt": "2026-12-20T05:23:20.440Z",
+          "generatedAt": "2026-12-20T06:01:03.948Z",
           "document": {
             "id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a",
             "slug": "me",
             "title": "私について",
             "sys": {
-              "publishedAt": "2026-12-20T05:17:00.000Z",
+              "publishedAt": "2026-12-20T05:59:00.000Z",
               "order": 1
             },
             "content": {
               "blocks": [
-                {
-                  "object": "block",
-                  "id": "43c2f6e1-253b-81cd-bb85-d4f98e59fce6",
-                  "parent": {
-                    "type": "page_id",
-                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
-                  },
-                  "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
-                  "created_by": {
-                    "object": "user",
-                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
-                  },
-                  "last_edited_by": {
-                    "object": "user",
-                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
-                  },
-                  "has_children": false,
-                  "in_trash": false,
-                  "type": "paragraph",
-                  "paragraph": {
-                    "rich_text": [
-                      {
-                        "type": "text",
-                        "text": {
-                          "content": "こんにちは 👋 高信哲（Xinzhe Gao）と申します。現在、日本第一工科大学に在学しています。",
-                          "link": null
-                        },
-                        "annotations": {
-                          "bold": false,
-                          "italic": false,
-                          "strikethrough": false,
-                          "underline": false,
-                          "code": false,
-                          "color": "default"
-                        },
-                        "plain_text": "こんにちは 👋 高信哲（Xinzhe Gao）と申します。現在、日本第一工科大学に在学しています。",
-                        "href": null
-                      }
-                    ],
-                    "icon": null,
-                    "color": "default"
-                  },
-                  "archived": false,
-                  "children": []
-                },
                 {
                   "object": "block",
                   "id": "43c2f6e1-253b-81f8-923f-e22a2e124140",
@@ -111960,7 +111855,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -111977,7 +111872,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "私は『スターデューバレー』を遊ぶのが好きだ。町の中では、今日何を植えるか、どこへ釣りに行くかを、自由に決められる。でも、よく知った村人の前に立つと、時には口を開く前から、その人が何を言うか分かってしまう。",
+                          "content": "こんにちは 👋 私は高信哲（Xinzhe Gao）、開発者兼人工知能研究者です。",
                           "link": null
                         },
                         "annotations": {
@@ -111988,7 +111883,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "私は『スターデューバレー』を遊ぶのが好きだ。町の中では、今日何を植えるか、どこへ釣りに行くかを、自由に決められる。でも、よく知った村人の前に立つと、時には口を開く前から、その人が何を言うか分かってしまう。",
+                        "plain_text": "こんにちは 👋 私は高信哲（Xinzhe Gao）、開発者兼人工知能研究者です。",
                         "href": null
                       }
                     ],
@@ -112006,7 +111901,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -112023,7 +111918,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "ずっと気になっていたのですが、ゲーム内のキャラクターと自由に会話できて、十数ターンほど話した後でも、彼は私が最初に出会ったときのあの人のままでいられるのでしょうか？",
+                          "content": "現在、日本第一工科大学に在籍しており、主な研究分野は大規模言語モデル（LLM）、エージェント（AI Agent）、パーソナリティモデリング、およびインテリジェント対話システムです。",
                           "link": null
                         },
                         "annotations": {
@@ -112034,7 +111929,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "ずっと気になっていたのですが、ゲーム内のキャラクターと自由に会話できて、十数ターンほど話した後でも、彼は私が最初に出会ったときのあの人のままでいられるのでしょうか？",
+                        "plain_text": "現在、日本第一工科大学に在籍しており、主な研究分野は大規模言語モデル（LLM）、エージェント（AI Agent）、パーソナリティモデリング、およびインテリジェント対話システムです。",
                         "href": null
                       }
                     ],
@@ -112052,7 +111947,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -112069,7 +111964,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "その後、この問題は私の学部の研究課題になった。私は大規模言語モデルを使って、性格の異なる五人のキャラクターを同じ小さな酒場に座らせ、それぞれが好きな人について語り合わせた。読み進めるうちに、普段は理性的な Rina が他人を慰め始めているのに気づいた。その瞬間、私はかえって確信が持てなくなった。彼女は設定から外れたのか、それともみんなと打ち解けたのか？",
+                          "content": "私は、大規模言語モデルが多輪対話において示す人格の一貫性、振る舞い、およびその評価手法に関心があります。関連する研究成果は、日本情報処理学会（IPSJ）および日本ソフトウェア科学会（JSSST）の学術会議で発表したことがあります。",
                           "link": null
                         },
                         "annotations": {
@@ -112080,7 +111975,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "その後、この問題は私の学部の研究課題になった。私は大規模言語モデルを使って、性格の異なる五人のキャラクターを同じ小さな酒場に座らせ、それぞれが好きな人について語り合わせた。読み進めるうちに、普段は理性的な Rina が他人を慰め始めているのに気づいた。その瞬間、私はかえって確信が持てなくなった。彼女は設定から外れたのか、それともみんなと打ち解けたのか？",
+                        "plain_text": "私は、大規模言語モデルが多輪対話において示す人格の一貫性、振る舞い、およびその評価手法に関心があります。関連する研究成果は、日本情報処理学会（IPSJ）および日本ソフトウェア科学会（JSSST）の学術会議で発表したことがあります。",
                         "href": null
                       }
                     ],
@@ -112098,7 +111993,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -112115,7 +112010,7 @@
                       {
                         "type": "text",
                         "text": {
-                          "content": "NPC の対話と人格の研究の傍ら、AI エージェントの開発もしており、一つの物事をいくつかのステップに分解させ、人が判断する必要がある箇所では、立ち止まって尋ねるように試みています。",
+                          "content": "普段は新しい技術を探索したり、面白いプロジェクトを開発したりするのが好きで、研究成果を実際の応用へと変換するプロセスも楽しんでいます。",
                           "link": null
                         },
                         "annotations": {
@@ -112126,7 +112021,7 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "NPC の対話と人格の研究の傍ら、AI エージェントの開発もしており、一つの物事をいくつかのステップに分解させ、人が判断する必要がある箇所では、立ち止まって尋ねるように試みています。",
+                        "plain_text": "普段は新しい技術を探索したり、面白いプロジェクトを開発したりするのが好きで、研究成果を実際の応用へと変換するプロセスも楽しんでいます。",
                         "href": null
                       }
                     ],
@@ -112144,7 +112039,7 @@
                     "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
                   },
                   "created_time": "2026-12-20T05:17:00.000Z",
-                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:59:00.000Z",
                   "created_by": {
                     "object": "user",
                     "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
@@ -112155,13 +112050,13 @@
                   },
                   "has_children": false,
                   "in_trash": false,
-                  "type": "quote",
-                  "quote": {
+                  "type": "paragraph",
+                  "paragraph": {
                     "rich_text": [
                       {
                         "type": "text",
                         "text": {
-                          "content": "私たちは毎日、時空を旅している。そして、私たちにできるのは、この非凡な旅をできる限り大切にすることだけだ。",
+                          "content": "私は常に、技術には世界を変える力があると信じています。",
                           "link": null
                         },
                         "annotations": {
@@ -112172,10 +112067,11 @@
                           "code": false,
                           "color": "default"
                         },
-                        "plain_text": "私たちは毎日、時空を旅している。そして、私たちにできるのは、この非凡な旅をできる限り大切にすることだけだ。",
+                        "plain_text": "私は常に、技術には世界を変える力があると信じています。",
                         "href": null
                       }
                     ],
+                    "icon": null,
                     "color": "default"
                   },
                   "archived": false,
