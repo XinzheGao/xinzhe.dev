@@ -1,5 +1,6 @@
 'use client'
 
+import { MermaidDiagram } from '@/components/mermaid-diagram'
 import { usePreferences } from '@/components/preferences'
 
 import { useEffect, useState, useRef } from 'react'
@@ -9,6 +10,13 @@ import { LazyMotion, domAnimation, m } from 'framer-motion'
 import { Button } from '@/components/ui/button.jsx'
 
 export function CodeBlock({ title, code }) {
+  const source = <SourceBlock title={title} code={code} />
+  return title?.trim().toLowerCase() === 'mermaid'
+    ? <MermaidDiagram key={code} code={code}>{source}</MermaidDiagram>
+    : source
+}
+
+function SourceBlock({ title, code }) {
   const { t } = usePreferences()
   const codeRef = useRef(null)
   const [copied, setCopied] = useState(false)
