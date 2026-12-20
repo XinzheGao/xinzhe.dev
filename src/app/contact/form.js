@@ -36,7 +36,7 @@ export default function ContactForm({ labels: t }) {
     <form method="post" action="/api/contact" onSubmit={submit} onChange={() => { id.current = null }}>
       <fieldset disabled={pending} className="grid min-w-0 gap-5 text-sm font-medium">
         <input hidden name="website" autoComplete="off" tabIndex={-1} />
-        <label>{t.name}<input className={field} name="name" autoComplete="nickname" maxLength={80} required /></label>
+        <label>{t.name}<input className={field} name="name" autoComplete="name" maxLength={80} required /></label>
         <label>{t.email}<input className={field} name="email" type="email" autoComplete="email" maxLength={254} required /></label>
         <label>
           <span className="flex justify-between">{t.body}<span className="text-xs font-normal text-zinc-500 tabular-nums dark:text-zinc-400">{count} / 3000</span></span>
