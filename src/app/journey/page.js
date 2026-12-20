@@ -28,7 +28,14 @@ export default async function Journey() {
       <FloatingHeader backHref="/" scrollTitle={<Text id="journey" />} />
       <div className="content-wrapper">
         <div className="content">
-          <PageTitle title={<Text id="journey" />} />
+          <PageTitle
+            title={<Text id="journey" />}
+            subtitle={
+              <p className="mt-3 text-sm leading-6 text-gray-500 dark:text-zinc-400">
+                <Text id="journeyIntro" />
+              </p>
+            }
+          />
           <TranslationNotice missing={allLogbook.some((group) => group.logs.some((log) => log.translationMissing))} />
           {allLogbook.length === 0 && (
             <p className="text-gray-500 dark:text-zinc-400">
