@@ -59,7 +59,7 @@ export default async function About() {
               <section className={styles.module} key={slug} lang={contentLocale} aria-labelledby={anchor}>
                 <h1 id={anchor} className="mb-4 scroll-mt-20">{title}</h1>
                 <div className={styles.body}>
-                  <NotionContent content={sectionBody(content)} />
+                  <NotionContent content={sectionBody(content)} linkHeadings={false} />
                 </div>
                 {slug === 'me' && (
                   <Link href="/contact" className={styles.contact}><Text id="contactMe" /></Link>

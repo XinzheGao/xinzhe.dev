@@ -24,7 +24,7 @@ export function Changelog({ initial, loadAction }) {
 
   return (
     <section aria-labelledby="changelog">
-      <h2 id="changelog" className="mb-2 mt-6 scroll-mt-20"><a href="#changelog">{t('changelog')}</a></h2>
+      <h2 id="changelog" className="mb-2 mt-6 scroll-mt-20">{t('changelog')}</h2>
       {items.map(({ slug, title, date, contentLocale, body }) => {
         const expanded = open === slug
         return (

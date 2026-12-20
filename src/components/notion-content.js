@@ -32,10 +32,10 @@ function Text({ items = [] }) {
   })
 }
 
-function Block({ block }) {
+function Block({ block, linkHeadings = true }) {
   const value = block[block.type] || {}
   const body = <Text items={value.rich_text} />
-  const children = <Blocks blocks={block.children} />
+  const children = <Blocks blocks={block.children} linkHeadings={linkHeadings} />
   switch (block.type) {
     case 'paragraph':
       return <div className="notion-paragraph mb-4 whitespace-pre-wrap leading-slacker">{body}{children}</div>
@@ -43,7 +43,15 @@ function Block({ block }) {
     case 'heading_2':
     case 'heading_3': {
       const Heading = { heading_1: 'h2', heading_2: 'h2', heading_3: 'h3' }[block.type]
-      return <Fragment><Heading id={`notion-${block.id}`} className="mb-2 mt-6"><a href={`#notion-${block.id}`}>{body}</a></Heading>{children}</Fragment>
+      const id = `notion-${block.id}`
+      return (
+        <Fragment>
+          <Heading id={id} className="mb-2 mt-6">
+            {linkHeadings ? <a href={`#${id}`}>{body}</a> : body}
+          </Heading>
+          {children}
+        </Fragment>
+      )
     }
     case 'bulleted_list_item':
     case 'numbered_list_item':
@@ -94,7 +102,7 @@ function Block({ block }) {
   }
 }
 
-function Blocks({ blocks = [] }) {
+function Blocks({ blocks = [], linkHeadings }) {
   const result = []
   for (let index = 0; index < blocks.length; index++) {
     const block = blocks[index]
@@ -102,14 +110,14 @@ function Blocks({ blocks = [] }) {
       const group = [block]
       while (blocks[index + 1]?.type === block.type) group.push(blocks[++index])
       const List = block.type === 'bulleted_list_item' ? 'ul' : 'ol'
-      result.push(<List key={block.id} className={`mb-4 space-y-1 pl-6 ${List === 'ul' ? 'list-disc' : 'list-decimal'}`}>{group.map((item) => <Block key={item.id} block={item} />)}</List>)
+      result.push(<List key={block.id} className={`mb-4 space-y-1 pl-6 ${List === 'ul' ? 'list-disc' : 'list-decimal'}`}>{group.map((item) => <Block key={item.id} block={item} linkHeadings={linkHeadings} />)}</List>)
     } else {
-      result.push(<Block key={block.id} block={block} />)
+      result.push(<Block key={block.id} block={block} linkHeadings={linkHeadings} />)
     }
   }
   return result
 }
 
-export function NotionContent({ content }) {
-  return <Blocks blocks={content?.blocks} />
+export function NotionContent({ content, linkHeadings = true }) {
+  return <Blocks blocks={content?.blocks} linkHeadings={linkHeadings} />
 }
