@@ -111488,6 +111488,704 @@
           }
         }
       }
+    },
+    "about:me": {
+      "en": {
+        "segments": {
+          "title": {
+            "hash": "ecf87ec292b3a7f5b03079a4a3216772535d4ee16171438457e84aa56b043d96",
+            "texts": [
+              "About Me"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81cd-bb85-d4f98e59fce6": {
+            "hash": "62764353ab48c0e3bc96016dcd33003f6b06269c847a9bd770eed0e0d5fcfec9",
+            "texts": [
+              "Hello 👋 I'm Xinzhe Gao, currently studying at Daiichi Institute of Technology in Japan."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f8-923f-e22a2e124140": {
+            "hash": "91255b478af7dfc1d7cce4b08bdde8b17263a23403b6b53564e180fa765b9705",
+            "texts": [
+              "I like playing Stardew Valley. In the town, I can decide freely what to plant today and where to fish. But when I walk up to familiar villagers, sometimes before I even open my mouth, I already know what they're going to say."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-816f-8e97-d9f759834eb1": {
+            "hash": "0a5fd80cf7f9ed1b13c05c709a4f525b26f9dec75ae41a111cf2f32b287476bc",
+            "texts": [
+              "I've always been curious: if I could chat freely with a character in a game, after a dozen or so rounds of conversation, would he still be the person I first came to know?"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-814d-a2a8-d485c769d0a0": {
+            "hash": "3345602e674d9931ca622575bb60473b7dffa9dabea0860791b9ddcd7a6f879f",
+            "texts": [
+              "Later, this question became my undergraduate research topic. I used a large language model to have five characters with different personalities sit in the same small tavern and talk about the people they each liked. As I read, I noticed that Rina, who had always been rational, began comforting others. At that moment, I became unsure instead. Had she deviated from her setting, or had she grown familiar with everyone?"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8155-86a6-d9b789b053ed": {
+            "hash": "4d028c70813436ce7b39f189718bec2a1cbfbca7b561571b197e672170d4e81e",
+            "texts": [
+              "In addition to researching NPC dialogue and personality, I am also working on AI Agent, trying to have it break a task down into several steps and, when it reaches a point where a human needs to make a decision, stop and ask."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81c0-ad84-e1faf280694d": {
+            "hash": "1268bbb3a172c75124630b2d3bb90771399b074d6d9dac3f2411fad145206244",
+            "texts": [
+              "We travel through time and space every day, and all we can do is try our best to cherish this extraordinary journey."
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "33d6f0c7b7023f1cc21da2ef95680ae98e13af567d4e392b9ec3c6fae365c8e8",
+          "policy": "e3e9d04be698df8e36999e971e845bba2a83049e7928e3ce9db547a882541a98",
+          "generatedAt": "2026-12-20T05:23:06.739Z",
+          "document": {
+            "id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a",
+            "slug": "me",
+            "title": "About Me",
+            "sys": {
+              "publishedAt": "2026-12-20T05:17:00.000Z",
+              "order": 1
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81cd-bb85-d4f98e59fce6",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Hello 👋 I'm Xinzhe Gao, currently studying at Daiichi Institute of Technology in Japan.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Hello 👋 I'm Xinzhe Gao, currently studying at Daiichi Institute of Technology in Japan.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81f8-923f-e22a2e124140",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "I like playing Stardew Valley. In the town, I can decide freely what to plant today and where to fish. But when I walk up to familiar villagers, sometimes before I even open my mouth, I already know what they're going to say.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "I like playing Stardew Valley. In the town, I can decide freely what to plant today and where to fish. But when I walk up to familiar villagers, sometimes before I even open my mouth, I already know what they're going to say.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-816f-8e97-d9f759834eb1",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "I've always been curious: if I could chat freely with a character in a game, after a dozen or so rounds of conversation, would he still be the person I first came to know?",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "I've always been curious: if I could chat freely with a character in a game, after a dozen or so rounds of conversation, would he still be the person I first came to know?",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-814d-a2a8-d485c769d0a0",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Later, this question became my undergraduate research topic. I used a large language model to have five characters with different personalities sit in the same small tavern and talk about the people they each liked. As I read, I noticed that Rina, who had always been rational, began comforting others. At that moment, I became unsure instead. Had she deviated from her setting, or had she grown familiar with everyone?",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Later, this question became my undergraduate research topic. I used a large language model to have five characters with different personalities sit in the same small tavern and talk about the people they each liked. As I read, I noticed that Rina, who had always been rational, began comforting others. At that moment, I became unsure instead. Had she deviated from her setting, or had she grown familiar with everyone?",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8155-86a6-d9b789b053ed",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "In addition to researching NPC dialogue and personality, I am also working on AI Agent, trying to have it break a task down into several steps and, when it reaches a point where a human needs to make a decision, stop and ask.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "In addition to researching NPC dialogue and personality, I am also working on AI Agent, trying to have it break a task down into several steps and, when it reaches a point where a human needs to make a decision, stop and ask.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81c0-ad84-e1faf280694d",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "quote",
+                  "quote": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "We travel through time and space every day, and all we can do is try our best to cherish this extraordinary journey.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "We travel through time and space every day, and all we can do is try our best to cherish this extraordinary journey.",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
+          }
+        }
+      },
+      "ja": {
+        "segments": {
+          "title": {
+            "hash": "23d479dcaaa9be31811dd4ca37da16cc6ff36a9dd16de38d144c4e4676680f6c",
+            "texts": [
+              "私について"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81cd-bb85-d4f98e59fce6": {
+            "hash": "c7ccffb48937ceae33a9c3352e56e2c08ff5dba4b54b584f301a7831b0f309d4",
+            "texts": [
+              "こんにちは 👋 高信哲（Xinzhe Gao）と申します。現在、日本第一工科大学に在学しています。"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f8-923f-e22a2e124140": {
+            "hash": "24454d76e4379f49cdc43e15c57ecc50165e26673da35f7eb8c94ca7be1cd208",
+            "texts": [
+              "私は『スターデューバレー』を遊ぶのが好きだ。町の中では、今日何を植えるか、どこへ釣りに行くかを、自由に決められる。でも、よく知った村人の前に立つと、時には口を開く前から、その人が何を言うか分かってしまう。"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-816f-8e97-d9f759834eb1": {
+            "hash": "3f815e6be9c278f3595a6f8c64f51dea4aa5febdaff667e8059033be3742535d",
+            "texts": [
+              "ずっと気になっていたのですが、ゲーム内のキャラクターと自由に会話できて、十数ターンほど話した後でも、彼は私が最初に出会ったときのあの人のままでいられるのでしょうか？"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-814d-a2a8-d485c769d0a0": {
+            "hash": "46760697b00c0ef4eb37d0b161d86699f139b5b557f66852fa685b72874651f0",
+            "texts": [
+              "その後、この問題は私の学部の研究課題になった。私は大規模言語モデルを使って、性格の異なる五人のキャラクターを同じ小さな酒場に座らせ、それぞれが好きな人について語り合わせた。読み進めるうちに、普段は理性的な Rina が他人を慰め始めているのに気づいた。その瞬間、私はかえって確信が持てなくなった。彼女は設定から外れたのか、それともみんなと打ち解けたのか？"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8155-86a6-d9b789b053ed": {
+            "hash": "f1ab9d3191e843b31fafd3964610915e60dd45f408281ab20cd3a3d6132adaa7",
+            "texts": [
+              "NPC の対話と人格の研究の傍ら、AI エージェントの開発もしており、一つの物事をいくつかのステップに分解させ、人が判断する必要がある箇所では、立ち止まって尋ねるように試みています。"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81c0-ad84-e1faf280694d": {
+            "hash": "73d6068c9fc6d888fdeb9129a701ab7be87ccb749343a8c5e541bd0a8ec19ac0",
+            "texts": [
+              "私たちは毎日、時空を旅している。そして、私たちにできるのは、この非凡な旅をできる限り大切にすることだけだ。"
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "33d6f0c7b7023f1cc21da2ef95680ae98e13af567d4e392b9ec3c6fae365c8e8",
+          "policy": "10de8c063597994d1de33bafd8368ecd36ecc66cebf585c1b992410ee384e4b1",
+          "generatedAt": "2026-12-20T05:23:20.440Z",
+          "document": {
+            "id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a",
+            "slug": "me",
+            "title": "私について",
+            "sys": {
+              "publishedAt": "2026-12-20T05:17:00.000Z",
+              "order": 1
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81cd-bb85-d4f98e59fce6",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "こんにちは 👋 高信哲（Xinzhe Gao）と申します。現在、日本第一工科大学に在学しています。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "こんにちは 👋 高信哲（Xinzhe Gao）と申します。現在、日本第一工科大学に在学しています。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81f8-923f-e22a2e124140",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "私は『スターデューバレー』を遊ぶのが好きだ。町の中では、今日何を植えるか、どこへ釣りに行くかを、自由に決められる。でも、よく知った村人の前に立つと、時には口を開く前から、その人が何を言うか分かってしまう。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "私は『スターデューバレー』を遊ぶのが好きだ。町の中では、今日何を植えるか、どこへ釣りに行くかを、自由に決められる。でも、よく知った村人の前に立つと、時には口を開く前から、その人が何を言うか分かってしまう。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-816f-8e97-d9f759834eb1",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "ずっと気になっていたのですが、ゲーム内のキャラクターと自由に会話できて、十数ターンほど話した後でも、彼は私が最初に出会ったときのあの人のままでいられるのでしょうか？",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "ずっと気になっていたのですが、ゲーム内のキャラクターと自由に会話できて、十数ターンほど話した後でも、彼は私が最初に出会ったときのあの人のままでいられるのでしょうか？",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-814d-a2a8-d485c769d0a0",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "その後、この問題は私の学部の研究課題になった。私は大規模言語モデルを使って、性格の異なる五人のキャラクターを同じ小さな酒場に座らせ、それぞれが好きな人について語り合わせた。読み進めるうちに、普段は理性的な Rina が他人を慰め始めているのに気づいた。その瞬間、私はかえって確信が持てなくなった。彼女は設定から外れたのか、それともみんなと打ち解けたのか？",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "その後、この問題は私の学部の研究課題になった。私は大規模言語モデルを使って、性格の異なる五人のキャラクターを同じ小さな酒場に座らせ、それぞれが好きな人について語り合わせた。読み進めるうちに、普段は理性的な Rina が他人を慰め始めているのに気づいた。その瞬間、私はかえって確信が持てなくなった。彼女は設定から外れたのか、それともみんなと打ち解けたのか？",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8155-86a6-d9b789b053ed",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "NPC の対話と人格の研究の傍ら、AI エージェントの開発もしており、一つの物事をいくつかのステップに分解させ、人が判断する必要がある箇所では、立ち止まって尋ねるように試みています。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "NPC の対話と人格の研究の傍ら、AI エージェントの開発もしており、一つの物事をいくつかのステップに分解させ、人が判断する必要がある箇所では、立ち止まって尋ねるように試みています。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81c0-ad84-e1faf280694d",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81b4-a2b4-ff6db8045d6a"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "quote",
+                  "quote": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "私たちは毎日、時空を旅している。そして、私たちにできるのは、この非凡な旅をできる限り大切にすることだけだ。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "私たちは毎日、時空を旅している。そして、私たちにできるのは、この非凡な旅をできる限り大切にすることだけだ。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }
