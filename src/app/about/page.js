@@ -2,28 +2,42 @@ import { Suspense } from 'react'
 import { Changelog } from './changelog'
 import { metadata as buildMetadata, introduction } from '@/lib/identity'
 import { IdentityData } from '@/components/identity-data'
-import { SITE } from '@/lib/site'
-import { Link } from '@/components/link'
+import Link from '@/components/locale-link'
+import styles from './about.module.css'
 import { TranslationNotice, Text } from '@/components/preferences'
 import { ScrollArea } from '@/components/scroll-area'
 import { FloatingHeader } from '@/components/floating-header'
-import { PageTitle } from '@/components/page-title'
 import { NotionContent } from '@/components/notion-content'
 import { getChangelog, getAboutSections, getPageSeo } from '@/lib/content'
 
-// Notion stores absolute URLs. Route our own article links through the locale-aware Link.
+// Notion auto-links the bare domain. Older translations may still contain vendor links.
 function sectionBody(content) {
-  return { blocks: content.blocks.map(block => {
+  const plain = item => ({
+    ...item, href: null, ...(item.text && { text: { ...item.text, link: null } })
+  })
+  const blocks = content.blocks.map(block => {
     const value = block[block.type]
+    if (block.type === 'table') {
+      return {
+        ...block,
+        children: (block.children || []).map(row => ({
+          ...row,
+          table_row: { ...row.table_row, cells: row.table_row.cells.map(cell => cell.map(plain)) }
+        }))
+      }
+    }
     if (!value?.rich_text) return block
     const rich_text = value.rich_text.map(item => {
       const url = item.href || item.text?.link?.url
+      if (/^https?:\/\/(www\.)?xinzhe\.dev\/?$/i.test(url)) return plain(item)
       return url?.startsWith('https://xinzhe.dev/writing/')
         ? { ...item, href: url.slice('https://xinzhe.dev'.length) }
         : item
     })
+    if (block.type === 'heading_3') return { ...block, type: 'heading_2', heading_2: { ...value, rich_text } }
     return { ...block, [block.type]: { ...value, rich_text } }
-  }) }
+  })
+  return { blocks }
 }
 
 export default async function About() {
@@ -32,10 +46,9 @@ export default async function About() {
   return (
     <ScrollArea className="flex flex-col" hasScrollTitle>
       <IdentityData path="/about" title="高信哲 · Xinzhe Gao" />
-      <FloatingHeader backHref="/" scrollTitle={<Text id="about" />} />
+      <FloatingHeader backHref="/" />
       <div className="content-wrapper">
-        <div className="content">
-          <PageTitle title={<Text id="about" />} />
+        <div className={`content ${styles.about}`}>
           <TranslationNotice missing={sections.some(section => section.translationMissing)} />
           {sections.map(({ slug, title, contentLocale, content }) => {
             if (slug === 'about') return (
@@ -43,17 +56,13 @@ export default async function About() {
             )
             const anchor = 'about-' + slug
             return (
-              <section key={slug} lang={contentLocale} aria-labelledby={anchor}>
-                <h2 id={anchor} className="mb-2 mt-6 scroll-mt-20"><a href={'#' + anchor}>{title}</a></h2>
-                <div className="[&_th]:border-0 [&_td]:border-0 [&_th]:pl-0 [&_td]:pr-0 [&_th]:w-1/3 [&_th]:font-normal [&_th]:text-gray-500 dark:[&_th]:text-zinc-400 [&_td]:break-words [&_table]:table-fixed">
+              <section className={styles.module} key={slug} lang={contentLocale} aria-labelledby={anchor}>
+                <h1 id={anchor} className="mb-4 scroll-mt-20">{title}</h1>
+                <div className={styles.body}>
                   <NotionContent content={sectionBody(content)} />
                 </div>
                 {slug === 'me' && (
-                  <p className="mb-6 flex flex-wrap gap-x-5 gap-y-2 text-sm">
-                    <Link href={SITE.github}>GitHub</Link>
-                    <Link href={SITE.scholar}>Google Scholar</Link>
-                    <Link href="/contact"><Text id="contactMe" /> →</Link>
-                  </p>
+                  <Link href="/contact" className={styles.contact}><Text id="contactMe" /></Link>
                 )}
               </section>
             )
