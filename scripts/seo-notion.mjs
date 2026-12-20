@@ -16,9 +16,6 @@ export async function notion(path, body, method = 'POST') {
   }
   throw Error('Notion rate limit')
 }
-export const rich = content => ({ rich_text: content ? [{ type: 'text', text: { content } }] : [] })
-export const select = name => ({ select: { name } })
-export const update = (id, properties) => notion('pages/' + id, { properties }, 'PATCH')
 export async function published() {
   const posts = []
   let cursor
@@ -30,9 +27,7 @@ export async function published() {
       const post = mapPost(page)
       if (!post) continue
       const p = page.properties
-      posts.push({ ...post, requested: plainText(p.Slug.rich_text).trim(),
-        history: plainText(p['历史 Slug'].rich_text), method: p['Slug 生成方式'].select?.name,
-        status: p['SEO 检查'].select?.name, edited: page.last_edited_time })
+      posts.push({ ...post, requested: plainText(p.Slug.rich_text).trim(), edited: page.last_edited_time })
     }
     cursor = data.next_cursor
   } while (cursor)

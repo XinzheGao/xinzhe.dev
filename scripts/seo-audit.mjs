@@ -1,7 +1,7 @@
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 import { appendFile } from 'node:fs/promises'
-import { published, notion, update, select } from './seo-notion.mjs'
+import { published } from './seo-notion.mjs'
 import registry from '../src/lib/writing-routes.json' with { type: 'json' }
 import { stableKey, publicSlug } from '../src/lib/writing-routes.mjs'
 
@@ -120,13 +120,8 @@ for (const post of posts) {
   const slug = publicSlug(post.slug)
   if (!pages.has('/writing/' + slug)) fail('/writing/' + slug, '未列入站点地图')
   if (post.requested && post.requested !== slug) fail('/writing/' + slug, '地址待核对')
-  const status = affected.has(post.slug) ? '异常' : !post.requested ? '警告' : '正常'
-  // Daily timestamp writes invalidate the Notion body cache. Persist transitions only.
-  if (post.status !== status) {
-    try {
-      await update(post.id, { 'SEO 检查': select(status), 'SEO 检查时间': { date: { start: now } } })
-    } catch { fail('/writing/' + slug, '检查状态写入失败') }
-  }
+  const status = affected.has(post.slug) ? '异常' : !registry[post.slug] ? '警告' : '正常'
+  console.log('SEO_ROW ' + JSON.stringify({ key: post.slug, slug, status }))
 }
 times.sort((a,b) => a-b)
 const p = q => times[Math.floor(times.length * q)] ?? '—'
@@ -135,11 +130,5 @@ const summary = now.slice(0,16).replace('T',' ') + ' UTC · ' + pages.size + ' �
 const details = [...errors].map(([path, issues]) => path + ' ' + issues.join('、'))
 console.log(summary)
 if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary + '\n\n' + details.map(line => '    ' + line.replace(/[\r\n]/g,' ')).join('\n'))
-const body = [summary, ...details.slice(0, 6)].join('\n').slice(0, 1800)
-for (const line of details.slice(0,12)) console.log('Site check: ' + line.replace(/[\r\n]/g, ' '))
-if (!checkOnly) await notion('blocks/43c2f6e1-253b-8138-8a8e-e3d2745d0d79/children', {
-  children: [{ object: 'block', type: 'paragraph', paragraph: { rich_text: [
-    { type: 'text', text: { content: body, link: { url: 'https://github.com/XinzheGao/xinzhe.dev/actions/runs/' + process.env.GITHUB_RUN_ID } } }
-  ] } }]
-}, 'PATCH')
+for (const line of details) console.log('Site check: ' + line.replace(/[\r\n]/g, ' '))
 if (errors.size) process.exitCode = 1

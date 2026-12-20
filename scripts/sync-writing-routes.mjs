@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { assignAddress, routeIndex, validAddress } from '../src/lib/writing-routes.mjs'
-import { published, notion, update, select, rich } from './seo-notion.mjs'
+import { published, notion } from './seo-notion.mjs'
 
 const path = 'src/lib/writing-routes.json'
 const routes = JSON.parse(await readFile(path, 'utf8'))
@@ -34,25 +34,20 @@ for (const post of posts.sort((a,b) => Number(!!b.requested) - Number(!!a.reques
   if (!/^post-\d+$/.test(key)) throw Error('Unexpected Notion formula')
   const old = routes[key]
   const slug = post.requested || old?.slug || await generate(post)
-  const history = [key, ...(old?.history || []), ...(old && old.slug !== slug ? [old.slug] : [])].join(', ')
-  if (old && old.slug === post.requested && post.history === history && post.method) continue
+  if (old && old.slug === slug) continue
   const current = await notion('pages/' + post.id, undefined, 'GET')
   if (current.last_edited_time !== post.edited || !mapStillPublished(current)) continue
   if (!slug) {
-    if (post.method !== '编号回退') await update(post.id, { 'Slug 生成方式': select('编号回退') })
     console.warn(key + ': model unavailable, retaining stable URL')
     continue
   }
   const next = structuredClone(routes)
   try { assignAddress(next, key, slug) } catch {
-    if (post.status !== '异常') await update(post.id, { 'SEO 检查': select('异常'), 'SEO 检查时间': {date:{start:new Date().toISOString()}} })
     console.warn(key + ': invalid or reserved slug; address unchanged')
     continue
   }
-  const method = !post.requested ? (old ? post.method || '历史迁移' : '自动生成')
-    : post.history === history && post.method && post.method !== '编号回退' ? post.method : '手动指定'
-  await update(post.id, { ...(!post.requested && { Slug: rich(slug) }), '历史 Slug': rich(history), 'Slug 生成方式': select(method) })
-  routes[key] = next[key]
+  // GitHub's Notion integration is read-only. The daily sync mirrors deployed values.
+  routes[key] = { ...next[key], method: post.requested ? '手动指定' : '自动生成' }
 }
 function mapStillPublished(page) {
   return !page.archived && !page.in_trash && page.properties['状态'].status?.name === '已发布'

@@ -1,13 +1,13 @@
 name: Website SEO and response time
 on:
   pull_request:
-    paths: ['scripts/seo-audit.mjs', '.github/workflows/seo.yml']
+    paths: ['scripts/seo-audit.mjs', 'scripts/seo-notion.mjs', 'scripts/sync-writing-routes.mjs', '.github/workflows/seo.yml']
   schedule:
     - cron: '27 21 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/seo-audit.mjs', '.github/workflows/seo.yml']
+    paths: ['scripts/seo-audit.mjs', 'scripts/seo-notion.mjs', 'scripts/sync-writing-routes.mjs', '.github/workflows/seo.yml']
 permissions:
   contents: read
 concurrency:
@@ -36,7 +36,7 @@ jobs:
       - name: Read-only production check
         if: github.event_name == 'pull_request'
         run: node scripts/seo-audit.mjs --check-only
-      - name: Audit published pages and update Notion
+      - name: Audit published pages and report per-article status
         if: github.ref == 'refs/heads/main'
         env:
           NOTION_API_TOKEN: ${{ secrets.NOTION_API_TOKEN }}
