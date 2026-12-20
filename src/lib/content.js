@@ -185,6 +185,26 @@ export async function getThought(slug, preview) {
   return localize({ ...thought, content: { blocks } }, 'thoughts', { preview })
 }
 
+export async function getAboutSections() {
+  const preview = await previewEnabled()
+  if (process.env.NOTION_ABOUT_DATA_SOURCE_ID) {
+    try {
+      const rows = await client.about(preview)
+      const sections = []
+      for (const row of rows) {
+        const blocks = await readBlocks(row.id, row.sys.publishedAt, preview)
+        sections.push(await localize({ ...row, content: { blocks } }, 'about', { preview }))
+      }
+      // An empty result means both sections are unpublished. Never revive them on that path.
+      return sections
+    } catch {
+      console.error('About source unavailable; using the published navigation page')
+    }
+  }
+  const legacy = await getPage('about', preview)
+  return legacy ? [legacy] : []
+}
+
 export async function getChangelog(after) {
   if (!process.env.NOTION_CHANGELOG_DATA_SOURCE_ID) return { items: [], more: false }
   const preview = await previewEnabled()
