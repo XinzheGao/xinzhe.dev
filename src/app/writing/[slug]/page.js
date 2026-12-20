@@ -15,7 +15,7 @@ import { PageTitle } from '@/components/page-title'
 import { WritingViews } from '@/components/writing-views'
 import Link from '@/components/locale-link'
 import { groupWriting, seriesSlug } from '@/lib/series.mjs'
-import { getAllPosts, getPost, getWritingSeo } from '@/lib/content'
+import { getAllPosts, getPost } from '@/lib/content'
 
 async function fetchData(slug) {
   const { isEnabled } = await draftMode()
@@ -34,7 +34,7 @@ export default async function WritingSlug({ params }) {
   const {
     title,
     date,
-    seo: { title: seoTitle, description: seoDescription },
+    seo: { description: seoDescription },
     content,
     sys: { firstPublishedAt, publishedAt: updatedAt }
   } = data
@@ -53,11 +53,13 @@ export default async function WritingSlug({ params }) {
   const path = '/writing/' + slug
   const jsonLd = {
     '@type': 'BlogPosting',
-    headline: seoTitle,
+    headline: title,
     description: seoDescription,
     datePublished,
     dateModified,
     author: person(locale),
+    isPartOf: { '@id': absolute('/', 'zh-CN') + '#website' },
+    ...(folder && { articleSection: folder.title }),
     url: absolute(path, locale),
     inLanguage: data.contentLocale || 'zh-CN'
   }
@@ -103,7 +105,7 @@ export default async function WritingSlug({ params }) {
 
 export async function generateMetadata({ params }) {
   const { slug } = await params
-  const seoData = await getWritingSeo(slug)
+  const seoData = await getPost(slug, (await draftMode()).isEnabled)
   if (!seoData) return null
 
   const {
@@ -117,7 +119,7 @@ export async function generateMetadata({ params }) {
   const publishedTime = new Date(postDate).toISOString()
   const modifiedTime = new Date(updatedAt).toISOString()
 
-  return buildMetadata(siteUrl, { title, description, translationMissing: seoData.translationMissing },
+  return buildMetadata(siteUrl, { title, pageTitle: seoData.title, description, translationMissing: seoData.translationMissing },
     availableLocales('posts', slug), {
       type: 'article', publishedTime, modifiedTime,
       authors: [absolute('/about', await getLocale())]

@@ -11,7 +11,7 @@ import { getPapers } from '@/lib/research'
 const summary = {
   'zh-CN': '高信哲（Xinzhe Gao）在第一工科大学参与的研究，涵盖游戏 NPC 人格建模、大语言模型对话生成与分布式物联网。',
   en: 'Research by Xinzhe Gao (高信哲) at Daiichi Institute of Technology on NPC personalities, LLM dialogue and decentralized IoT.',
-  ja: '第一工科大学の高 信哲（Xinzhe Gao）によるゲームNPCの人格モデル、大規模言語モデルを用いた対話生成、分散型IoTに関する研究です。'
+  ja: '第一工科大学の高信哲（コウシンテツ）によるゲームNPCの人格モデル、大規模言語モデルを用いた対話生成、分散型IoTに関する研究です。'
 }
 
 export async function generateMetadata() {
@@ -27,7 +27,7 @@ export default async function Research() {
     '@type': 'CollectionPage', name: title, inLanguage: locale,
     hasPart: papers.map(paper => ({
       '@type': 'ScholarlyArticle', headline: paper.title, url: absolute('/research/' + paper.slug, locale), isPartOf: { '@type': 'CreativeWork', name: paper.venue },
-      author: paper.authors.map(name => ['高 信哲', 'Xinzhe Gao'].includes(name)
+      author: paper.authors.map(name => ['高 信哲', '高信哲', 'Xinzhe Gao', 'コウシンテツ'].includes(name)
         ? { ...person(locale), name } : { '@type': 'Person', name })
     }))
   }

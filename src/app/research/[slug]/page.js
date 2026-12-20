@@ -49,9 +49,14 @@ export default async function Publication({ params }) {
   const item = {
     '@type': 'ScholarlyArticle', headline: paper.title, inLanguage: paper.lang,
     url: absolute(path, locale), sameAs: paper.url, datePublished: paper.date.replace('/', '-'),
+    ...(paper.doi && { identifier: { '@type': 'PropertyValue', propertyID: 'DOI', value: paper.doi } }),
+    ...(paper.pages && { pageStart: paper.pages[0], pageEnd: paper.pages[1] }),
+    ...(/\.pdf$/i.test(paper.url) && {
+      encoding: { '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: paper.url }
+    }),
     abstract: { '@value': description, '@language': abstractLocale },
     isPartOf: { '@type': 'CreativeWork', name: paper.conference },
-    author: paper.authors.map(name => ['高 信哲', 'Xinzhe Gao'].includes(name)
+    author: paper.authors.map(name => ['高 信哲', '高信哲', 'Xinzhe Gao', 'コウシンテツ'].includes(name)
       ? { ...person(locale), name } : { '@type': 'Person', name })
   }
   return (
