@@ -13,10 +13,11 @@ export async function IdentityData({ path, title, item, section }) {
   if (path === '/') {
     graph.push({
       '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url + '/',
-      name: 'Xinzhe', alternateName: ['高信哲', 'Xinzhe Gao', '信哲'], author
+      name: '高信哲', alternateName: ['Xinzhe Gao', 'コウシンテツ', 'xinzhe.dev'],
+      inLanguage: ['zh-CN', 'en', 'ja'], author, publisher: { '@id': author['@id'] }
     })
   } else {
-    const crumbs = [[SITE.name, home]]
+    const crumbs = [[author.name, home]]
     if (section) crumbs.push([section.title, absolute(section.path, locale)])
     crumbs.push([title, url])
     graph.push({
@@ -24,7 +25,9 @@ export async function IdentityData({ path, title, item, section }) {
       itemListElement: crumbs.map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: href }))
     })
     if (path === '/about') graph.push({ '@type': 'ProfilePage', url, inLanguage: locale, mainEntity: author })
-    if (item) graph.push(item)
+    if (item) graph.push({
+      '@id': url + '#content', mainEntityOfPage: url, ...item
+    })
   }
   const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />

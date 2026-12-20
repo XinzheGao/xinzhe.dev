@@ -1,3 +1,4 @@
+import { articleDescription } from './seo.mjs'
 import 'server-only'
 import { localize } from './translations/reader'
 import { getLocale } from './locale-server'
@@ -60,26 +61,21 @@ export async function getAllPostsWithReadingTime(preview) {
   return result
 }
 
+// Social image generation only needs the localized title, without loading blocks.
 export async function getWritingSeo(slug, preview) {
   preview ??= await previewEnabled()
   const [post] = await readPosts(preview, slug)
-  return post
-    ? localize(
-        { ...post, seo: { ...post.seo, description: post.seo.description || (await getSiteDescription(preview)) } },
-        'posts',
-        { preview }
-      )
-    : undefined
+  return localize(post, 'posts', { preview })
 }
 
-export async function getPost(slug, preview) {
+export const getPost = cache(async (slug, preview) => {
   preview ??= await previewEnabled()
-  const post = await getWritingSeo(slug, preview)
+  const [post] = await readPosts(preview, slug)
   if (!post) return undefined
-  return localize({ ...post, ...(await readArticleContent(post.id, post.sys.publishedAt, preview)) }, 'posts', {
-    preview
-  })
-}
+  const body = await readArticleContent(post.id, post.sys.publishedAt, preview)
+  const data = await localize({ ...post, ...body }, 'posts', { preview })
+  return { ...data, seo: { ...data.seo, description: articleDescription(data) } }
+})
 
 export async function getPage(slug, preview) {
   preview ??= await previewEnabled()

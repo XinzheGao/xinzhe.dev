@@ -31,7 +31,7 @@ export default async function ProjectSlug({ params }) {
   const {
     title,
     date,
-    seo: { title: seoTitle, description: seoDescription },
+    seo: { description: seoDescription },
     content,
     sys: { firstPublishedAt, publishedAt: updatedAt }
   } = data
@@ -45,7 +45,7 @@ export default async function ProjectSlug({ params }) {
   const path = '/projects/' + slug
   const jsonLd = {
     '@type': 'CreativeWork',
-    headline: seoTitle,
+    headline: title,
     description: seoDescription,
     datePublished,
     dateModified,
@@ -98,7 +98,7 @@ export async function generateMetadata({ params }) {
   const publishedTime = new Date(postDate).toISOString()
   const modifiedTime = new Date(updatedAt).toISOString()
 
-  return buildMetadata(siteUrl, { title, description, translationMissing: seoData.translationMissing },
+  return buildMetadata(siteUrl, { title, pageTitle: seoData.title, description, translationMissing: seoData.translationMissing },
     availableLocales('projects', slug), {
       type: 'article', publishedTime, modifiedTime,
       authors: [absolute('/about', await getLocale())]

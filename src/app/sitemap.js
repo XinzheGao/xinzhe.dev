@@ -1,3 +1,4 @@
+import { groupWriting } from '@/lib/series.mjs'
 import { getPapers } from '@/lib/research'
 import { languageAlternates, localePath } from '@/lib/locale-routing.mjs'
 import { availableLocales } from '@/lib/translations/reader'
@@ -57,6 +58,10 @@ export default async function sitemap() {
       url: SITE.url + '/research/' + slug,
       changeFrequency: 'yearly',
       priority: 0.7
+    })),
+    { url: SITE.url + '/contact' },
+    ...Array.from(groupWriting(sortedWritings, 'zh-CN').folders.keys(), slug => ({
+      url: SITE.url + '/writing/' + slug
     })),
     ...pages,
     ...writings,
