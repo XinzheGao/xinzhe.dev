@@ -146,6 +146,20 @@ jobs:
           : "${DEPLOY_HOOK:?Configure a Vercel Deploy Hook for the default branch}"
           curl --fail --silent --show-error --request POST "$DEPLOY_HOOK" >/dev/null
 
+      # Bot pushes do not trigger push workflows. Notify SEO only for public URL changes.
+      - name: Request post-deployment audit for changed addresses
+        if: always() && steps.persist.outcome == 'success' && steps.persist.outputs.routes_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'JS' | gh api --method POST "repos/$GITHUB_REPOSITORY/dispatches" --input -
+          import { execFileSync } from 'node:child_process'
+          import routes from './src/lib/writing-routes.json' with { type: 'json' }
+          const previous = JSON.parse(execFileSync('git', ['show', 'HEAD^:src/lib/writing-routes.json']))
+          const keys = Object.keys(routes).filter(key => previous[key]?.slug !== routes[key].slug)
+          console.log(JSON.stringify({ event_type: 'writing-routes-published', client_payload: { keys } }))
+          JS
+
       - name: Flag address synchronization failures
         if: always() && steps.routes.outcome == 'failure'
         run: exit 1
