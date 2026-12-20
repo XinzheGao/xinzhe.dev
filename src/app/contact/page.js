@@ -7,27 +7,24 @@ import ContactForm from './form'
 
 const copy = {
   'zh-CN': {
-    title: '与我联系', description: '想聊聊研究、项目或工作机会，或者只是打个招呼？欢迎与我联系。',
-    name: '你的名字', hint: '怎么称呼你？', email: '电子邮箱', reply: '我会通过这个邮箱回复你',
-    body: '想对我说的话', start: '从一句你好开始吧。', send: '发送', sending: '正在发送…',
-    thanks: '私信已收到', note: '谢谢你与我联系。我会认真阅读，尽快回复。',
-    invalid: '请检查姓名、邮箱和正文，不能只填写空格。', busy: '发送过于频繁，请稍后再试。',
+    title: '与我联系', description: '高信哲的在线联系表单。',
+    name: '姓名', email: '电子邮箱', body: '内容', send: '发送', sending: '正在发送…',
+    note: '感谢您的联系。我将通过您提供的电子邮箱尽快回复。',
+    invalid: '请检查姓名、电子邮箱和内容，不能只填写空格。', busy: '发送过于频繁，请稍后再试。',
     error: '暂时无法确认送达，内容已保留，请稍后重试。'
   },
   en: {
-    title: 'Contact me', description: 'Have a research question, a project idea or a job opportunity? You’re also welcome to just say hello.',
-    name: 'Your name', hint: 'What should I call you?', email: 'Email', reply: 'Where can I reply?',
-    body: 'Message', start: 'Start with a hello.', send: 'Send', sending: 'Sending…',
-    thanks: 'Message received', note: 'Thanks for writing. I’ll read your note and get back to you soon.',
-    invalid: 'Check your name, email and message. Please fill in every field.', busy: 'Too many requests. Please try again later.',
+    title: 'Contact', description: 'Send a message to Xinzhe Gao.',
+    name: 'Name', email: 'Email', body: 'Message', send: 'Send', sending: 'Sending…',
+    note: 'Thank you for getting in touch. I’ll reply as soon as possible using the email address you provided.',
+    invalid: 'Please check your name, email address and message.', busy: 'Too many requests. Please try again later.',
     error: 'Delivery couldn’t be confirmed. Your message is still here. Please try again later.'
   },
   ja: {
-    title: 'お問い合わせ', description: '研究の話やプロジェクトのご相談、お仕事のお誘いなど、どうぞ気軽にご連絡ください。',
-    name: 'お名前', hint: '何とお呼びすればいいですか？', email: 'メールアドレス', reply: 'こちらに返信します',
-    body: 'メッセージ', start: 'ひとことでも、お気軽に。', send: '送信', sending: '送信中…',
-    thanks: 'お手紙を受け取りました', note: 'ありがとうございます。じっくり読んで、できるだけ早くお返事します。',
-    invalid: 'お名前、メールアドレス、本文をご確認ください。', busy: 'しばらくしてからもう一度お試しください。',
+    title: 'お問い合わせ', description: '高信哲へのお問い合わせフォームです。',
+    name: 'お名前', email: 'メールアドレス', body: '内容', send: '送信', sending: '送信中…',
+    note: 'お問い合わせありがとうございます。ご入力いただいたメールアドレス宛に、できるだけ早く返信いたします。',
+    invalid: 'お名前、メールアドレス、内容をご確認ください。', busy: 'しばらくしてからもう一度お試しください。',
     error: '送信を確認できませんでした。入力内容は残っています。時間をおいて再度お試しください。'
   }
 }
