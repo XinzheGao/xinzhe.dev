@@ -4,11 +4,11 @@
 
 ## 关于本站
 
-[xinzhe.dev](https://xinzhe.dev) 是高信哲（Xinzhe Gao）的个人网站，收录技术文章、学术成果、个人作品与日常随想。
+[xinzhe.dev](https://xinzhe.dev) 是一个基于 Next.js 与 Notion 构建的多语言个人网站，用于记录技术实践、学术研究、个人项目与日常思考。
 
-网站由高信哲开发与维护。后端由高信哲独立设计与实现，涵盖 Notion 内容接入、多语言发布、缓存管理与私信处理。
+本站采用前端展示与内容管理分离的架构，结合大语言模型（LLM）与自动化工作流，实现内容管理、多语言翻译与自动发布。
 
-日常写作和发布都在 Notion 中完成。中文原文更新后，后台任务识别发生变化的内容，生成英文和日文译文。读者打开页面时，网站直接读取已发布的译文，无需等待模型响应。
+在设计上，本站遵循简洁、克制的视觉原则，注重信息层级、排版细节与跨设备阅读体验。
 
 ## 技术架构
 
@@ -131,8 +131,12 @@ flowchart LR
 
 ## 致谢
 
-感谢 [Onur Şuyalçınkaya](https://github.com/suyalcinkaya) 的 [onur.dev](https://github.com/suyalcinkaya/onur.dev) 为本站的界面设计提供灵感。
+感谢以下开源项目为本站的设计与实现提供灵感。
+
+- [onur.dev](https://github.com/suyalcinkaya/onur.dev) — 界面设计与交互体验
+- [Notionic](https://github.com/izuolan/notionic) — Notion 内容管理与后端设计
+- [NotionNext](https://github.com/notionnext-org/NotionNext) — 博客架构与内容发布机制
 
 ## License
 
-[MIT License](LICENSE.txt) © 2026 Xinzhe Gao · [第三方声明](THIRD_PARTY_NOTICES.md)
+[MIT License](LICENSE.txt)

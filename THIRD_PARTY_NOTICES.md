@@ -7,8 +7,7 @@ Source: https://github.com/suyalcinkaya/onur.dev
 Referenced revision: 7bd9331
 
 The interface design of xinzhe.dev draws inspiration from onur.dev.
-The backend was independently designed and implemented by Xinzhe Gao.
-The MIT license covers Xinzhe Gao's original code and modifications.
+The MIT license covers this project's original code and modifications.
 Any retained third-party components and styles remain subject to their
 original terms. The original onur.dev notice is reproduced below.
 
