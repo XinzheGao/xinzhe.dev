@@ -1,6 +1,7 @@
 import { getNavigationPage } from './navigation.mjs'
 
 export const NOTION_SOURCE_ENV = Object.freeze({
+  about: 'NOTION_ABOUT_DATA_SOURCE_ID',
   changelog: 'NOTION_CHANGELOG_DATA_SOURCE_ID',
   thoughts: 'NOTION_THOUGHTS_DATA_SOURCE_ID',
   projects: 'NOTION_PROJECTS_DATA_SOURCE_ID',
@@ -161,6 +162,21 @@ export function createNotionClient({
   }
 
   return {
+    async about(preview = false, slug) {
+      const valid = key => key === 'me' || key === 'site'
+      if (slug && !valid(slug)) return []
+      const rows = await query('about', preview, slug ? [{ property: '模块标识', rich_text: { equals: slug } }] : [])
+      const sections = rows.filter(page => visiblePage(page, preview)).flatMap(page => {
+        const key = textProperty(page, '模块标识')
+        const title = textProperty(page, '标题').trim()
+        if (!title || !valid(key) || (slug && slug !== key)) return []
+        return [{
+          id: page.id, slug: key, title,
+          sys: { publishedAt: page.last_edited_time, order: page.properties['展示顺序']?.number ?? 99 }
+        }]
+      })
+      return uniqueSlugs(sections).sort((a, b) => a.sys.order - b.sys.order || a.slug.localeCompare(b.slug))
+    },
     async changelog(preview = false, slug) {
       if (slug && !/^log-[1-9]\d*$/.test(slug)) return []
       const filter = slug ? [{ property: '编号', unique_id: { equals: Number(slug.slice(4)) } }] : []
