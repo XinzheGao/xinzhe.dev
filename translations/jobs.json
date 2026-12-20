@@ -1023,20 +1023,20 @@
   },
   "about:site:en": {
     "state": "succeeded",
-    "attempts": 2,
-    "startedAt": "2026-12-20T06:01:33.916Z",
+    "attempts": 3,
+    "startedAt": "2026-12-20T06:15:52.431Z",
     "errors": [],
-    "sourceHash": "366620f6798ee3fd8d4720858c1a86753f363559626f365668a48d85dd7aa68b",
-    "finishedAt": "2026-12-20T06:01:43.456Z",
+    "sourceHash": "f186d8cf9b1a5b74434d02fc3fcc0e388b5ea8f21ef6f49a6037a9e8ab04da84",
+    "finishedAt": "2026-12-20T06:15:52.677Z",
     "error": null
   },
   "about:site:ja": {
     "state": "succeeded",
-    "attempts": 2,
-    "startedAt": "2026-12-20T06:01:43.457Z",
+    "attempts": 3,
+    "startedAt": "2026-12-20T06:15:52.679Z",
     "errors": [],
-    "sourceHash": "366620f6798ee3fd8d4720858c1a86753f363559626f365668a48d85dd7aa68b",
-    "finishedAt": "2026-12-20T06:01:53.623Z",
+    "sourceHash": "f186d8cf9b1a5b74434d02fc3fcc0e388b5ea8f21ef6f49a6037a9e8ab04da84",
+    "finishedAt": "2026-12-20T06:15:52.956Z",
     "error": null
   }
 }
