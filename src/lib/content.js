@@ -1,3 +1,4 @@
+import { publicPost, stableKey } from './writing-routes.mjs'
 import { articleDescription } from './seo.mjs'
 import 'server-only'
 import { localize } from './translations/reader'
@@ -15,7 +16,7 @@ const client = createNotionClient({
   token: process.env.NOTION_API_TOKEN
 })
 const previewEnabled = async () => (await draftMode()).isEnabled
-const readPosts = cache((preview, slug) => client.posts(preview, slug))
+const readPosts = cache((preview, slug) => client.posts(preview, stableKey(slug)))
 const readThoughts = cache((preview, slug) => client.thoughts(preview, slug))
 const readProjects = cache((preview, slug) => client.projects(preview, slug))
 const readPages = cache((preview, slug) => client.pages(preview, slug))
@@ -46,7 +47,8 @@ export async function getSiteDescription(preview) {
 export async function getAllPosts(preview, locale) {
   locale ??= preview === false ? 'zh-CN' : await getLocale()
   preview ??= await previewEnabled()
-  return Promise.all((await readPosts(preview)).map((item) => localize(item, 'posts', { preview, locale })))
+  const posts = await Promise.all((await readPosts(preview)).map((item) => localize(item, 'posts', { preview, locale })))
+  return posts.map(publicPost)
 }
 
 export async function getAllPostsWithReadingTime(preview) {
@@ -58,7 +60,7 @@ export async function getAllPostsWithReadingTime(preview) {
     const { readingTime } = await readArticleContent(post.id, post.sys.publishedAt, preview)
     result.push({ ...(await localize(post, 'posts', { preview })), readingTime })
   }
-  return result
+  return result.map(publicPost)
 }
 
 // Social image generation only needs the localized title, without loading blocks.

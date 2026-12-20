@@ -1,3 +1,4 @@
+import { stableKey } from '@/lib/writing-routes.mjs'
 import { groupWriting } from '@/lib/series.mjs'
 import { getPapers } from '@/lib/research'
 import { languageAlternates, localePath } from '@/lib/locale-routing.mjs'
@@ -82,7 +83,7 @@ export default async function sitemap() {
     const path = entry.url.slice(SITE.url.length) || '/'
     const match = path.match(/^\/(writing|projects|thoughts)\/([^/]+)$/)
     const locales = match
-      ? availableLocales(match[1] === 'writing' ? 'posts' : match[1], match[2])
+      ? availableLocales(match[1] === 'writing' ? 'posts' : match[1], match[1] === 'writing' ? stableKey(match[2]) : match[2])
       : ['zh-CN', 'en', 'ja']
     const languages = Object.fromEntries(
       Object.entries(languageAlternates(path, 'zh-CN', locales).languages).map(([locale, href]) => [

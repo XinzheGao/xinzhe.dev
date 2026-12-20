@@ -1,5 +1,6 @@
 'use client'
 
+import { stableKey } from '@/lib/writing-routes.mjs'
 import { usePathname } from 'next/navigation'
 import { ChevronLeftIcon } from 'lucide-react'
 import Link from '@/components/locale-link'
@@ -39,7 +40,7 @@ export const WritingListLayout = ({ list, isMobile, basePath = '/writing' }) => 
         </Link>
       )}
       {rows.map((post) => {
-        const viewCount = viewData?.find((item) => item.slug === post.slug)?.view_count
+        const viewCount = viewData?.find((item) => item.slug === stableKey(post.slug))?.view_count
         return <WritingLink key={post.slug} post={post} viewCount={viewCount} isMobile={isMobile} basePath={basePath} />
       })}
     </div>

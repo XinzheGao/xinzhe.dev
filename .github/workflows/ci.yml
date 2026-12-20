@@ -26,3 +26,11 @@ jobs:
       - run: npm run lint
       # No production secrets are exposed to pull request builds.
       - run: npm run build
+
+      - name: Exercise all legacy writing URLs on the production build
+        run: |
+          node_modules/.bin/next start -H 127.0.0.1 -p 3191 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          curl -fsS --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:3191/robots.txt >/dev/null
+          node scripts/check-redirects.mjs
