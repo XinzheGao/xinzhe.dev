@@ -1,0 +1,99 @@
+.about .module + .module {
+  margin-top: 2.75rem;
+}
+
+.about .module h1 {
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.about .body > h2,
+.about h2[id='changelog'] {
+  margin: 2rem 0 0.75rem;
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+.about a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.body table {
+  table-layout: fixed;
+}
+
+.body table :is(th, td) {
+  padding: 0.4rem 0;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  border: 0;
+}
+
+.body table :is(th, td):first-child {
+  width: min(10rem, 38%);
+  padding-right: 1rem;
+  font-weight: 400;
+  color: color-mix(in srgb, currentColor 72%, transparent);
+}
+
+.body > ul {
+  list-style: none;
+  padding: 0;
+}
+
+.body > ul > li {
+  margin: 0;
+}
+
+.about .contact,
+.body > ul > li > a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-block: 0.5rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  transition: color 180ms ease;
+}
+
+.about .contact {
+  display: inline-flex;
+  font-size: 0.9375rem;
+  gap: 0.4rem;
+}
+
+.about .contact::after,
+.body > ul > li > a::after {
+  content: '→';
+  margin-left: auto;
+  flex-shrink: 0;
+  opacity: 0.65;
+  transition: transform 180ms ease, opacity 180ms ease;
+}
+
+.about :is(.contact, .body a):is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+}
+
+.about :is(.contact, .body li a):is(:hover, :focus-visible)::after {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+@media (max-width: 767px) {
+  .about .module h1 { font-size: 24px; }
+  .about .body > h2,
+  .about h2[id='changelog'] { font-size: 18px; }
+  .about .module + .module { margin-top: 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about .contact::after,
+  .body > ul > li > a::after {
+    transition: none;
+    transform: none !important;
+  }
+}
