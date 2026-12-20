@@ -1,3 +1,4 @@
+import { publicSlug, stableKey } from '@/lib/writing-routes.mjs'
 import { NextResponse } from 'next/server'
 import { splitLocale } from '@/lib/locale-routing.mjs'
 
@@ -10,9 +11,15 @@ export function proxy(request, event) {
   }
   const writingSlug = pathname.match(/^\/writing\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/)?.[1]
 
+  if (writingSlug && publicSlug(writingSlug) !== writingSlug) {
+    const target = new URL(request.url)
+    target.pathname = target.pathname.replace(/[^/]+\/?$/, publicSlug(writingSlug))
+    return NextResponse.redirect(target, 308)
+  }
+
   async function sendAnalytics() {
     const url = new URL('/api/increment-views', request.url)
-    url.searchParams.set('slug', writingSlug)
+    url.searchParams.set('slug', stableKey(writingSlug))
 
     try {
       const res = await fetch(url, {
@@ -31,6 +38,7 @@ export function proxy(request, event) {
   if (
     writingSlug &&
     request.method === 'GET' &&
+    !/XinzheSiteCheck/.test(request.headers.get('user-agent') || '') &&
     process.env.SUPABASE_URL &&
     process.env.SUPABASE_SERVICE_ROLE_KEY &&
     !request.headers.has('next-router-prefetch') &&

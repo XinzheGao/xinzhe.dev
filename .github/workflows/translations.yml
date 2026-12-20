@@ -47,6 +47,17 @@ jobs:
           node-version: '24.22.1'
           package-manager-cache: false
       # Built-in Node APIs only. A complete scan keeps one store lock across all content kinds.
+      - name: Sync published writing addresses
+        if: inputs.dry_run != true && github.event_name != 'workflow_dispatch' || inputs.scan_all && inputs.dry_run != true
+        id: routes
+        continue-on-error: true
+        env:
+          NOTION_API_TOKEN: ${{ secrets.NOTION_API_TOKEN }}
+          NOTION_POSTS_DATA_SOURCE_ID: ${{ vars.NOTION_POSTS_DATA_SOURCE_ID }}
+          TRANSLATION_API_KEY: ${{ secrets.TRANSLATION_API_KEY }}
+          TRANSLATION_MODEL: ${{ vars.TRANSLATION_MODEL }}
+          TRANSLATION_BASE_URL: ${{ vars.TRANSLATION_BASE_URL }}
+        run: node scripts/sync-writing-routes.mjs
       - name: Generate translations
         id: generate
         env:
@@ -101,6 +112,10 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ "${{ steps.routes.outcome }}" = success ]; then
+            git add src/lib/writing-routes.json
+            if ! git diff --cached --quiet -- src/lib/writing-routes.json; then echo 'routes_changed=true' >> "$GITHUB_OUTPUT"; fi
+          fi
           git add translations/catalog.json translations/jobs.json translations/verification.json
           if git diff --cached --quiet; then
             echo 'No translation or checkpoint changes to persist.'
@@ -123,10 +138,14 @@ jobs:
           retention-days: 7
       - name: Deploy changed published translations
         # Complete successful translations may be deployed even when another document failed.
-        if: always() && steps.persist.outcome == 'success' && steps.persist.outputs.published_changed == 'true'
+        if: always() && steps.persist.outcome == 'success' && (steps.persist.outputs.published_changed == 'true' || steps.persist.outputs.routes_changed == 'true')
         env:
           DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
         run: |
           set -euo pipefail
           : "${DEPLOY_HOOK:?Configure a Vercel Deploy Hook for the default branch}"
           curl --fail --silent --show-error --request POST "$DEPLOY_HOOK" >/dev/null
+
+      - name: Flag address synchronization failures
+        if: always() && steps.routes.outcome == 'failure'
+        run: exit 1

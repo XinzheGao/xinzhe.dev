@@ -1,3 +1,4 @@
+import { stableKey } from '@/lib/writing-routes.mjs'
 import { TranslationNotice } from '@/components/preferences'
 import { availableLocales } from '@/lib/translations/reader'
 import { getLocale } from '@/lib/locale-server'
@@ -78,7 +79,7 @@ export default async function WritingSlug({ params }) {
                     <LocalizedDate date={postDate} />
                   </time>
                   <div className="lg:hidden">
-                    <WritingViews slug={slug} />
+                    <WritingViews slug={stableKey(slug)} />
                   </div>
                 </div>
               }
@@ -120,7 +121,7 @@ export async function generateMetadata({ params }) {
   const modifiedTime = new Date(updatedAt).toISOString()
 
   return buildMetadata(siteUrl, { title, pageTitle: seoData.title, description, translationMissing: seoData.translationMissing },
-    availableLocales('posts', slug), {
+    availableLocales('posts', stableKey(slug)), {
       type: 'article', publishedTime, modifiedTime,
       authors: [absolute('/about', await getLocale())]
     })

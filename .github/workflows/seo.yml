@@ -1,0 +1,38 @@
+name: Website SEO and response time
+on:
+  schedule:
+    - cron: '27 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/seo-audit.mjs', '.github/workflows/seo.yml']
+permissions:
+  contents: read
+concurrency:
+  group: production-seo
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.1'
+      - name: Wait for production routing after rollout
+        if: github.event_name == 'push'
+        run: |
+          for attempt in {1..40}; do
+            if curl -sS --max-time 12 -A XinzheSiteCheck/1.0 -o /dev/null -w '%{http_code}' https://xinzhe.dev/writing/post-34 | grep -q '^308$'; then exit 0; fi
+            sleep 15
+          done
+          exit 1
+      - name: Audit published pages and update Notion
+        env:
+          NOTION_API_TOKEN: ${{ secrets.NOTION_API_TOKEN }}
+          NOTION_POSTS_DATA_SOURCE_ID: ${{ vars.NOTION_POSTS_DATA_SOURCE_ID }}
+        run: node scripts/seo-audit.mjs
