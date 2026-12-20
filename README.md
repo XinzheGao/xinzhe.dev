@@ -81,3 +81,15 @@ npm start
 
 原创代码及修改采用 [MIT 许可证](LICENSE.txt)；保留的上游代码与第三方依赖适用各自条款，详见
 [第三方声明](THIRD_PARTY_NOTICES.md)。
+
+### Mermaid 图表
+
+在 Notion 中创建代码块，将语言设为 Mermaid，直接粘贴图表定义（不含 Markdown 围栏）。可在图表中使用 `accTitle` 和 `accDescr` 提供无障碍说明。示例：
+
+```mermaid
+flowchart LR
+  accTitle: 文章发布流程
+  A[草稿] --> B[审核] --> C[发布]
+```
+
+图表进入视口时才会按需加载 Mermaid，并跟随浅色、深色或系统偏好重新绘制。窄屏可在图内横向滚动。展开「查看源码」即可复制原文。渲染失败时自动显示源码。图表以静态 SVG 图片呈现，不执行图内点击回调。
