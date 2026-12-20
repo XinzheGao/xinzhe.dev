@@ -1020,5 +1020,23 @@
     "sourceHash": "33d6f0c7b7023f1cc21da2ef95680ae98e13af567d4e392b9ec3c6fae365c8e8",
     "finishedAt": "2026-12-20T05:23:20.693Z",
     "error": null
+  },
+  "about:site:en": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T05:23:49.353Z",
+    "errors": [],
+    "sourceHash": "c9b3d42ff622b852dfae36e0bde7dec87acbc14ca7cdaddbd6896536180966bf",
+    "finishedAt": "2026-12-20T05:24:01.836Z",
+    "error": null
+  },
+  "about:site:ja": {
+    "state": "succeeded",
+    "attempts": 1,
+    "startedAt": "2026-12-20T05:24:01.837Z",
+    "errors": [],
+    "sourceHash": "c9b3d42ff622b852dfae36e0bde7dec87acbc14ca7cdaddbd6896536180966bf",
+    "finishedAt": "2026-12-20T05:24:19.095Z",
+    "error": null
   }
 }

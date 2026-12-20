@@ -112186,6 +112186,1880 @@
           }
         }
       }
+    },
+    "about:site": {
+      "en": {
+        "segments": {
+          "title": {
+            "hash": "c67fbbe28382a18af0533444fc178853c6450371b9ba7aa8e5c5696897534978",
+            "texts": [
+              "About This Site"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d9-95d6-d94b50d6f83c": {
+            "hash": "526f4b4d1863139b27900e48e4be68579fb0856e786401c8d907245f74a8629e",
+            "texts": [
+              "I've always hoped to have a little place of my own in some corner of the internet."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e8-bd56-dfe206710a44": {
+            "hash": "ae1dcc3cb244f75db5d969b10a07f9b4f0b7e61f189839341373bc0c2abb1d4c",
+            "texts": [
+              "Here I record my technical explorations, personal projects, and study notes, and also collect some inspirations and feelings from daily life. It doesn't necessarily have a clear theme, nor does it always get updated. But I hope that over time, this place will slowly come to bear traces of my own."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8160-8e80-fba7d639d6ec": {
+            "hash": "487ab05e9f20a3f365fa1ab89a04a3e2f6e8f7827b89e53b57015c71ef2a60b8",
+            "texts": [
+              "I usually write in Chinese in Notion. After publishing, the backend checks which content has changed, then uses a large language model to generate English and Japanese translations. If you find any sentence that reads a little strangely, feel free to write and tell me."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e1-90c6-ef430320fb2d": {
+            "hash": "82b371cc6934b2a1ee3b39ecd78991b879f20b861fb5b25e74ece837dabcf849",
+            "texts": [
+              "Technical Architecture"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a1-a6db-c5a2613f258d": {
+            "hash": "6216fffb97c1205f2c216cbc8add804b0b7aae0f5da2ec6ff014485a8ece2cb2",
+            "texts": [
+              "development framework",
+              "Next.js"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81cc-888f-ffe79c2cf70c": {
+            "hash": "9612b7c024ff04e7a42a702ef48863bfc04cea58d815a70a672125c2df11bdfa",
+            "texts": [
+              "Content Management",
+              "Notion"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81da-968d-e065df8f5b9f": {
+            "hash": "251bfd3fa4586baf18edd4a28a9656a6de6f72fc70580d519ca858f4f00ffacf",
+            "texts": [
+              "Deployment platform",
+              "Vercel"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a0-9279-d3892c90499d": {
+            "hash": "aedf31db498fc97662357a3098072ab8e93c6b92caa74915ddd123dcd52116f8",
+            "texts": [
+              "Domain name resolution",
+              "Cloudflare"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d4-b4fb-fff9156e491d": {
+            "hash": "4d31983a267cd92863ce6ee31367d7a207021d2d38aa0e77838061e7d29cdbad",
+            "texts": [
+              "Email service",
+              "Resend"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-818a-b74e-cc1cec020906": {
+            "hash": "50a6f16cb3a74d781a148e7257a13f3a2129f3d9f75920bce03c1548e3f92473",
+            "texts": [
+              "Website language",
+              "简体中文 · English · 日本語"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8170-915d-db1939d99320": {
+            "hash": "479c330235e1c3ce4066ec7095d7169ebde4fb5ae1a0e79683cc41bc000705c1",
+            "texts": [
+              "Website Building Notes"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8134-ba87-cc5a5164b76b": {
+            "hash": "87323a5d42a0e37b984099cef6fbb8179eaf703cbc55dfacf4c8a7fc1a0f7a27",
+            "texts": [
+              "Build a personal blog with Next.js and Notion"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8159-85ba-f4658f09cad6": {
+            "hash": "1a75b969481e8ab02b3f76483005797a7a2ab72b172be6daa8e63297e4c4e313",
+            "texts": [
+              "Have a large language model translate and publish articles"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81ff-87be-db230027bbcc": {
+            "hash": "ef731137a5f147f1f61cdbdacc72876b63d50541142d38b07f6c6aa9b96a0fc2",
+            "texts": [
+              "Add a private messaging feature to the website"
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "c9b3d42ff622b852dfae36e0bde7dec87acbc14ca7cdaddbd6896536180966bf",
+          "policy": "e3e9d04be698df8e36999e971e845bba2a83049e7928e3ce9db547a882541a98",
+          "generatedAt": "2026-12-20T05:24:01.526Z",
+          "document": {
+            "id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74",
+            "slug": "site",
+            "title": "About This Site",
+            "sys": {
+              "publishedAt": "2026-12-20T05:17:00.000Z",
+              "order": 2
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81d9-95d6-d94b50d6f83c",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "I've always hoped to have a little place of my own in some corner of the internet.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "I've always hoped to have a little place of my own in some corner of the internet.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81e8-bd56-dfe206710a44",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Here I record my technical explorations, personal projects, and study notes, and also collect some inspirations and feelings from daily life. It doesn't necessarily have a clear theme, nor does it always get updated. But I hope that over time, this place will slowly come to bear traces of my own.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Here I record my technical explorations, personal projects, and study notes, and also collect some inspirations and feelings from daily life. It doesn't necessarily have a clear theme, nor does it always get updated. But I hope that over time, this place will slowly come to bear traces of my own.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8160-8e80-fba7d639d6ec",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "I usually write in Chinese in Notion. After publishing, the backend checks which content has changed, then uses a large language model to generate English and Japanese translations. If you find any sentence that reads a little strangely, feel free to write and tell me.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "I usually write in Chinese in Notion. After publishing, the backend checks which content has changed, then uses a large language model to generate English and Japanese translations. If you find any sentence that reads a little strangely, feel free to write and tell me.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81e1-90c6-ef430320fb2d",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Technical Architecture",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Technical Architecture",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": true,
+                  "in_trash": false,
+                  "type": "table",
+                  "table": {
+                    "table_width": 2,
+                    "has_column_header": false,
+                    "has_row_header": true,
+                    "merged_cells": []
+                  },
+                  "archived": false,
+                  "children": [
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81a1-a6db-c5a2613f258d",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "development framework",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "development framework",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Next.js",
+                                "link": {
+                                  "url": "https://nextjs.org/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Next.js",
+                              "href": "https://nextjs.org/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81cc-888f-ffe79c2cf70c",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Content Management",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Content Management",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Notion",
+                                "link": {
+                                  "url": "https://www.notion.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Notion",
+                              "href": "https://www.notion.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81da-968d-e065df8f5b9f",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Deployment platform",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Deployment platform",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Vercel",
+                                "link": {
+                                  "url": "https://vercel.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Vercel",
+                              "href": "https://vercel.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81a0-9279-d3892c90499d",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Domain name resolution",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Domain name resolution",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Cloudflare",
+                                "link": {
+                                  "url": "https://www.cloudflare.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Cloudflare",
+                              "href": "https://www.cloudflare.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81d4-b4fb-fff9156e491d",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Email service",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Email service",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Resend",
+                                "link": {
+                                  "url": "https://resend.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Resend",
+                              "href": "https://resend.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-818a-b74e-cc1cec020906",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Website language",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Website language",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "简体中文 · English · 日本語",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "简体中文 · English · 日本語",
+                              "href": null
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8170-915d-db1939d99320",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Website Building Notes",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Website Building Notes",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8134-ba87-cc5a5164b76b",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Build a personal blog with Next.js and Notion",
+                          "link": {
+                            "url": "https://xinzhe.dev/writing/post-33"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Build a personal blog with Next.js and Notion",
+                        "href": "https://xinzhe.dev/writing/post-33"
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8159-85ba-f4658f09cad6",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Have a large language model translate and publish articles",
+                          "link": {
+                            "url": "https://xinzhe.dev/writing/post-34"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Have a large language model translate and publish articles",
+                        "href": "https://xinzhe.dev/writing/post-34"
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81ff-87be-db230027bbcc",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Add a private messaging feature to the website",
+                          "link": {
+                            "url": "https://xinzhe.dev/writing/post-19"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Add a private messaging feature to the website",
+                        "href": "https://xinzhe.dev/writing/post-19"
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
+          }
+        }
+      },
+      "ja": {
+        "segments": {
+          "title": {
+            "hash": "5ca965cf4c5e7cb20de7dc676dbbd8811fa9a2b7a353d0644eea0beee28042ad",
+            "texts": [
+              "当サイトについて"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d9-95d6-d94b50d6f83c": {
+            "hash": "aa185f654e23da42966e0c8d2422785d4e14c8e9e06560baa087366dacff51a7",
+            "texts": [
+              "私はずっと、インターネットのどこかの片隅に、自分だけの場所を持ちたいと願ってきました。"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e8-bd56-dfe206710a44": {
+            "hash": "17f8264f0a173549cb7b4055211f8c705cbc0af00bfe428835ba1f187e28c05d",
+            "texts": [
+              "ここには私の技術的な探求、個人プロジェクト、学習ノートを記録し、生活の中で得たインスピレーションや感情も綴っています。明確なテーマがあるとは限らず、常に更新されるわけでもありません。しかし、時間が経つにつれて、ここに少しずつ自分だけの痕跡を残していけたらと思っています。"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8160-8e80-fba7d639d6ec": {
+            "hash": "948304e0b6db3ef0477a36764a38be1f574dccabbd58c934f3bcbbbb55bfb236",
+            "texts": [
+              "普段私は Notion で中国語で文章を書いています。公開後、バックエンドがどの内容に変更があったかを確認し、大規模言語モデルを使って英語と日本語の翻訳を生成します。もしどれかの文が少し奇妙に読めることに気づかれたら、お気軽にメールでお知らせください。"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e1-90c6-ef430320fb2d": {
+            "hash": "3ceb8b0a886ca5d8086ec9d2f83d403bbdb9f3f68d4ea8c4c2d01f97b73b88c1",
+            "texts": [
+              "技術アーキテクチャ"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a1-a6db-c5a2613f258d": {
+            "hash": "7786e7d136da3b416798de01037d895538c19fb28d300f9eebf7305445781e24",
+            "texts": [
+              "開発フレームワーク",
+              "Next.js"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81cc-888f-ffe79c2cf70c": {
+            "hash": "6cff162dd15924684a02fe5f16fc4fd1d713ff45cff10d11da1a44faa4881578",
+            "texts": [
+              "コンテンツ管理",
+              "Notion"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81da-968d-e065df8f5b9f": {
+            "hash": "a1e12f598ee958e3bc587c82fc6cdb42a5312e1293ecc5e98a6e31e534f42814",
+            "texts": [
+              "デプロイプラットフォーム",
+              "Vercel"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a0-9279-d3892c90499d": {
+            "hash": "dff244e5d5483acfe26039407a5d95de01d569dba998c333bb21d088088c7634",
+            "texts": [
+              "ドメイン名解決",
+              "Cloudflare"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d4-b4fb-fff9156e491d": {
+            "hash": "1c6361fad0b41fd84391af8ab8a5b27d0d9e235b7015107076fc86235d56dece",
+            "texts": [
+              "メールサービス",
+              "Resend"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-818a-b74e-cc1cec020906": {
+            "hash": "010c24e323288f009276cbc2cf39bceaf88a5a114fd01f8c4f63d6595f24dc0d",
+            "texts": [
+              "サイトの言語",
+              "簡体字中国語 · English · 日本語"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8170-915d-db1939d99320": {
+            "hash": "c447574ae9e1ee46e1a549a1d3d9370bbf19c07b227c3d8ef0bbb01e1e14007d",
+            "texts": [
+              "サイト構築ノート"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8134-ba87-cc5a5164b76b": {
+            "hash": "e0e0840e9fe388ace362e806f7c9457cc2cade008c0bf8f336499f75c43a901e",
+            "texts": [
+              "Next.js と Notion で個人ブログを構築する"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8159-85ba-f4658f09cad6": {
+            "hash": "d916979c3d949cc60eeeff53d3bb64d5fbce81da4e4cbffde05688946bec3c99",
+            "texts": [
+              "大規模言語モデルに記事を翻訳・公開させる"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81ff-87be-db230027bbcc": {
+            "hash": "b10ef80511be937d3f9e8d5c16dd76013521cfa21c3ff83110957693238d8b42",
+            "texts": [
+              "サイトにダイレクトメッセージ機能を追加する"
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "c9b3d42ff622b852dfae36e0bde7dec87acbc14ca7cdaddbd6896536180966bf",
+          "policy": "10de8c063597994d1de33bafd8368ecd36ecc66cebf585c1b992410ee384e4b1",
+          "generatedAt": "2026-12-20T05:24:18.835Z",
+          "document": {
+            "id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74",
+            "slug": "site",
+            "title": "当サイトについて",
+            "sys": {
+              "publishedAt": "2026-12-20T05:17:00.000Z",
+              "order": 2
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81d9-95d6-d94b50d6f83c",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "私はずっと、インターネットのどこかの片隅に、自分だけの場所を持ちたいと願ってきました。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "私はずっと、インターネットのどこかの片隅に、自分だけの場所を持ちたいと願ってきました。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81e8-bd56-dfe206710a44",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "ここには私の技術的な探求、個人プロジェクト、学習ノートを記録し、生活の中で得たインスピレーションや感情も綴っています。明確なテーマがあるとは限らず、常に更新されるわけでもありません。しかし、時間が経つにつれて、ここに少しずつ自分だけの痕跡を残していけたらと思っています。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "ここには私の技術的な探求、個人プロジェクト、学習ノートを記録し、生活の中で得たインスピレーションや感情も綴っています。明確なテーマがあるとは限らず、常に更新されるわけでもありません。しかし、時間が経つにつれて、ここに少しずつ自分だけの痕跡を残していけたらと思っています。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8160-8e80-fba7d639d6ec",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "普段私は Notion で中国語で文章を書いています。公開後、バックエンドがどの内容に変更があったかを確認し、大規模言語モデルを使って英語と日本語の翻訳を生成します。もしどれかの文が少し奇妙に読めることに気づかれたら、お気軽にメールでお知らせください。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "普段私は Notion で中国語で文章を書いています。公開後、バックエンドがどの内容に変更があったかを確認し、大規模言語モデルを使って英語と日本語の翻訳を生成します。もしどれかの文が少し奇妙に読めることに気づかれたら、お気軽にメールでお知らせください。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81e1-90c6-ef430320fb2d",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "技術アーキテクチャ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "技術アーキテクチャ",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": true,
+                  "in_trash": false,
+                  "type": "table",
+                  "table": {
+                    "table_width": 2,
+                    "has_column_header": false,
+                    "has_row_header": true,
+                    "merged_cells": []
+                  },
+                  "archived": false,
+                  "children": [
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81a1-a6db-c5a2613f258d",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "開発フレームワーク",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "開発フレームワーク",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Next.js",
+                                "link": {
+                                  "url": "https://nextjs.org/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Next.js",
+                              "href": "https://nextjs.org/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81cc-888f-ffe79c2cf70c",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "コンテンツ管理",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "コンテンツ管理",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Notion",
+                                "link": {
+                                  "url": "https://www.notion.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Notion",
+                              "href": "https://www.notion.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81da-968d-e065df8f5b9f",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "デプロイプラットフォーム",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "デプロイプラットフォーム",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Vercel",
+                                "link": {
+                                  "url": "https://vercel.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Vercel",
+                              "href": "https://vercel.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81a0-9279-d3892c90499d",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "ドメイン名解決",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "ドメイン名解決",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Cloudflare",
+                                "link": {
+                                  "url": "https://www.cloudflare.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Cloudflare",
+                              "href": "https://www.cloudflare.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-81d4-b4fb-fff9156e491d",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "メールサービス",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "メールサービス",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "Resend",
+                                "link": {
+                                  "url": "https://resend.com/"
+                                }
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "Resend",
+                              "href": "https://resend.com/"
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    },
+                    {
+                      "object": "block",
+                      "id": "43c2f6e1-253b-818a-b74e-cc1cec020906",
+                      "parent": {
+                        "type": "block_id",
+                        "block_id": "43c2f6e1-253b-81fd-b263-dcbc2b3f3bc8"
+                      },
+                      "created_time": "2026-12-20T05:17:00.000Z",
+                      "last_edited_time": "2026-12-20T05:17:00.000Z",
+                      "created_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "last_edited_by": {
+                        "object": "user",
+                        "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                      },
+                      "has_children": false,
+                      "in_trash": false,
+                      "type": "table_row",
+                      "table_row": {
+                        "cells": [
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "サイトの言語",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "サイトの言語",
+                              "href": null
+                            }
+                          ],
+                          [
+                            {
+                              "type": "text",
+                              "text": {
+                                "content": "簡体字中国語 · English · 日本語",
+                                "link": null
+                              },
+                              "annotations": {
+                                "bold": false,
+                                "italic": false,
+                                "strikethrough": false,
+                                "underline": false,
+                                "code": false,
+                                "color": "default"
+                              },
+                              "plain_text": "簡体字中国語 · English · 日本語",
+                              "href": null
+                            }
+                          ]
+                        ]
+                      },
+                      "archived": false,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8170-915d-db1939d99320",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_3",
+                  "heading_3": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "サイト構築ノート",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "サイト構築ノート",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8134-ba87-cc5a5164b76b",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Next.js と Notion で個人ブログを構築する",
+                          "link": {
+                            "url": "https://xinzhe.dev/writing/post-33"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Next.js と Notion で個人ブログを構築する",
+                        "href": "https://xinzhe.dev/writing/post-33"
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-8159-85ba-f4658f09cad6",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "大規模言語モデルに記事を翻訳・公開させる",
+                          "link": {
+                            "url": "https://xinzhe.dev/writing/post-34"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "大規模言語モデルに記事を翻訳・公開させる",
+                        "href": "https://xinzhe.dev/writing/post-34"
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43c2f6e1-253b-81ff-87be-db230027bbcc",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43c2f6e1-253b-81ee-b2a9-d6edc3a4dd74"
+                  },
+                  "created_time": "2026-12-20T05:17:00.000Z",
+                  "last_edited_time": "2026-12-20T05:17:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "bulleted_list_item",
+                  "bulleted_list_item": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "サイトにダイレクトメッセージ機能を追加する",
+                          "link": {
+                            "url": "https://xinzhe.dev/writing/post-19"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "サイトにダイレクトメッセージ機能を追加する",
+                        "href": "https://xinzhe.dev/writing/post-19"
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
+          }
+        }
+      }
     }
   }
 }
