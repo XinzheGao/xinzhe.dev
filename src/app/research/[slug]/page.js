@@ -67,9 +67,9 @@ export default async function Publication({ params }) {
           <p lang={paper.lang}>{paper.authors.join(' · ')}</p>
           <h2 className="mt-8 mb-2">{headings[locale]}</h2>
           <p lang={abstractLocale} className="leading-relaxed">{description}</p>
-          <div className="mt-6 flex flex-wrap gap-5 underline underline-offset-4">
-            <a href={paper.url}>{paper.source} ↗</a>
-            <a href={SITE.scholar}>Google Scholar ↗</a>
+          <div className="mt-6 flex flex-wrap gap-5">
+            <a className="link" href={paper.url}>{paper.source}</a>
+            <a className="link" href={SITE.scholar}>Google Scholar</a>
           </div>
           <p className="mt-10 border-t border-zinc-200 pt-5 dark:border-zinc-800">
             <Link href="/research">← {section.title}</Link>

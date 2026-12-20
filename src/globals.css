@@ -219,7 +219,37 @@
   }
 
   .link {
-    @apply text-blue-600 hover:underline hover:underline-offset-4 dark:text-blue-400;
+    color: inherit;
+    text-decoration-line: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 25%, transparent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+    transition: text-decoration-color 180ms ease;
+  }
+
+  .link:focus-visible {
+    text-decoration-color: color-mix(in srgb, currentColor 80%, transparent);
+  }
+
+  @media (hover: hover) {
+    .link:hover {
+      text-decoration-color: color-mix(in srgb, currentColor 80%, transparent);
+    }
+  }
+
+  .link:has(img, picture, video),
+  .link u {
+    text-decoration-line: none;
+  }
+
+  .link .inline-code {
+    display: inline;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .link {
+      transition: none;
+    }
   }
 
   .inline-code {

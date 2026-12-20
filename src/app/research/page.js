@@ -43,7 +43,7 @@ export default async function Research() {
             <section key={paper.title} className="mb-6">
               <p className="mb-1 text-sm text-gray-500 dark:text-zinc-400">{paper.venue}</p>
               <h2 lang={paper.lang}>
-                <Link className="underline underline-offset-4" href={'/research/' + paper.slug}>{paper.title}</Link>
+                <Link className="link" href={'/research/' + paper.slug}>{paper.title}</Link>
               </h2>
               <p className="mt-1 text-sm">{paper.authors.join(' · ')}</p>
             </section>
