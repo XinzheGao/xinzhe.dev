@@ -425,8 +425,8 @@
   },
   "posts:post-34:en": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-20T22:14:31.107Z",
+    "attempts": 3,
+    "startedAt": "2026-12-21T23:22:56.968Z",
     "errors": [
       {
         "at": "2026-12-19T19:25:23.919Z",
@@ -435,10 +435,14 @@
       {
         "at": "2026-12-20T22:14:39.836Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:23:07.403Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "ea49acb12517acf67bd1d142cd44a2ee69c66dda8dfb48747673a05d914345d3",
-    "finishedAt": "2026-12-20T22:14:39.836Z",
+    "finishedAt": "2026-12-21T23:23:07.403Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-34:ja": {
@@ -452,8 +456,8 @@
   },
   "posts:post-33:en": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-20T22:14:40.321Z",
+    "attempts": 3,
+    "startedAt": "2026-12-21T23:23:08.052Z",
     "errors": [
       {
         "at": "2026-12-19T19:33:37.064Z",
@@ -462,10 +466,14 @@
       {
         "at": "2026-12-20T22:14:54.593Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:23:19.544Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "d4f51d5089e2c054c5639d49b0ffc48edfcf3a4e811208010bd78d4e6f4f427e",
-    "finishedAt": "2026-12-20T22:14:54.593Z",
+    "finishedAt": "2026-12-21T23:23:19.544Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-33:ja": {
@@ -479,8 +487,8 @@
   },
   "posts:post-29:en": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-20T22:14:55.045Z",
+    "attempts": 3,
+    "startedAt": "2026-12-21T23:23:20.012Z",
     "errors": [
       {
         "at": "2026-12-19T19:37:54.349Z",
@@ -489,16 +497,20 @@
       {
         "at": "2026-12-20T22:15:05.836Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:23:34.465Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
-    "finishedAt": "2026-12-20T22:15:05.836Z",
+    "finishedAt": "2026-12-21T23:23:34.465Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-29:ja": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-20T22:15:05.837Z",
+    "attempts": 3,
+    "startedAt": "2026-12-21T23:23:34.466Z",
     "errors": [
       {
         "at": "2026-12-19T19:38:10.389Z",
@@ -507,10 +519,14 @@
       {
         "at": "2026-12-20T22:15:23.464Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:23:44.922Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
-    "finishedAt": "2026-12-20T22:15:23.464Z",
+    "finishedAt": "2026-12-21T23:23:44.922Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-32:en": {
@@ -533,8 +549,8 @@
   },
   "posts:post-31:en": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-20T22:15:24.829Z",
+    "attempts": 3,
+    "startedAt": "2026-12-21T23:23:45.775Z",
     "errors": [
       {
         "at": "2026-12-19T19:39:58.212Z",
@@ -543,16 +559,20 @@
       {
         "at": "2026-12-20T22:15:32.636Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:23:54.498Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
-    "finishedAt": "2026-12-20T22:15:32.636Z",
+    "finishedAt": "2026-12-21T23:23:54.498Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-31:ja": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-20T22:15:32.668Z",
+    "attempts": 3,
+    "startedAt": "2026-12-21T23:23:54.499Z",
     "errors": [
       {
         "at": "2026-12-19T19:40:20.785Z",
@@ -561,10 +581,14 @@
       {
         "at": "2026-12-20T22:15:40.055Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:24:01.288Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
-    "finishedAt": "2026-12-20T22:15:40.055Z",
+    "finishedAt": "2026-12-21T23:24:01.288Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-30:en": {
@@ -713,8 +737,8 @@
   },
   "posts:post-22:en": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-20T22:15:47.169Z",
+    "attempts": 3,
+    "startedAt": "2026-12-21T23:24:06.617Z",
     "errors": [
       {
         "at": "2026-12-19T19:48:39.387Z",
@@ -723,10 +747,14 @@
       {
         "at": "2026-12-20T22:15:56.709Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:24:17.827Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "b7f4bd359128f7ebf7e55094082f6db56e4c54a33ea5f64d06cd757d1690169c",
-    "finishedAt": "2026-12-20T22:15:56.709Z",
+    "finishedAt": "2026-12-21T23:24:17.827Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-22:ja": {
@@ -1069,30 +1097,38 @@
   },
   "posts:post-43:en": {
     "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-20T22:00:15.115Z",
+    "attempts": 2,
+    "startedAt": "2026-12-21T23:21:12.028Z",
     "errors": [
       {
         "at": "2026-12-20T22:00:39.593Z",
         "message": "Invalid translation shape or empty text"
-      }
-    ],
-    "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
-    "finishedAt": "2026-12-20T22:00:39.593Z",
-    "error": "Invalid translation shape or empty text"
-  },
-  "posts:post-43:ja": {
-    "state": "failed",
-    "attempts": 1,
-    "startedAt": "2026-12-20T22:00:39.597Z",
-    "errors": [
+      },
       {
-        "at": "2026-12-20T22:03:22.295Z",
+        "at": "2026-12-21T23:22:39.892Z",
         "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
-    "finishedAt": "2026-12-20T22:03:22.295Z",
+    "finishedAt": "2026-12-21T23:22:39.892Z",
+    "error": "Invalid translation shape or empty text"
+  },
+  "posts:post-43:ja": {
+    "state": "failed",
+    "attempts": 2,
+    "startedAt": "2026-12-21T23:22:39.899Z",
+    "errors": [
+      {
+        "at": "2026-12-20T22:03:22.295Z",
+        "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-21T23:22:50.009Z",
+        "message": "Invalid translation shape or empty text"
+      }
+    ],
+    "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
+    "finishedAt": "2026-12-21T23:22:50.009Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-40:en": {

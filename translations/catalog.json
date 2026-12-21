@@ -119028,6 +119028,344 @@
               "In the backend, what counts as a piece of content that can be maintained independently?"
             ],
             "locked": false
+          },
+          "block:43c2f6e1-253b-8138-a563-d7a0e8250376": {
+            "hash": "4024fea848f9d56efbba83e24aaa957b1697361b9fa01020c9042a3561e8b0f5",
+            "texts": [
+              "The early About page stored both body sections in the same record in the navigation page library. A single edit would leave only one page version, and it was difficult for the program to determine from that version alone which section the change occurred in. Now, the two body sections are stored separately in the \"About\" library, while the frontend still provides only one ",
+              " route. This change reduced the editing unit from a whole page to a module, and also made several previously implicit publishing rules verifiable."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8146-9ac8-e3957c06942a": {
+            "hash": "133eb6a25d00906f873bf349edfba422464f3116c4483528ac1a0f1e4ddd644c",
+            "texts": [
+              "1. Dividing the backend by editing tasks"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f6-9f61-c2fcc765c3bf": {
+            "hash": "308609c8386128dfb25beecfdd804169ae3ccf49954b54c07cdbea64a5efeb77",
+            "texts": [
+              "The admin homepage is organized around daily operations. Writing articles, updating your profile, and handling visitor messages each have their own entry point, while writing guidelines and maintenance notes are tucked away under \"More.\" These three columns address the question of where editors go to do things. What the program reads and who can access it follow a separate set of rules."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8129-a24c-d75ac60f62e7": {
+            "hash": "954ff5675ee1cabca3bf064c1b0de2172b6dde83888212e9bc9bba201c65bee6",
+            "texts": [
+              "Workspace",
+              "Content entry point",
+              "Main actions"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8124-b771-e808afa254b8": {
+            "hash": "a8a31c8964e4a530dd8812e2683e8d65507bbe14e26347ac537db83745a75bd4",
+            "texts": [
+              "Writing",
+              "Articles, essays, works",
+              "Edit posts, curate collections, schedule publishing"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81b1-8e05-dc061eeafedd": {
+            "hash": "d5f20ea846e85a383a4c53bd883857d4c12bd6c029980e83e9303fbd4a9f7a97",
+            "texts": [
+              "Personal Homepage",
+              "Academics, Journey, About",
+              "Maintain paper abstracts, experience, and personal introduction"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d8-be4a-de7f3a0697e8": {
+            "hash": "af5889cc638618638c4afb91dbb65906d74d767c7e57eb2dfc8bbdd0d8d293b5",
+            "texts": [
+              "Website Management",
+              "Direct message management, changelog, navigation pages",
+              "Handle incoming messages, record changes, and maintain section metadata"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81fc-93d7-fa15fee4912d": {
+            "hash": "0b1ad830b93d56b3a2acc28457dc7bfc1f57f1dd3262bb0f6eaf6f6fcc9d2f07",
+            "texts": [
+              "Take “Website Management” as an example. The changelog needs to be shown to readers, while private messages only need to be handled by the site maintainers. The two are adjacent in the backend, yet their data takes different paths. Conversely, “About” and “Changelog,” which belong to two separate workspaces, ultimately appear on the same webpage."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8189-a36b-eaf265b1e537": {
+            "hash": "4641d8e98bc749cdfbb20b285eab1e83a26c58610a2968a18b7918c83a71bfab",
+            "texts": [
+              "This separation is the starting point for this site's adoption of a Headless CMS. Notion provides the editing interface, structured properties, and body blocks, while the Next.js server side determines which records can be read and how they are assembled into pages. This allows us to keep using an off-the-shelf editor, at the cost of making field names, property types, and option values interfaces that the application needs to maintain."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8187-99f4-e5a35074c67f": {
+            "hash": "e3072353fcf212e5d4f2c2526ff6a4d0647f259c00f3b04e5bcea014deb83ab2",
+            "texts": [
+              "2. The same content has two read paths"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8166-b45b-c949d7857b68": {
+            "hash": "016f42108d3bb8cd3faebbace5311bf653288c17372ae8177738d3cad9d69670",
+            "texts": [
+              "When a reader opens the English About page, the server has to answer two questions: which modules are currently allowed to be displayed? And do those modules have published English versions? The first question is determined by Notion's current record, and the second is answered by the translation catalog loaded with the app."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f5-ba37-f971bfec41cd": {
+            "hash": "540715607cb91fad5ccf608f004e3126d376828dd5add4df1a2c20418a52f82f",
+            "texts": [
+              "Figure 1　Reading of public pages and backend translation"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81ff-a926-ce7cd7f50407": {
+            "hash": "068ba864606bfea04de4f81ba298377e48a8929760c7528f70971ab7853324a7",
+            "texts": [
+              "Processing stage",
+              "Page request",
+              "Background translation"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81ae-8850-cf7022ab71f7": {
+            "hash": "d439e395e79c4a03fd80abdce5c74cf09e8a129a8452308802979e387421dc54",
+            "texts": [
+              "Read",
+              "Filter modules by preview status",
+              "Only read published original text"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-817b-a6af-dbc130fe128d": {
+            "hash": "4aa6fc37920c1e7a4fc474dc75869c09a7746dce576e6a65b1ede9cf868fff92",
+            "texts": [
+              "Assemble",
+              "Read body by page version",
+              "Verify version again after reading body"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81aa-aff8-ce4053d2a1ab": {
+            "hash": "0e9b0bbc8b7fb41e40d224caa39bde24cc3db67f1988130f5f061c66def1bac3",
+            "texts": [
+              "Select",
+              "Read published translations by language",
+              "Decide whether to reuse based on hash and policy"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-818c-8d73-caba114edf4a": {
+            "hash": "18e2525bad323a7dfe48ae4729e4640c16a9b31095abe0cbc2c1970a6fb53201",
+            "texts": [
+              "Output",
+              "Render the page; fall back to Chinese when a translation is missing",
+              "Write to the translation directory and deploy with the application"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81be-89e2-e8c8ff53cdd8": {
+            "hash": "4c31e6d0987650f0ac37e04c012d47c72f3d4374e435793411f39c963a9e9ab4",
+            "texts": [
+              "Expand architecture diagram (Mermaid)"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-818d-b320-d21087a2af2f": {
+            "hash": "d7dcb65f36c0345180f1a3bcf47583a0c12d8c7b2cb47fe92ba7998703d56e34",
+            "texts": [
+              "Along the page request path,",
+              " first retrieve the visible modules, then read the body blocks, and finally call ",
+              ". Along the translation path,",
+              " read the published Chinese source text in the background, check the version, and update the translation catalog. When readers open the webpage, they do not need to wait for the model to generate text."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8175-adc6-d57dc6328b09": {
+            "hash": "372f842dd3f53b98bed30ffa2b78d9194c4050c45a99f23acc2f89f3c8fe6ca7",
+            "texts": [
+              "The time difference between the two paths produces an observable result. The Chinese summary has been updated, while the English page may still show the previous version of the translation. When troubleshooting this kind of issue, check the visibility of the Chinese record, the execution results of the translation task, and the translation directory used in deployment separately. Refreshing the body cache can affect only one of these parts."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8191-abd0-ddfd0733a9e6": {
+            "hash": "ec5ae0b0ef3d77bdab05f0290c9e488555cf0e7f3f0d005d410f23a9765466dd",
+            "texts": [
+              "3. Connect the editor and frontend with stable identifiers"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81b8-92c6-f1c7231caacd": {
+            "hash": "f5a9799b659992a7ab02dbc87011ecd0f3be8b51788bc95ffd14186ffb5efeb9",
+            "texts": [
+              "3.1 Module Identifiers, Titles, and Order"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8157-8cf3-d2270a857b1d": {
+            "hash": "9cbee3c5f71243a487805157439b3a7b76827b32e973cb01f493f5b928e8c644",
+            "texts": [
+              "The \"About\" library uses only five attributes to describe a module; the detailed content is written in the body of the record's page."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81ed-8e03-ff6a8bf30722": {
+            "hash": "6a14f141f9a9a89a33149252dbd41fc5efc9084330832e72df5db7554ca78d56",
+            "texts": [
+              "Property",
+              "Notion type",
+              "How the program uses it"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8184-bb42-d987a80d862f": {
+            "hash": "2a785ba37eb0ea039da02cda4f7e483181776e75887fb8e663b5a72bc9520769",
+            "texts": [
+              "Module identifier",
+              "Text",
+              "Only accepts me and site, used as the module identity"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-818a-885e-c94b36ed1709": {
+            "hash": "3109fb0a2f2839767593f39a98b5c888ecac0c23f98195ae345b1354483c00d6",
+            "texts": [
+              "Title",
+              "Title",
+              "Displayed as a first-level heading; must not be empty after trimming leading and trailing whitespace"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8141-9a98-e5056cb01223": {
+            "hash": "14722c66bb94b532bdcb3c057104d99d1e92e676ac2edf8b8ad9b6352748b02a",
+            "texts": [
+              "Display order",
+              "Number",
+              "Sort in ascending order; if left blank, use 99"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-811e-ab94-d269a07e2b66": {
+            "hash": "c2f0f13ba79f567a3143b63bf74036b611c7305a48b6972ac6dfdb2461978f51",
+            "texts": [
+              "Status",
+              "Status",
+              "Distinguish content being edited from published content"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8169-a281-d27b97d044e0": {
+            "hash": "e44aad3420dd71fe81ea43460950e939cffa40a3000408b1cea7a3405bd3a01e",
+            "texts": [
+              "Last edited",
+              "Last edited time",
+              "For editors to view; programs directly read the page's last_edited_time"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d5-90f8-cc778b625744": {
+            "hash": "c5b4bdfaa84590bfe3a4254e755d4b5ce849883387cdf7f602e4f3bfbd2903c2",
+            "texts": [
+              "Below is ",
+              " in ",
+              " mapping logic. Before entering this code, the query function has already retrieved the records, and the local function ",
+              " only accepts two agreed-upon identifiers."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81c1-93c6-c0705f693074": {
+            "hash": "944b5df9cb9ab88a147308a5b7a0f4baf379854500c91844ea318e96f462c59b",
+            "texts": [
+              "There are three constraints here that are easy to overlook."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8125-b0fb-e5018f603d93": {
+            "hash": "18b55a4b545153424644511b71c4a9a3c732895cc8e668ed827ad366285996fc",
+            "texts": [
+              "The title can be renamed.",
+              " The page uses ",
+              " plus the module identifier to generate an anchor. Even if “About Me” is changed to “Profile,” the original ",
+              " still works, and “Contact Me” still follows ",
+              " module."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81ce-b95f-df838b9f7e5b": {
+            "hash": "ddb613438f4207ca837c78505efbcaee96ab60470ed18f6cc1d3504992066dea",
+            "texts": [
+              "Sorting must be reproducible.",
+              " When two records have the same display order, the code performs a secondary comparison using identifiers, avoiding reliance on the order in which the API returns them. The default value of 99 also means that a module explicitly set to 100 will be sorted after modules with no specified order."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-814b-ba39-d2f60b08eb30": {
+            "hash": "23737cb5bbadc237f596f5e3297eff11ea5ad2aefba3784a4a072d27e53d42c6",
+            "texts": [
+              "Duplicates and unknown identifiers are two kinds of errors.",
+              " Unknown identifiers are filtered out. If two visible modules are both named ",
+              "，",
+              " an exception will be thrown. The former affects a single record, while the latter may cause the entire About page to enter fallback logic."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a3-936a-c172af44e0b1": {
+            "hash": "0e5d5dd50fb6d87e5c78fb6ce59f3ffbfa7c866bb502662de71c59650cb69e66",
+            "texts": [
+              "The cost of fixed identifiers is that expansion requires code changes. Creating a ",
+              " module directly in Notion will not display. If editors need to freely add sections in the future, the identifier validation, duplicate detection, and binding method for section-specific components will need to be redesigned."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8118-9123-dc162aacd74e": {
+            "hash": "df9e632c2d1edc5a8f10c61ad98bd6562c5a62187bc864bfe9f2373ecc1583c1",
+            "texts": [
+              "3.2 Which content is worth building a separate database"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-817d-9bc4-c1547772e3cb": {
+            "hash": "bcd0e5bc89b4b7fa2fe523d9b6fd9d55e1607a787dc020db4823cc293b3d002d",
+            "texts": [
+              "Similarly for grouping content, article collections take a lighter approach. An article can be grouped via the single-select property \"Collection\", and then use \"Collection Order\" to specify reading order.",
+              " Paths are constructed using option IDs, so renaming a collection can preserve the original entry point. When sorting, articles with a sequence number come first; if the sequence numbers are the same, compare the link names."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81b3-b9b3-d8058fc3fd70": {
+            "hash": "fe922051f86c81c7620e1a70c4d2d3d516cd94ff13d20c176dc3adc47775c39e",
+            "texts": [
+              "Currently, a collection only needs a name and the order of its members, so a single-select property is sufficient. In the future, if the collection itself also needs an author, a cover, a long-form introduction, and its own publication date, it will have its own lifecycle, and it would be more reasonable to split it into a separate database at that point."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a5-98bf-e7f52b90e20a": {
+            "hash": "243712c89b9e0cc5be7ad62c0bb03e74ba2e07300db342159aab6760c3dd829e",
+            "texts": [
+              "The changelog demonstrates exactly the opposite. Each log entry needs its own date, title, body, and publication status, so it is stored separately. The program maps the auto-generated number to ",
+              ", for querying and translation. Readers still open ",
+              "About This Site's Changelog",
+              " to read more.",
+              "A piece of content requiring a stable identity does not mean it necessarily needs a separate URL."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8138-b5fe-e0fd3181994f": {
+            "hash": "2941022abb76f0a62805dc3f4b7f9ca8daccf6e8c535e2d95f019c0cea7b9a66",
+            "texts": [
+              "4. Public visibility is determined by the server side"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8194-915a-ce5a3a261513": {
+            "hash": "1559760b57b8ed13af014747bfa5148b01a6191bbda39de22d022686db8ba5a4",
+            "texts": [
+              "Notion views can separate articles awaiting publication from drafts, making it easier for editors to check progress. When the website queries the data source via the API, it still needs to independently determine whether each record can be made public. Otherwise, even if a draft is hidden from the list, the detail page may still find it via its link name."
+            ],
+            "locked": false
           }
         }
       },
