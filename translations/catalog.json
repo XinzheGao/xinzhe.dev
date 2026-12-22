@@ -38879,6 +38879,867 @@
               "空の練習用ディレクトリにテキストを1つ用意する。"
             ],
             "locked": false
+          },
+          "block:43b2f6e1-253b-81a4-bbb6-d82c41757957": {
+            "hash": "27b129a5dc96adf56d84b8dda294c48a0dcdb5f38ebf8655b5c72a8505939835",
+            "texts": [
+              "コロンの左側はホスト側のディレクトリ、右側はコンテナ内のパスです。末尾の ",
+              " はコンテナが読み取り専用であることを示します。ここでエディターを使って本機のファイルを変更し、最後の行を実行すると、新しいコンテナでも変更を読み取れます。パソコン上で直接編集する必要がある設定やソースコードは、このようにマウントするのに適しています。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81ed-9b5b-cbde4e054003": {
+            "hash": "6849517f28d7326a8f681004de20b174d3c80a5464cc5b8ffaa714eefcf9ec95",
+            "texts": [
+              "Docker にデータディレクトリを管理させる"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81cc-aabb-ce38b00d9cc0": {
+            "hash": "4987a04038f123171cc9d6b116fe3e5a4fe95abeadcd984e427e718e845d9e68",
+            "texts": [
+              "最初のコンテナはファイルを書き終えた後に削除されましたが、2つ目のコンテナはまだ出力できます ",
+              "、なぜなら同じ名前付きボリュームをマウントしているからです。マウント情報の確認には ",
+              "。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8169-a170-f6bac8bd2769": {
+            "hash": "80998a34888e10113234dc81f7b3e50fd9d341baf12d3b7b5c39f39059f37d9a",
+            "texts": [
+              "ファイルが突然消えたときはまずマウントポイントを確認する"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8163-a12b-fc2a6e9c2c84": {
+            "hash": "f6bade09533b23b4eb02d6b63907430781ef49ff56fab237d697dc39e12d6dd1",
+            "texts": [
+              "イメージに元々 ",
+              "、さらにローカルディレクトリを ",
+              "、元の内容が隠れてしまいます。同じイメージからマウントなしのコンテナをもう一つ起動して、両側のディレクトリ内容を比較できます。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81ff-b719-cbc870362cd6": {
+            "hash": "e86582c6cf7d3c616c036328f4a286c7b9ec379543c9e9483dbd58a94ee6337b",
+            "texts": [
+              "永続化はデータをコンテナ間で保持できるようにするだけです。誤った書き込みもそのまま残るので、重要なデータはやはり別途バックアップが必要です。"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8140-97e3-fec96931300b": {
+            "hash": "b54d30d25fba84014725f941fb435bb5e1f84ad25b3c32d946a6919809ea832e",
+            "texts": [
+              "Docker ストレージノート参考"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8158-9445-c61d107584fc": {
+            "hash": "d98b8fb0503c9305ff965c41531ef64928186d6389c4a4748fa466bf13ce08cf",
+            "texts": [
+              "2025 年 4 月 20 日の Docker 学習ノートから整理したもので、コマンド例は整理時に補足しています。"
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
+          "policy": "10de8c063597994d1de33bafd8368ecd36ecc66cebf585c1b992410ee384e4b1",
+          "generatedAt": "2026-12-22T19:49:10.398Z",
+          "document": {
+            "id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9",
+            "title": "05｜コンテナを削除した後、データはまだ残っていますか？",
+            "slug": "post-29",
+            "series": {
+              "id": "b3cac551-f4bc-4c52-a185-d4057c36c7fd",
+              "name": "Docker 学习笔记",
+              "color": "blue"
+            },
+            "seriesOrder": 5,
+            "date": "2025-04-20",
+            "seo": {
+              "title": "05｜コンテナを削除した後、データはまだ残っていますか？",
+              "description": "2つの一時コンテナで同じファイルを読み書きし、ディレクトリマウント、名前付きボリューム、コンテナの書き込み可能レイヤーを比較する。"
+            },
+            "sys": {
+              "firstPublishedAt": "2025-04-20",
+              "publishedAt": "2026-12-20T09:43:00.000Z"
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81d6-8478-d37cbf6a3136",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "永続化を最も誤認しやすい実験は、コンテナを停止してから再起動し、ファイルがまだ存在するかどうかを確認するものだ。コンテナが削除されていない限り、そのコンテナ自身の書き込み可能レイヤーも保持される。データがコンテナから独立しているかどうかを検証するには、別のコンテナに切り替えて読み取ればよい。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "永続化を最も誤認しやすい実験は、コンテナを停止してから再起動し、ファイルがまだ存在するかどうかを確認するものだ。コンテナが削除されていない限り、そのコンテナ自身の書き込み可能レイヤーも保持される。データがコンテナから独立しているかどうかを検証するには、別のコンテナに切り替えて読み取ればよい。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8145-b4f2-d9b07a7f3f93",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_2",
+                  "heading_2": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "ローカルのディレクトリをマウントする",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "ローカルのディレクトリをマウントする",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-811e-afb7-ce4d36098aa0",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "空の練習用ディレクトリにテキストを1つ用意する。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "空の練習用ディレクトリにテキストを1つ用意する。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8138-8b5b-e392405d360e",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "code",
+                  "code": {
+                    "caption": [],
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "mkdir -p sample\nprintf 'hello from Mac\\n' > sample/note.txt\ndocker run --rm -v \"$PWD/sample:/work:ro\" alpine cat /work/note.txt",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "mkdir -p sample\nprintf 'hello from Mac\\n' > sample/note.txt\ndocker run --rm -v \"$PWD/sample:/work:ro\" alpine cat /work/note.txt",
+                        "href": null
+                      }
+                    ],
+                    "language": "bash"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81a4-bbb6-d82c41757957",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "コロンの左側はホスト側のディレクトリ、右側はコンテナ内のパスです。末尾の ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "コロンの左側はホスト側のディレクトリ、右側はコンテナ内のパスです。末尾の ",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "ro",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": true,
+                          "color": "default"
+                        },
+                        "plain_text": "ro",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": " はコンテナが読み取り専用であることを示します。ここでエディターを使って本機のファイルを変更し、最後の行を実行すると、新しいコンテナでも変更を読み取れます。パソコン上で直接編集する必要がある設定やソースコードは、このようにマウントするのに適しています。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": " はコンテナが読み取り専用であることを示します。ここでエディターを使って本機のファイルを変更し、最後の行を実行すると、新しいコンテナでも変更を読み取れます。パソコン上で直接編集する必要がある設定やソースコードは、このようにマウントするのに適しています。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81ed-9b5b-cbde4e054003",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_2",
+                  "heading_2": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Docker にデータディレクトリを管理させる",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Docker にデータディレクトリを管理させる",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-814b-967a-c6c96a6bcfad",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "code",
+                  "code": {
+                    "caption": [],
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "docker volume create notes-data\ndocker run --rm -v notes-data:/data alpine sh -c 'echo first > /data/entry.txt'\ndocker run --rm -v notes-data:/data:ro alpine cat /data/entry.txt",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "docker volume create notes-data\ndocker run --rm -v notes-data:/data alpine sh -c 'echo first > /data/entry.txt'\ndocker run --rm -v notes-data:/data:ro alpine cat /data/entry.txt",
+                        "href": null
+                      }
+                    ],
+                    "language": "bash"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81cc-aabb-ce38b00d9cc0",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "最初のコンテナはファイルを書き終えた後に削除されましたが、2つ目のコンテナはまだ出力できます ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "最初のコンテナはファイルを書き終えた後に削除されましたが、2つ目のコンテナはまだ出力できます ",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "first",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": true,
+                          "color": "default"
+                        },
+                        "plain_text": "first",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "、なぜなら同じ名前付きボリュームをマウントしているからです。マウント情報の確認には ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "、なぜなら同じ名前付きボリュームをマウントしているからです。マウント情報の確認には ",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "docker volume inspect notes-data",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": true,
+                          "color": "default"
+                        },
+                        "plain_text": "docker volume inspect notes-data",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8169-a170-f6bac8bd2769",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_2",
+                  "heading_2": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "ファイルが突然消えたときはまずマウントポイントを確認する",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "ファイルが突然消えたときはまずマウントポイントを確認する",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8163-a12b-fc2a6e9c2c84",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "イメージに元々 ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "イメージに元々 ",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "/work/default.txt",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": true,
+                          "color": "default"
+                        },
+                        "plain_text": "/work/default.txt",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "、さらにローカルディレクトリを ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "、さらにローカルディレクトリを ",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "/work",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": true,
+                          "color": "default"
+                        },
+                        "plain_text": "/work",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "、元の内容が隠れてしまいます。同じイメージからマウントなしのコンテナをもう一つ起動して、両側のディレクトリ内容を比較できます。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "、元の内容が隠れてしまいます。同じイメージからマウントなしのコンテナをもう一つ起動して、両側のディレクトリ内容を比較できます。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81ff-b719-cbc870362cd6",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "永続化はデータをコンテナ間で保持できるようにするだけです。誤った書き込みもそのまま残るので、重要なデータはやはり別途バックアップが必要です。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "永続化はデータをコンテナ間で保持できるようにするだけです。誤った書き込みもそのまま残るので、重要なデータはやはり別途バックアップが必要です。",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8140-97e3-fec96931300b",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Docker ストレージノート参考",
+                          "link": {
+                            "url": "https://docs.docker.com/engine/storage/"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Docker ストレージノート参考",
+                        "href": "https://docs.docker.com/engine/storage/"
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8158-9445-c61d107584fc",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-8129-ad86-ea80ef9201c9"
+                  },
+                  "created_time": "2026-12-19T15:50:00.000Z",
+                  "last_edited_time": "2026-12-19T15:50:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "quote",
+                  "quote": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "2025 年 4 月 20 日の Docker 学習ノートから整理したもので、コマンド例は整理時に補足しています。",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "2025 年 4 月 20 日の Docker 学習ノートから整理したもので、コマンド例は整理時に補足しています。",
+                        "href": null
+                      }
+                    ],
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
           }
         }
       }
@@ -63357,6 +64218,725 @@
               "Verify fields with a minimal example"
             ],
             "locked": false
+          },
+          "block:43b2f6e1-253b-81fa-94cc-e0ed26a29510": {
+            "hash": "15a993c09557521eae17046125a495b57f76477fab559ff747ff41de60ff4f68",
+            "texts": [
+              "Only two demo fields are retained below. Pass in a test address you control, first use ",
+              " to inspect the request, then decide whether to actually submit."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-813f-b9dd-f0ba84f50a6a": {
+            "hash": "837d8f8744ca43b549d34324de0ba03683d231a7534cb2b1a397536cb1ac9995",
+            "texts": [
+              "Here a plain string object is used as ",
+              ", letting Apps Script generate the form request. If the receiving end requires JSON, the encoding method must be adjusted accordingly."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81b9-92c6-fae6f67a8790": {
+            "hash": "e8e96bba07869aa26add00c2928dbea3c3d62cd6825fd52ad4d3d52a23f34f8d",
+            "texts": [
+              "How to tell if the submission was successful"
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8145-88a7-f64cdcd2f116": {
+            "hash": "5d0b9e96e2a1b03cc5fb01e3216d7fdac700f4c8dd388ff403a78135f894e24d",
+            "texts": [
+              "When testing, first verify the fields actually received by the server, then check the business result. A 200 response may also just re-render the form; for redirects, verify the redirect target. For flows that require login or dynamic tokens, use the authorization method provided by the service, and avoid pasting browser sessions into scripts."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-8118-bb12-c16cf3888537": {
+            "hash": "fd32443bd413c988c12c72850e7a01f83d643f6b35434ba4095f0378b059dc25",
+            "texts": [
+              "This note records the form submission steps that were used to resolve the issue at the time. Whether the email was actually delivered still needs to be confirmed separately on the recipient side. To avoid triggering the email again, first verify the result of the previous submission before retrying."
+            ],
+            "locked": false
+          },
+          "block:43b2f6e1-253b-81ed-8076-f59a6a1eaa73": {
+            "hash": "bfc23c464d3d83dd65aaddd3a294812cb1645d3ef8763b106f184c4cd4fe5b42",
+            "texts": [
+              "Google Apps Script · UrlFetchApp Reference"
+            ],
+            "locked": false
+          }
+        },
+        "status": "succeeded",
+        "locked": false,
+        "published": {
+          "sourceHash": "b7f4bd359128f7ebf7e55094082f6db56e4c54a33ea5f64d06cd757d1690169c",
+          "policy": "e3e9d04be698df8e36999e971e845bba2a83049e7928e3ce9db547a882541a98",
+          "generatedAt": "2026-12-22T19:49:56.493Z",
+          "document": {
+            "id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be",
+            "title": "Automated Form Data Processing Based on Google Apps Script",
+            "slug": "post-22",
+            "date": "2024-04-06",
+            "seo": {
+              "title": "Automated Form Data Processing Based on Google Apps Script",
+              "description": "Starting from a Paiza email task, this records how to identify form fields, send POST requests, and check responses."
+            },
+            "sys": {
+              "firstPublishedAt": "2024-04-06",
+              "publishedAt": "2026-12-20T09:44:00.000Z"
+            },
+            "content": {
+              "blocks": [
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81c0-9631-da819af7e34a",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "The teacher once gave me an assignment: use Google Apps Script to automatically fetch Paiza emails. I overcomplicated the problem and went around in circles for a long time. In the end, thanks to Chris's reminder, I went back and looked at what the browser actually sent at the moment I clicked the submit button on the web page.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "The teacher once gave me an assignment: use Google Apps Script to automatically fetch Paiza emails. I overcomplicated the problem and went around in circles for a long time. In the end, thanks to Chris's reminder, I went back and looked at what the browser actually sent at the moment I clicked the submit button on the web page.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81b1-a9f2-c0e3ea9112dd",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_2",
+                  "heading_2": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Starting with a single manual commit",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Starting with a single manual commit",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-819d-8b07-fdc016835d73",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Open Network in Chrome DevTools and submit a form you have permission to operate once as normal. After finding the corresponding request, confirm the target URL, method, and content type in Headers, then check Form Data in Payload.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Open Network in Chrome DevTools and submit a form you have permission to operate once as normal. After finding the corresponding request, confirm the target URL, method, and content type in Headers, then check Form Data in Payload.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81c6-9797-dc95b137572f",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "image",
+                  "image": {
+                    "caption": [],
+                    "type": "file",
+                    "file": {}
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-818d-93bc-f2e5ef993c7c",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Each row in the screenshot is a field. What you see on the page is the button label, but what the server receives is the field name and value. Once you distinguish between the two, what the script needs to do becomes clear.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Each row in the screenshot is a field. What you see on the page is the button label, but what the server receives is the field name and value. Once you distinguish between the two, what the script needs to do becomes clear.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8158-8b20-dbefb90e9534",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_2",
+                  "heading_2": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Verify fields with a minimal example",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Verify fields with a minimal example",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81fa-94cc-e0ed26a29510",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Only two demo fields are retained below. Pass in a test address you control, first use ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Only two demo fields are retained below. Pass in a test address you control, first use ",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "getRequest",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": true,
+                          "color": "default"
+                        },
+                        "plain_text": "getRequest",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": " to inspect the request, then decide whether to actually submit.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": " to inspect the request, then decide whether to actually submit.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81ba-9884-d056fb1535cf",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "code",
+                  "code": {
+                    "caption": [],
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "function submitFormData(url, send = false) {\n  const options = {\n    method: 'post',\n    payload: { key1: 'value1', key2: 'value2' },\n    muteHttpExceptions: true,\n    followRedirects: false\n  };\n  if (!send) {\n    const req = UrlFetchApp.getRequest(url, options);\n    return [req.method, req.contentType];\n  }\n  const response = UrlFetchApp.fetch(url, options);\n  return response.getResponseCode();\n}",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "function submitFormData(url, send = false) {\n  const options = {\n    method: 'post',\n    payload: { key1: 'value1', key2: 'value2' },\n    muteHttpExceptions: true,\n    followRedirects: false\n  };\n  if (!send) {\n    const req = UrlFetchApp.getRequest(url, options);\n    return [req.method, req.contentType];\n  }\n  const response = UrlFetchApp.fetch(url, options);\n  return response.getResponseCode();\n}",
+                        "href": null
+                      }
+                    ],
+                    "language": "javascript"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-813f-b9dd-f0ba84f50a6a",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Here a plain string object is used as ",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Here a plain string object is used as ",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "payload",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": true,
+                          "color": "default"
+                        },
+                        "plain_text": "payload",
+                        "href": null
+                      },
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": ", letting Apps Script generate the form request. If the receiving end requires JSON, the encoding method must be adjusted accordingly.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": ", letting Apps Script generate the form request. If the receiving end requires JSON, the encoding method must be adjusted accordingly.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81b9-92c6-fae6f67a8790",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "heading_2",
+                  "heading_2": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "How to tell if the submission was successful",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "How to tell if the submission was successful",
+                        "href": null
+                      }
+                    ],
+                    "is_toggleable": false,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8145-88a7-f64cdcd2f116",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "When testing, first verify the fields actually received by the server, then check the business result. A 200 response may also just re-render the form; for redirects, verify the redirect target. For flows that require login or dynamic tokens, use the authorization method provided by the service, and avoid pasting browser sessions into scripts.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "When testing, first verify the fields actually received by the server, then check the business result. A 200 response may also just re-render the form; for redirects, verify the redirect target. For flows that require login or dynamic tokens, use the authorization method provided by the service, and avoid pasting browser sessions into scripts.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-8118-bb12-c16cf3888537",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "This note records the form submission steps that were used to resolve the issue at the time. Whether the email was actually delivered still needs to be confirmed separately on the recipient side. To avoid triggering the email again, first verify the result of the previous submission before retrying.",
+                          "link": null
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "This note records the form submission steps that were used to resolve the issue at the time. Whether the email was actually delivered still needs to be confirmed separately on the recipient side. To avoid triggering the email again, first verify the result of the previous submission before retrying.",
+                        "href": null
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                },
+                {
+                  "object": "block",
+                  "id": "43b2f6e1-253b-81ed-8076-f59a6a1eaa73",
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "43b2f6e1-253b-81a2-ab02-fe4eea1339be"
+                  },
+                  "created_time": "2026-12-19T15:48:00.000Z",
+                  "last_edited_time": "2026-12-19T15:48:00.000Z",
+                  "created_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "last_edited_by": {
+                    "object": "user",
+                    "id": "c2ede400-1c61-45fa-b7ef-5bd3c3a7d8d2"
+                  },
+                  "has_children": false,
+                  "in_trash": false,
+                  "type": "paragraph",
+                  "paragraph": {
+                    "rich_text": [
+                      {
+                        "type": "text",
+                        "text": {
+                          "content": "Google Apps Script · UrlFetchApp Reference",
+                          "link": {
+                            "url": "https://developers.google.com/apps-script/reference/url-fetch/url-fetch-app"
+                          }
+                        },
+                        "annotations": {
+                          "bold": false,
+                          "italic": false,
+                          "strikethrough": false,
+                          "underline": false,
+                          "code": false,
+                          "color": "default"
+                        },
+                        "plain_text": "Google Apps Script · UrlFetchApp Reference",
+                        "href": "https://developers.google.com/apps-script/reference/url-fetch/url-fetch-app"
+                      }
+                    ],
+                    "icon": null,
+                    "color": "default"
+                  },
+                  "archived": false,
+                  "children": []
+                }
+              ]
+            }
           }
         }
       },
@@ -119364,6 +120944,398 @@
             "hash": "1559760b57b8ed13af014747bfa5148b01a6191bbda39de22d022686db8ba5a4",
             "texts": [
               "Notion views can separate articles awaiting publication from drafts, making it easier for editors to check progress. When the website queries the data source via the API, it still needs to independently determine whether each record can be made public. Otherwise, even if a draft is hidden from the list, the detail page may still find it via its link name."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8153-a8de-fd4f08e15a89": {
+            "hash": "2d6cade9189a3f24175e153606914f745b552e09f7de434c60d5f38ae74c7e49",
+            "texts": [
+              " 's ",
+              " adds a status condition to the request; once it returns, then ",
+              " checks whether the record is valid. The article also has another layer of validation, excerpted below from ",
+              "."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81b5-bd68-d4fa2c3c6714": {
+            "hash": "66099f3e8d9f10258fd1cace0c819f4e75c1a18fe33aa1149be0a72a7e3ef415",
+            "texts": [
+              "The article library currently uses a formula property to generate link names. The read function can parse the string returned by the formula and then validate the format. Even in preview mode, articles that are missing a title or have an invalid link name cannot pass this step."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8185-aa96-fcc960bdb488": {
+            "hash": "d5462cd794499456356a9c60d47350bac72b42837b8f5e39e25731f11af7cc21",
+            "texts": [
+              "The publish date, then, has two different semantics. When only a date is filled in,",
+              " the current time is converted to the local calendar date in Shanghai before comparison. When a specific time is filled in, it is compared as a timestamp. Suppose the post status has been set to \"Published\" and the publish date is only December 20, 2026; then 23:59:59 Beijing time on the 19th is not yet public, and once midnight is crossed, the check passes. When the actual page refreshes also depends on the query cache and subsequent requests."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8100-a764-f18df53c6c21": {
+            "hash": "27fab32935a28cab539a0d420f79efd69c8ba6f080d2aa191ac051fe81ce5978",
+            "texts": [
+              "The “About” collection has no publication date field, so this set of article rules cannot be applied as-is. It relies on status to control visibility, then validates the identifier and title. The changelog uses its own “updated date” and automatic numbering. Extracting the shared visibility check while letting each content type keep its own constraints avoids adding a publication date with no business meaning to a personal profile."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e1-9157-db1857b8bc3e": {
+            "hash": "23cdfb5ba6f9fc57fa83b8423ac2f1b2b5b17726b4f9f4c90efc03fdb6333d26",
+            "texts": [
+              "5. When retracting a paper, null results also have a clear meaning"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-817d-a652-de24a64eeb57": {
+            "hash": "bdbc7755868df5bf7138bef7c48441bad4cf211589d2e8a30e61d1cade183498",
+            "texts": [
+              "When migrating to the new library, the navigation page library retained the old version's About body text. If the new library is temporarily unavailable, you can try reading the old version. But there is a risk here: after editors proactively remove the two introductory sections, the new library likewise has no content to display."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81b5-b3c1-ef99faa7e9c6": {
+            "hash": "48b4569cbe5921ecc5e3b7b97006518b7e2ea5a06708d2c2579d42ee64ab3020",
+            "texts": [
+              " in ",
+              " handle successful returns and exceptions separately."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-818d-94ea-c72e00e7134f": {
+            "hash": "ce1b81329cecf2266c117229861a82f9d8c1157f92bcc6d4138b1dbb407596ed",
+            "texts": [
+              "The key to understanding this function is ",
+              " where it is located. As long as the process finishes normally, it will return immediately even if the array length is zero. If you change it to “return only when the array is non-empty,” when an editor removes the last module, the old introduction may reappear."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8169-998c-d9bc0c607e90": {
+            "hash": "bd642a00c69475db1164c3f7e39358c238d6c26b7aecc4b7d49e93e46c1b057f",
+            "texts": [
+              "Figure 2 Data source selection on the About page"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-815a-af66-db398975f51f": {
+            "hash": "0ab54d8bb49fd614cbf870fd25fcbd5518f24fdc94690efbe300df208526da20",
+            "texts": [
+              "New library status",
+              "Module source"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81de-82ee-de9fb8c9068d": {
+            "hash": "4a4e9728c73e994b131f40f13b67e60a4ed8e3d71c2a64b6c843532aeffc2583",
+            "texts": [
+              "Query succeeded, visible records found",
+              "Only valid modules returned by the new library are displayed"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81ba-b894-c54ed56e5ef1": {
+            "hash": "567ba8f2e9519154fb1030ee4593cbd821af2459d9763f2991d6857c2a037b0d",
+            "texts": [
+              "Query succeeded, no visible records",
+              "Keep empty results"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8152-a2ca-c81a005afecb": {
+            "hash": "889e9779507c293ca25dbffb12b32606d270413ad5f6a41268ae4299a7ae9e3c",
+            "texts": [
+              "Not configured, or an error is thrown during assembly",
+              "Attempting to read the old page, still need to pass the visibility check"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8130-b37e-f32a2311ff36": {
+            "hash": "4388c7c9d56ece87c8263bb7b333717c91fb5fc23c300c55ee4d9d1dd1c8bfd5",
+            "texts": [
+              "Expand fallback flowchart (Mermaid)"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81fc-bcec-e9f889291276": {
+            "hash": "2cd00bc4a9ef9ef115cb86c9859c8fb2d027ac26ee50da5fafd2a73d1fc1f774",
+            "texts": [
+              "The empty array here only means the introduction module is empty. The page component is rendered separately outside the module loop ",
+              "，so the changelog can still appear independently."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8169-9d8b-f9e16b41e58a": {
+            "hash": "747dd5988a10ef8d2048c826d733929f65edaa83246b59927baf1d391b8e9afb",
+            "texts": [
+              "The current implementation still has one area worth improving. Exception handling covers querying, mapping, body reading, and localization. If any one of these steps throws an error, it may fall back to the old version. A duplicate identifier is a data configuration error, yet it follows the same branch as a service failure. If the old page is still published, visitors may see an outdated introduction."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8148-8726-ea102904bee6": {
+            "hash": "4aaac3bec9260fee263ff45e23639c5427f7e658f5908a204a1295e25a8cd727",
+            "texts": [
+              "A safer approach is to limit rollback to explicitly allowed failure types, log errors separately for duplicate identifiers, and remove the old public copy once the migration is stable. For content that needs to be fully taken offline, also check whether the old page retains the same text."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81aa-8212-d0ba0f1d2955": {
+            "hash": "5beff22c016af099171fe6f3fad8b58e9a790c9b9a1703e66e4a4a98bbafa05f",
+            "texts": [
+              "6. If you change one line of the bio, what gets updated in the cache and in the translation respectively?"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8154-ba4e-c13d050fe92f": {
+            "hash": "87e5ebfb4a36d801d69567b03ec0bf564c027f05e28cf7a4e34f446699e2ae9e",
+            "texts": [
+              "After separating \"About Me\" and \"About This Site,\" we can observe three different signals of change in each."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8124-8a83-ebd5c0ddfe6c": {
+            "hash": "81898028ff008f1f4796f1c5303b468867c1f9849ea5564082f23e6238769d0e",
+            "texts": [
+              "Judgment target",
+              "Basis used",
+              "Triggered action"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f5-8a3b-fb4e215d0b5e": {
+            "hash": "d5df6afd23f257ca2cf8b18739c701e52f1a4e08ca3683fb151c779f35cccb04",
+            "texts": [
+              "Whether the body block needs to be re-read",
+              "Page ID and last edit time",
+              "Switch to the body cache for the corresponding version"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8116-8f8a-ef21af0fee18": {
+            "hash": "527fceea0f831b9dddd91a441e205c926b6b4a3065a7d0956b0b5000d913a292",
+            "texts": [
+              "Whether the translation needs updating",
+              "Source content hash and translation strategy",
+              "Reuse the translation or continue checking text fragments"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f3-acd4-dea6c4a6e22b": {
+            "hash": "53804c8e513b71f5105856db7e460f84b2467d0a8453c6d95f6ffe19ffa8aee3",
+            "texts": [
+              "Which language should the request display",
+              "Document key, target language, and published translation",
+              "Select a target language or display Chinese"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f6-ab8a-d5e6d82ff337": {
+            "hash": "182e6911e23aa461c62720e54242f9e8a5660d7f5bee4d853a06ace883bf28c9",
+            "texts": [
+              "6.1 Body cache partitioned by page version"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d7-965c-d9254855f333": {
+            "hash": "8550518814777454d6cb055341e343d921e2819f912dd2851a6c214b5e3b0335",
+            "texts": [
+              " Use ",
+              " as part of the cache key, with a revalidation interval of 1,800 seconds. Load directly for previews or when the version number is missing. Here, ",
+              " comes from the page's ",
+              " , and the internal object retains ",
+              " as the name, whose meaning differs from the article's publication date."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d3-b460-ed67e2672bf8": {
+            "hash": "9365226312e54e7b83860fba1d1ebe79d73b1557dec16be1d6a9c68aff4602f4",
+            "texts": [
+              "Assume only editing ",
+              " body text. After the query reads the new version,",
+              " uses a new cache key,",
+              " can still hit the existing cache. What is saved here is the overhead of repeatedly reading the body block; the module list still needs to be queried, and it may be read again after the cache expires."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-812b-8dda-defbdf8aac96": {
+            "hash": "7015d728398708bf37b493e2f4d0472b45697fe1ca1af66db99c5f614999c4dc",
+            "texts": [
+              "6.2 Changes in edit time do not necessarily require retranslation"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-815d-ae76-c33cc14840f5": {
+            "hash": "7ae2a1a04258f8610f5f16de7dfa2e0cead05c8811462f1bac767a96c2c13510",
+            "texts": [
+              "Translation tasks respectively use ",
+              " and ",
+              " to locate the two documents.",
+              " After reading the body, it fetches the metadata once more. If the record has been taken down or the version has changed during this period, the task discards this result and waits for the next round to read again, avoiding combining the old title with the new body."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8160-b26d-e7aa8e63fbdb": {
+            "hash": "3ee571f786f45c4e89821d1d3baf3d0ca878d3bd64d30bef04298787ce69f97c",
+            "texts": [
+              "Next,",
+              " will, before calculating the hash, filter ",
+              " , edit time, and other metadata. The page version may update only when the display order changes, but the sort value is in the filtered ",
+              " . As long as the other valid content of the source text and the translation strategy remain unchanged, the existing translation can be reused."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-816a-ba99-e28c47d0fd48": {
+            "hash": "14a277a80c2e27ceebbac84b3170283068deaf6e2af981852f52e6ec6e46e94a",
+            "texts": [
+              "If a sentence in the introduction is modified, the document hash changes. The program then computes fingerprints based on each segment's text, path, and policy, and reuses matching old segments. A segment itself may contain multiple blocks of rich text, so changing one sentence does not necessarily mean only that sentence is sent. When a manually locked segment changes, the task enters a pending review state."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81d7-89b2-c14c7b7d6ea6": {
+            "hash": "71384da0fbe753e9e911c2d005b54af3ed7b012c23aed7a67dd5046accf39490",
+            "texts": [
+              "6.3 The request only selects translations that have already been published"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8163-8947-c24cf9ad4435": {
+            "hash": "4570bbae00da604fefc6dbc5079846cb3767e5326eec289767e96ece863afd81",
+            "texts": [
+              " Query the catalog using document type and ID."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81c0-a4f0-ee943ac0d97a": {
+            "hash": "e8310250135c3a2507ffa7e3366453182d4da58960d1caf6bb5c4dd989401199",
+            "texts": [
+              "This code distinguishes between \"missing translation\" and \"stale translation still present.\" The former displays Chinese and marks it as missing; the latter can still read the published version. For information that changes frequently and must take effect in all three languages simultaneously, the current strategy cannot guarantee switching at the same moment. If such a need exists, you would need to add cross-language publishing conditions, or check the source version corresponding to the translation at render time."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8110-b522-f4fef5412296": {
+            "hash": "6f95e198da3c378313f0dcbe7b5c0f5f9c59085e077671379522eb9b2459ee4a",
+            "texts": [
+              "7. Keep private messages outside the public content workflow"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-814f-8ca1-f85df620b5d5": {
+            "hash": "2009a2258e22252c6a4379d2c7993bc772475834fbd8a02842a1f58f2862d2d4",
+            "texts": [
+              "Direct message management and the changelog share the admin entry point, but visitor-submitted email addresses and messages must not enter the public list or translation tasks. At least two boundaries must be checked here."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-813b-ab29-e76b698e15ca": {
+            "hash": "7b5dbbe382fa0dbc5e9c22664d46a4fb06f267d2eb043a9e5a6b623feacac2e3",
+            "texts": [
+              "First, the scope of data sources.",
+              " explicitly lists the eight categories of content allowed to be read; direct messages are not included. The website content client uses ",
+              " , while the direct message handler ",
+              " reads a separate ",
+              " and ",
+              ". These configurations allow the application to use different integration identities. The actual isolation effect still needs to be verified in Notion by checking the databases that the two integrations are authorized to access; the variable names themselves cannot prove the scope of authorization."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a6-8305-c3884b649a92": {
+            "hash": "802ca79edab2a84972ba8d28f98ad2c7cb9b5b175137e8ac8b438ee16962f6cf",
+            "texts": [
+              "其次是业务状态。私信处理函数根据来信编号查询记录；首次保存时，它把“回复状态”设为“未回复”，把“邮件状态”设为“待投递”。随后，它根据邮件服务的请求结果更新邮件状态。邮件服务接受了通知请求，这只说明该邮件已提交，不能据此推断收件人已经收到，更不能推断维护者已经回复。"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e7-a5b2-f9ed0b7d6295": {
+            "hash": "b49e784b3ad308800d8a8e2c6510c70baaada22ea121926b561cb19cc9ff1686",
+            "texts": [
+              "Therefore, when filtering unprocessed incoming messages in the backend, you should check the reply status. Only when troubleshooting email service failures should you check the email status. The two fields correspond to manual operations and external services, respectively, to avoid a single automatic update removing unprocessed incoming messages from the work list."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81a4-8bb2-cca7073c44d4": {
+            "hash": "ba804e38cc384c26bc423ceb9a38555025ed0727881c515683010f34936bfebc",
+            "texts": [
+              "8. Verify the design with seven boundary test cases"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-819d-a73d-c8bf9ec70056": {
+            "hash": "642e321d85f6e428b5964654794a08402d04d240c5007c4a8b5717e3499e7955",
+            "texts": [
+              "Validation uses the repository's ",
+              ", ",
+              " and ",
+              ". The tests inject simulated Notion responses for the client, disable the preview, and replace body reads, localization, and legacy page queries with fixed return values. This makes it possible to observe module selection and date checks without modifying the production database."
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e1-8c7d-c1b5539c05b5": {
+            "hash": "610e7c5b0260eaa8d41a8b6628cc1af5565b17435ee440e53cd1775249e52daf",
+            "texts": [
+              "Input conditions",
+              "Actual results",
+              "Verification goal"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81de-8299-f096a8530a4d": {
+            "hash": "da59d99fdd689cdc142e24dee1abc4a0b9a2c36de7e137ad3eacb2ed3c1ec471",
+            "texts": [
+              "me order is 20, and site is 10",
+              "site first, then me",
+              "display order is independent of return order"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8134-bef7-e596eae6fe5e": {
+            "hash": "8d37e1ba31dd261b20ccfb7f8ed2e7274d9706334d9f69b7c1d786a206a0af1c",
+            "texts": [
+              "me is draft, site is published",
+              "Return only site",
+              "A single module can be removed independently"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f9-950c-eccee793c45b": {
+            "hash": "dec2dd199d269a4618e8f23c6b5d12154522a8c21d9eee12e609b7d12c329dc2",
+            "texts": [
+              "The new library successfully returns zero records",
+              "empty array",
+              "will not re-display the old page"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81c2-8043-d8bfe4d012ed": {
+            "hash": "17fe2e1a8ffd10b9959a1df118bc4311fd19b890cf41103322825422dc167ec2",
+            "texts": [
+              "Only the unknown identifier other",
+              "Empty array",
+              "Unknown modules are filtered out"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81e3-b5e2-f81a34b076ed": {
+            "hash": "dbbbf46c596a9b2558790db5076441b350b095582fa83a0e1cdf6c064d9b4718",
+            "texts": [
+              "Both published records are me",
+              "Return simulated old page about",
+              "Duplicate identifier triggers exception fallback"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-81f7-a1f9-ec53acdfcf24": {
+            "hash": "a2dcc407b88553e6ac771894882a185c9b3fa72d2ac903d49179fb360bfcb154",
+            "texts": [
+              "The publication date is December 20, 23:59:59 Shanghai time on the 19th",
+              "The article was filtered",
+              "Publication date has not been reached"
+            ],
+            "locked": false
+          },
+          "block:43c2f6e1-253b-8152-b18f-ec5e73b72d0a": {
+            "hash": "4f60433c0af8e9894de4522ffd3302dc31d0b2d911dbf80aa1db29a448ea4e69",
+            "texts": [
+              "The same article, Shanghai time, the 20th at 00:00:00",
+              "The article passes validation",
+              "Day rollover according to the Shanghai date"
             ],
             "locked": false
           }

@@ -425,8 +425,8 @@
   },
   "posts:post-34:en": {
     "state": "failed",
-    "attempts": 3,
-    "startedAt": "2026-12-21T23:22:56.968Z",
+    "attempts": 4,
+    "startedAt": "2026-12-22T19:48:07.292Z",
     "errors": [
       {
         "at": "2026-12-19T19:25:23.919Z",
@@ -439,10 +439,14 @@
       {
         "at": "2026-12-21T23:23:07.403Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-22T19:48:18.674Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "ea49acb12517acf67bd1d142cd44a2ee69c66dda8dfb48747673a05d914345d3",
-    "finishedAt": "2026-12-21T23:23:07.403Z",
+    "finishedAt": "2026-12-22T19:48:18.674Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-34:ja": {
@@ -456,8 +460,8 @@
   },
   "posts:post-33:en": {
     "state": "failed",
-    "attempts": 3,
-    "startedAt": "2026-12-21T23:23:08.052Z",
+    "attempts": 4,
+    "startedAt": "2026-12-22T19:48:19.391Z",
     "errors": [
       {
         "at": "2026-12-19T19:33:37.064Z",
@@ -470,10 +474,14 @@
       {
         "at": "2026-12-21T23:23:19.544Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-22T19:48:39.996Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "d4f51d5089e2c054c5639d49b0ffc48edfcf3a4e811208010bd78d4e6f4f427e",
-    "finishedAt": "2026-12-21T23:23:19.544Z",
+    "finishedAt": "2026-12-22T19:48:39.996Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-33:ja": {
@@ -487,8 +495,8 @@
   },
   "posts:post-29:en": {
     "state": "failed",
-    "attempts": 3,
-    "startedAt": "2026-12-21T23:23:20.012Z",
+    "attempts": 4,
+    "startedAt": "2026-12-22T19:48:40.503Z",
     "errors": [
       {
         "at": "2026-12-19T19:37:54.349Z",
@@ -501,16 +509,20 @@
       {
         "at": "2026-12-21T23:23:34.465Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-22T19:48:49.301Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
-    "finishedAt": "2026-12-21T23:23:34.465Z",
+    "finishedAt": "2026-12-22T19:48:49.300Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-29:ja": {
-    "state": "failed",
-    "attempts": 3,
-    "startedAt": "2026-12-21T23:23:34.466Z",
+    "state": "succeeded",
+    "attempts": 4,
+    "startedAt": "2026-12-22T19:48:49.301Z",
     "errors": [
       {
         "at": "2026-12-19T19:38:10.389Z",
@@ -526,8 +538,8 @@
       }
     ],
     "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
-    "finishedAt": "2026-12-21T23:23:44.922Z",
-    "error": "Invalid translation shape or empty text"
+    "finishedAt": "2026-12-22T19:49:10.760Z",
+    "error": null
   },
   "posts:post-32:en": {
     "state": "succeeded",
@@ -549,8 +561,8 @@
   },
   "posts:post-31:en": {
     "state": "failed",
-    "attempts": 3,
-    "startedAt": "2026-12-21T23:23:45.775Z",
+    "attempts": 4,
+    "startedAt": "2026-12-22T19:49:11.571Z",
     "errors": [
       {
         "at": "2026-12-19T19:39:58.212Z",
@@ -563,16 +575,20 @@
       {
         "at": "2026-12-21T23:23:54.498Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-22T19:49:22.116Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
-    "finishedAt": "2026-12-21T23:23:54.498Z",
+    "finishedAt": "2026-12-22T19:49:22.116Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-31:ja": {
     "state": "failed",
-    "attempts": 3,
-    "startedAt": "2026-12-21T23:23:54.499Z",
+    "attempts": 4,
+    "startedAt": "2026-12-22T19:49:22.118Z",
     "errors": [
       {
         "at": "2026-12-19T19:40:20.785Z",
@@ -585,10 +601,14 @@
       {
         "at": "2026-12-21T23:24:01.288Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-22T19:49:32.583Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
-    "finishedAt": "2026-12-21T23:24:01.288Z",
+    "finishedAt": "2026-12-22T19:49:32.583Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-30:en": {
@@ -736,9 +756,9 @@
     "error": null
   },
   "posts:post-22:en": {
-    "state": "failed",
-    "attempts": 3,
-    "startedAt": "2026-12-21T23:24:06.617Z",
+    "state": "succeeded",
+    "attempts": 4,
+    "startedAt": "2026-12-22T19:49:36.329Z",
     "errors": [
       {
         "at": "2026-12-19T19:48:39.387Z",
@@ -754,8 +774,8 @@
       }
     ],
     "sourceHash": "b7f4bd359128f7ebf7e55094082f6db56e4c54a33ea5f64d06cd757d1690169c",
-    "finishedAt": "2026-12-21T23:24:17.827Z",
-    "error": "Invalid translation shape or empty text"
+    "finishedAt": "2026-12-22T19:49:56.803Z",
+    "error": null
   },
   "posts:post-22:ja": {
     "state": "succeeded",
@@ -1097,8 +1117,8 @@
   },
   "posts:post-43:en": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-21T23:21:12.028Z",
+    "attempts": 3,
+    "startedAt": "2026-12-22T19:44:25.766Z",
     "errors": [
       {
         "at": "2026-12-20T22:00:39.593Z",
@@ -1107,16 +1127,20 @@
       {
         "at": "2026-12-21T23:22:39.892Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-22T19:47:33.512Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
-    "finishedAt": "2026-12-21T23:22:39.892Z",
+    "finishedAt": "2026-12-22T19:47:33.512Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-43:ja": {
     "state": "failed",
-    "attempts": 2,
-    "startedAt": "2026-12-21T23:22:39.899Z",
+    "attempts": 3,
+    "startedAt": "2026-12-22T19:47:33.518Z",
     "errors": [
       {
         "at": "2026-12-20T22:03:22.295Z",
@@ -1125,10 +1149,14 @@
       {
         "at": "2026-12-21T23:22:50.009Z",
         "message": "Invalid translation shape or empty text"
+      },
+      {
+        "at": "2026-12-22T19:47:59.349Z",
+        "message": "Invalid translation shape or empty text"
       }
     ],
     "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
-    "finishedAt": "2026-12-21T23:22:50.009Z",
+    "finishedAt": "2026-12-22T19:47:59.349Z",
     "error": "Invalid translation shape or empty text"
   },
   "posts:post-40:en": {
