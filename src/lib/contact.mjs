@@ -1,3 +1,4 @@
+import { withRetry } from './retry.mjs'
 import { createHash } from 'node:crypto'
 
 const attempts = new Map()
@@ -35,12 +36,13 @@ function richText(text) {
 async function deliver({ key, name, email, message }, env, send) {
   const source = env.CONTACT_DATA_SOURCE_ID
   async function request(url, headers, body, method = 'POST') {
-    const response = await send(url, {
-      method, redirect: 'error', cache: 'no-store', signal: AbortSignal.timeout(6000),
+    // Only replay reads, status updates and mail with a stable idempotency key.
+    // A timed-out Notion page creation may already have succeeded.
+    const repeatable = method === 'PATCH' || url.endsWith('/query') || Boolean(headers['Idempotency-Key'])
+    return withRetry(signal => send(url, {
+      method, redirect: 'error', cache: 'no-store', signal,
       headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body)
-    })
-    if (!response.ok) throw new Error('Upstream unavailable')
-    return response.json()
+    }), { attempts: repeatable ? 3 : 1, timeout: 4000, maxWait: 2000 })
   }
   const notion = (path, body, method) => request('https://api.notion.com/v1/' + path, {
     Authorization: 'Bearer ' + env.CONTACT_NOTION_TOKEN, 'Notion-Version': '2025-09-03'

@@ -1,0 +1,1184 @@
+{
+  "posts:post-29:en": {
+    "sourceHash": "f310f7308ef063284b875c87c731200423eb34f13d09b232b37598f75e00b6c6",
+    "segments": {
+      "block:43b2f6e1-253b-81a4-bbb6-d82c41757957": {
+        "sourceDigest": "3437a469a94250949aa8f878ef5ba4eee5510c2838dbe12cd2c23e60c2a1e4db",
+        "texts": [
+          "The path on the left of the colon is on the host. The one on the right is inside the container. The suffix ",
+          " makes the mount read-only for the container. Edit the file on your computer and run the last command again. The new container can read your changes. This setup works well for source files and configuration you edit on the host."
+        ]
+      },
+      "block:43b2f6e1-253b-81ed-9b5b-cbde4e054003": {
+        "sourceDigest": "0969879905602f4a6aba0c6da887245a9ad025b024692c57a2f8d9fd20307a9f",
+        "texts": [
+          "Let Docker manage the data directory"
+        ]
+      },
+      "block:43b2f6e1-253b-81cc-aabb-ce38b00d9cc0": {
+        "sourceDigest": "d1b91b2e4e2898a571c814acdc7c2577db240666f08af71a07a9b11011fda77e",
+        "texts": [
+          "Docker removes the first container after it writes the file. The second can still print ",
+          " because both mount the same named volume. To inspect the mount, run ",
+          "."
+        ]
+      },
+      "block:43b2f6e1-253b-8169-a170-f6bac8bd2769": {
+        "sourceDigest": "4f071585dfb72e2f4e670e1e2b4845ca8bccaa910dd2917f3ba6a792aa537f45",
+        "texts": [
+          "If files disappear, check the mount point first"
+        ]
+      },
+      "block:43b2f6e1-253b-8163-a12b-fc2a6e9c2c84": {
+        "sourceDigest": "b0038deaa3eddb8f226447a3f0895895b97f9582c262a9006014e05c55abadd7",
+        "texts": [
+          "If the image already contains ",
+          " and you mount a local directory at ",
+          ", the mount hides the original contents. Start another container from the same image without the mount and compare the two directories."
+        ]
+      },
+      "block:43b2f6e1-253b-81ff-b719-cbc870362cd6": {
+        "sourceDigest": "3082e74054e6ef4855d1282aade0a4fc7c21a5db72b9bc0b074a88daccb550f2",
+        "texts": [
+          "Persistence also preserves accidental changes. Keep a separate backup of important data."
+        ]
+      },
+      "block:43b2f6e1-253b-8140-97e3-fec96931300b": {
+        "sourceDigest": "ddaff863eb1abc92e043c066e7a2715fac2f8bc59e02c3d47752d8152e2379f8",
+        "texts": [
+          "Docker storage reference"
+        ]
+      },
+      "block:43b2f6e1-253b-8158-9445-c61d107584fc": {
+        "sourceDigest": "afcf98266adb1e6490b3c41cc474b178ff856928ee22111875eb367cb2258f5b",
+        "texts": [
+          "Adapted from my Docker notes of April 20, 2025. I added the command examples when revising the notes."
+        ]
+      }
+    }
+  },
+  "posts:post-31:en": {
+    "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
+    "segments": {
+      "block:43b2f6e1-253b-81e2-8132-fd932f2c3554": {
+        "sourceDigest": "6434da29987c15041b256fb7439fa4ad7b2afec606a77d08d5c8db2ad351ac68",
+        "texts": [
+          " serves the page and ",
+          " fetches it once. Compose creates a default network where service names resolve to addresses, so the client uses ",
+          "."
+        ]
+      },
+      "block:43b2f6e1-253b-815c-9bf4-c3f85dc4284d": {
+        "sourceDigest": "2370b8cf6ca8d68310f9410077e06e4cfcb39925ba8db87a27d399c8fd4b7bec",
+        "texts": [
+          "Verify both routes"
+        ]
+      },
+      "block:43b2f6e1-253b-8122-a1e1-eaa769ac6a12": {
+        "sourceDigest": "0ddb3555099a5f478620f2253da1a8fc71edd1775628cfb1068e34c57ae1107b",
+        "texts": [
+          "Open the ",
+          "local homepage",
+          " in your browser first. Once it loads, fetch it from inside the container network."
+        ]
+      },
+      "block:43b2f6e1-253b-8117-bcd9-f54c6ce126f7": {
+        "sourceDigest": "b42d8e4b6efa4756d9ddcac13f5832f6b6448adf61e04bd463ae29d85630570c",
+        "texts": [
+          "If you see the title in the terminal and the request in the access log, both routes work. I start the services separately because a process can take a moment to accept requests after it starts."
+        ]
+      },
+      "block:43b2f6e1-253b-8120-adcb-db382e3aa257": {
+        "sourceDigest": "a53b907f8cb6f7c86ddc5d3346b1bd15e5e05974cea068c67fb25a45e1020769",
+        "texts": [
+          "Making changes and cleaning up"
+        ]
+      },
+      "block:43b2f6e1-253b-81ef-9fd2-e82ae0e0fdde": {
+        "sourceDigest": "1414cb6fbebf187d50d1ec394af4033b77d8344d9bd0eb6a90876f97a505c825",
+        "texts": [
+          "Edit ",
+          " and refresh your browser to see the changes. If you change a setting such as a port, run ",
+          " again to update the container. This example uses existing images. You only need to consider ",
+          " if you configure a build step."
+        ]
+      },
+      "block:43b2f6e1-253b-8129-98b3-d7737971fa1a": {
+        "sourceDigest": "03fbf8bd3c8c4610a6150fc01d5602ab58dfbd33afbd0d1cdebd7c399e5247b1",
+        "texts": [
+          "When you finish, run ",
+          " in the same directory. The ",
+          " directory on the host stays in place."
+        ]
+      },
+      "block:43b2f6e1-253b-8171-8cfc-c1769cf0c8a4": {
+        "sourceDigest": "4f864b0feb31fa0237d2a45a99e753d93206f75c86de570ac75dd4a0685336d0",
+        "texts": [
+          "Compose file reference"
+        ]
+      },
+      "block:43b2f6e1-253b-81e3-b159-dec7860074c2": {
+        "sourceDigest": "afcf98266adb1e6490b3c41cc474b178ff856928ee22111875eb367cb2258f5b",
+        "texts": [
+          "Adapted from my Docker notes of April 20, 2025. I added the command examples when revising the notes."
+        ]
+      }
+    }
+  },
+  "posts:post-31:ja": {
+    "sourceHash": "6db71a3b898c5ab9f8ee882164a3d9cd4c2e29cc5c727a7da27e26cb23499325",
+    "segments": {
+      "block:43b2f6e1-253b-81e2-8132-fd932f2c3554": {
+        "sourceDigest": "6434da29987c15041b256fb7439fa4ad7b2afec606a77d08d5c8db2ad351ac68",
+        "texts": [
+          " がページを配信し、",
+          " が一度だけ取得します。Compose が作成するデフォルトネットワークではサービス名で名前解決ができるため、クライアント側には ",
+          " と書きます。"
+        ]
+      },
+      "block:43b2f6e1-253b-815c-9bf4-c3f85dc4284d": {
+        "sourceDigest": "2370b8cf6ca8d68310f9410077e06e4cfcb39925ba8db87a27d399c8fd4b7bec",
+        "texts": [
+          "2 段階で動作を確認する"
+        ]
+      },
+      "block:43b2f6e1-253b-8122-a1e1-eaa769ac6a12": {
+        "sourceDigest": "0ddb3555099a5f478620f2253da1a8fc71edd1775628cfb1068e34c57ae1107b",
+        "texts": [
+          "まずブラウザで",
+          "ローカルのトップページ",
+          "を開きます。表示できるようになったら、コンテナのネットワーク内からも一度取得します。"
+        ]
+      },
+      "block:43b2f6e1-253b-8117-bcd9-f54c6ce126f7": {
+        "sourceDigest": "b42d8e4b6efa4756d9ddcac13f5832f6b6448adf61e04bd463ae29d85630570c",
+        "texts": [
+          "端末にタイトルが表示され、アクセスログにリクエストが記録されれば、両方の経路を確認できたことになります。起動を分けるのは、プロセスの起動からリクエストを受け付けられるようになるまでに少し時間がかかる場合があるためです。"
+        ]
+      },
+      "block:43b2f6e1-253b-8120-adcb-db382e3aa257": {
+        "sourceDigest": "a53b907f8cb6f7c86ddc5d3346b1bd15e5e05974cea068c67fb25a45e1020769",
+        "texts": [
+          "変更と後片付け"
+        ]
+      },
+      "block:43b2f6e1-253b-81ef-9fd2-e82ae0e0fdde": {
+        "sourceDigest": "1414cb6fbebf187d50d1ec394af4033b77d8344d9bd0eb6a90876f97a505c825",
+        "texts": [
+          "直接 ",
+          " を編集し、ブラウザを再読み込みすると変更を確認できます。ポートなどの設定を変更したら、もう一度 ",
+          " を実行してコンテナを更新します。この例では既存のイメージを使うので、ビルド手順を設定した場合にだけ ",
+          " を検討します。"
+        ]
+      },
+      "block:43b2f6e1-253b-8129-98b3-d7737971fa1a": {
+        "sourceDigest": "03fbf8bd3c8c4610a6150fc01d5602ab58dfbd33afbd0d1cdebd7c399e5247b1",
+        "texts": [
+          "練習が終わったら、同じディレクトリで ",
+          " を実行します。ホスト上の ",
+          " ディレクトリは残ります。"
+        ]
+      },
+      "block:43b2f6e1-253b-8171-8cfc-c1769cf0c8a4": {
+        "sourceDigest": "4f864b0feb31fa0237d2a45a99e753d93206f75c86de570ac75dd4a0685336d0",
+        "texts": [
+          "Compose ファイルのリファレンス"
+        ]
+      },
+      "block:43b2f6e1-253b-81e3-b159-dec7860074c2": {
+        "sourceDigest": "afcf98266adb1e6490b3c41cc474b178ff856928ee22111875eb367cb2258f5b",
+        "texts": [
+          "2025 年 4 月 20 日の Docker 学習ノートをもとに、整理の際にコマンド例を追加しました。"
+        ]
+      }
+    }
+  },
+  "posts:post-33:en": {
+    "sourceHash": "d4f51d5089e2c054c5639d49b0ffc48edfcf3a4e811208010bd78d4e6f4f427e",
+    "segments": {
+      "block:43b2f6e1-253b-81ad-9bc5-f9888d7f45de": {
+        "sourceDigest": "0537d8ac98ca99f0155428fa5339c1dd8b3a3e31a6ee13a937d615f0b802635d",
+        "texts": [
+          "The series can follow a different order from the homepage. When I publish part seven, the folder moves up on the homepage, but opening it still takes readers to part one first. Posts without a sequence number come last. Ties are sorted by slug. Since slugs are compared as strings, I number longer series explicitly to avoid placing ",
+          " before ",
+          " in the list."
+        ]
+      },
+      "block:43b2f6e1-253b-819f-b4ce-f70f0a8999c0": {
+        "sourceDigest": "3bd77016f3eb6990c89f1540e73272d6af3993982c31f6ed1ff5c2b6c5369bae",
+        "texts": [
+          "The desktop article sidebar comes from ",
+          ", and the mobile list starts in ",
+          ". Both reuse ",
+          ". On the homepage, ",
+          " uses the same grouping function, so there is only one sorting rule to maintain."
+        ]
+      },
+      "block:43b2f6e1-253b-8125-8251-cbd681a8add7": {
+        "sourceDigest": "4fa6c2a3f38a8060aacd00333ea9ffd28e72c264735a76242c5d36e0f60d0a7c",
+        "texts": [
+          "7. Why images and translations update separately"
+        ]
+      },
+      "block:43b2f6e1-253b-8103-b836-d9feea123eeb": {
+        "sourceDigest": "0abc27accaa192c22bb34e8f70e16b75f56129ceedc799acfbce23969cec02e5",
+        "texts": [
+          "A technical article might have twenty screenshots. Even when the text stays the same, temporary download URLs for images hosted by Notion can change. Saving those URLs in a long-lived translation can leave a perfectly good article full of broken images."
+        ]
+      },
+      "block:43b2f6e1-253b-811b-9269-e23a3e4a98a2": {
+        "sourceDigest": "07b1b726364d72e98b4d794fad2a38009cb099330d73fe60c7a2ea135aec281b",
+        "texts": [
+          "Resolving image URLs by block"
+        ]
+      },
+      "block:43b2f6e1-253b-8152-849a-e772ca132a60": {
+        "sourceDigest": "46da0f745c91db31c02643b42573cacc148c5893daeb2c0db741c1b2c47361b6",
+        "texts": [
+          "For each image hosted by Notion, the site generates a local URL from the block ID and a server-side signature. When the browser requests it, ",
+          " checks the signature, fetches the image block, obtains the current HTTPS file URL and returns a ",
+          " redirect. The response includes ",
+          " to keep browsers from reusing a temporary destination for too long."
+        ]
+      },
+      "block:43b2f6e1-253b-813d-b723-c9950d513c59": {
+        "sourceDigest": "111b075c91e453394e025197a0dd00a48d4dc1d90de3b73818e3625c67d0a39a",
+        "texts": [
+          "The article and its image URLs can then update independently, at the cost of one additional request to the site per image. The endpoint returns 404 if the signature is invalid or the block has been removed, and 502 if the upstream request fails."
+        ]
+      },
+      "block:43b2f6e1-253b-81d0-8f6d-cb6aee42f6cd": {
+        "sourceDigest": "d61909deac455c1cfaac94b9be7e8eaf621d80d91340c37f115d5032fb25e53e",
+        "texts": [
+          "Updating translations when content changes"
+        ]
+      },
+      "block:43b2f6e1-253b-81a0-b397-c0400b14f2eb": {
+        "sourceDigest": "2a77e9b6a5231a6a97c41757b7063d12408fd753824bbcfc3cbbefcc4252cee3",
+        "texts": [
+          "I originally scheduled ",
+          " in GitHub Actions to run at the top of each hour. It compares text fingerprints block by block and preserves code, structure and media references. It saves progress on failure so readers can still see the last complete version. In that design, the workflow called the Vercel deploy hook only after it had pushed a change to a published translation."
+        ]
+      },
+      "block:43b2f6e1-253b-81c9-b21c-d262bd816a5c": {
+        "sourceDigest": "8a45860644e2900e0514d3b3e0cc00a772408f354a53f62e7088a10f2cc0d662",
+        "texts": [
+          "The production reader looks in ",
+          " for the article and language, selects the ",
+          " version and uses ",
+          " to attach the current media. Two cases are worth distinguishing."
+        ]
+      },
+      "block:43b2f6e1-253b-8113-a95d-d904b0d38bff": {
+        "sourceDigest": "5b6cc5057d8d22dc78de201aac69936cc760713c9686906aa86fadcead35581e",
+        "texts": [
+          "No Japanese version yet.",
+          " The Japanese URL displays the Chinese original with a notice. The article’s ",
+          " identifies Chinese as the language, and the page sets ",
+          ". The sitemap omits this Japanese article URL."
+        ]
+      },
+      "block:43b2f6e1-253b-81f0-b951-e9d99e597972": {
+        "sourceDigest": "644bbdad939c5c2afb28c63678ec47efff745eb9012fb4554408e4dcac5a7d59",
+        "texts": [
+          "A Japanese version exists and the Chinese original has just changed.",
+          " Japanese readers may still see the last complete translation. Clearing the Notion cache alone cannot translate or deploy the revision."
+        ]
+      },
+      "block:43b2f6e1-253b-812d-8140-df3c7790b65d": {
+        "sourceDigest": "64709daab224c6cf001251cb2db4922c3a47b4364512050faa9da860b2e33bf0",
+        "texts": [
+          "The same URL can expose problems at very different stages. I check whether the Chinese page has updated first, then decide whether to investigate the Notion query or the translation workflow."
+        ]
+      },
+      "block:43b2f6e1-253b-81e7-abc5-db82fcf5db57": {
+        "sourceDigest": "c721e38e72a9a94f2a099eee02cc59e4ee4285cdc5970cf35ccea648ea35408e",
+        "texts": [
+          "8. How I verify the design before publishing"
+        ]
+      },
+      "block:43b2f6e1-253b-8189-8d3d-d7a2d2fd379c": {
+        "sourceDigest": "dd6763f42e0bb7aa4ef91346d95613e02fb9f43c762268eb5f2279f0bd96ec3d",
+        "texts": [
+          "Here are the checks I use when maintaining articles. I can verify each result in a browser."
+        ]
+      },
+      "block:43b2f6e1-253b-81c0-b4c8-e7628a0c8c24": {
+        "sourceDigest": "7e7efd87240d04234c76cb0da698c2a71c7085f25be53479b738c00fef7386c2",
+        "texts": [
+          "Rename an article.",
+          " Edit the title on the original record. Check that ",
+          " still opens and that the page title and sharing summary reflect the changes. If you entered a separate SEO title, check that it still fits."
+        ]
+      },
+      "block:43b2f6e1-253b-81f2-a74a-c763d3bc489f": {
+        "sourceDigest": "019b52614008bb8bb2202a50233c60894436756bca39c55a88affc05afcaa21b",
+        "texts": [
+          "Check draft isolation.",
+          " Open a draft in a preview window and visit the same URL with preview off. The first window should show the Chinese article and the second should return 404."
+        ]
+      },
+      "block:43b2f6e1-253b-816d-abe4-c95c1dcc9e61": {
+        "sourceDigest": "6ca275d3ba74929a3e1de947a1598f77e37161b9969905216637c8559ed1984a",
+        "texts": [
+          "Check the series order.",
+          " Give two public posts publication dates and reading numbers that put them in opposite orders. The homepage should place the folder by the newer date. Inside the series, the posts and previous and next links should follow the reading numbers."
+        ]
+      },
+      "block:43b2f6e1-253b-81e7-879e-daa2c3fa3a7e": {
+        "sourceDigest": "912d424db94308e05d2fe5cc0610bb12eba2e3bae5bc549b8fe08bb74562d4b5",
+        "texts": [
+          "Check long articles.",
+          " Use a page with over 100 top-level blocks and nested lists. Check the last paragraph, child items and numbering. Inspect the code and tables at phone width too."
+        ]
+      },
+      "block:43b2f6e1-253b-81cf-8540-f935ba12b771": {
+        "sourceDigest": "9ca3cfad1c964767325b54591214a7244f6e36826d8cb6eaaeb83e1b9f6b6ecd",
+        "texts": [
+          "Check each language.",
+          " Compare the article text, translation notice and sitemap entries for Chinese, English and Japanese. Readers should still be able to open a page with no translation, and search engines should be able to tell that it is a fallback."
+        ]
+      },
+      "block:43b2f6e1-253b-81d1-945d-c873a9d3df7f": {
+        "sourceDigest": "99c6d67c6922d3e049ed32030dc987257222b14b3848ad582c5cc1fbc67bf9f0",
+        "texts": [
+          "Conclusion"
+        ]
+      },
+      "block:43b2f6e1-253b-8131-8c8d-e5d976893dc3": {
+        "sourceDigest": "b9d02df3596faffda009e30e7ed16517f880bea5fc55355d43033a5189f85337",
+        "texts": [
+          "Back to ",
+          ". For readers, it is a URL worth bookmarking. The content layer needs to check whether the record is public. The cache also needs the last edit time. The translation task needs to know which paragraphs have changed."
+        ]
+      },
+      "block:43b2f6e1-253b-810e-b6dd-efaa08e95ea9": {
+        "sourceDigest": "5a540dd80c056d036726541f01e66fd2048e442fed202174d7753d3ff1ae850b",
+        "texts": [
+          "Keeping these decisions separate lets me edit in Notion without maintaining a redirect every time I change a title or translating an entire article again when I replace a screenshot."
+        ]
+      },
+      "block:43b2f6e1-253b-81ac-91c6-c025646fb725": {
+        "sourceDigest": "91aa6e9bd3115e0e510b2b1bca862369581749cf4cffa90b1da3ff9058a79e4b",
+        "texts": [
+          "Source code index"
+        ]
+      },
+      "block:43b2f6e1-253b-811f-8865-c04dbb14413b": {
+        "sourceDigest": "b3d0125dc3d5090d5076f1f480dfb2ba72eb760b66a07871462977f57aa95c31",
+        "texts": [
+          " — Article pages, structured data and navigation between posts"
+        ]
+      },
+      "block:43b2f6e1-253b-8185-860f-e76fe51ca08a": {
+        "sourceDigest": "b0ef6b5607881016a440f4b714524839f0fb50d0a46a07233ff04c916cccaacc",
+        "texts": [
+          " — Data source queries, publication rules and block trees"
+        ]
+      },
+      "block:43b2f6e1-253b-818b-b3c0-e0e520644461": {
+        "sourceDigest": "62c0997290cad1db047440b7a866163b44b52e0efcfa93c81bb2a43e48f2872d",
+        "texts": [
+          " — Server caching, summaries and article assembly"
+        ]
+      },
+      "block:43b2f6e1-253b-8151-8f96-d73ed1f7ae34": {
+        "sourceDigest": "216f88729d2f90f7814eda27987494355d870c9c5e2bb390c6f458e7b2e49992",
+        "texts": [
+          " — Mapping Notion blocks to React components"
+        ]
+      },
+      "block:43b2f6e1-253b-81b7-8b1b-e2e865f768f1": {
+        "sourceDigest": "ad74d34684c8ed7c9f37a5dfb88a8b5ddb388b8c53d537946668c5a2a32b6c58",
+        "texts": [
+          " — Series URLs, grouping and sorting"
+        ]
+      },
+      "block:43b2f6e1-253b-81b0-a74f-ef71288fbc2c": {
+        "sourceDigest": "b0c3e74a1f52af25f654b2d1e70eab8e6ec89918eec37d6466c12e0f86cbe3c5",
+        "texts": [
+          " — Generating and resolving image URLs"
+        ]
+      },
+      "block:43b2f6e1-253b-81d6-b481-d34e9dd05f3d": {
+        "sourceDigest": "a17d85dd6317eea4e9231cb4bc706a726b5035f04c4b5bb05c6f1686f0045aa5",
+        "texts": [
+          " — Selecting published translations and falling back to Chinese"
+        ]
+      },
+      "block:43b2f6e1-253b-81c6-bdcf-c4ab5f79e6e8": {
+        "sourceDigest": "b14f45418b5997a93ba3c6b798ad68b98f732f5357119d04c1b07120917e90c7",
+        "texts": [
+          " — Translation scheduling, persistence and deployment"
+        ]
+      },
+      "block:43b2f6e1-253b-8164-a74a-d3ad2572cbf9": {
+        "sourceDigest": "135db3530e5a7b0b65343d44465ddd4cbe1b0b94a561ef773b677974fe98baa8",
+        "texts": [
+          " — Public URLs and language versions in the sitemap"
+        ]
+      }
+    }
+  },
+  "posts:post-34:en": {
+    "sourceHash": "ea49acb12517acf67bd1d142cd44a2ee69c66dda8dfb48747673a05d914345d3",
+    "segments": {
+      "block:43b2f6e1-253b-81d0-b472-e69cc24a5cd7": {
+        "sourceDigest": "0dcee95cb2b81c2994079db8c7b827b2604f25adb275dbddcfc01903bc8ca1bf",
+        "texts": [
+          "After the second run, I inspected the returned document. The text came from the first run, but the link had changed from ",
+          " to ",
+          ". The last run was more interesting. The text was identical, yet the program passed C to the translation function."
+        ]
+      },
+      "block:43b2f6e1-253b-81c5-9e5f-f5c702d9e1af": {
+        "sourceDigest": "283cd1bbed5cdff4563d3e57cbbef9794c34154b458969ff2e329ea3fac16181",
+        "texts": [
+          "These five runs tracked only what the English translation function received. I used no live model and measured neither translation quality nor production latency. To explain the last row, we need to see how the system recognizes a paragraph."
+        ]
+      },
+      "block:43b2f6e1-253b-810b-9db8-e97b5cf03c12": {
+        "sourceDigest": "da2453a9e7299c8238ae243b395a3538319f1720b984c53a6fbd223ab9dd5971",
+        "texts": [
+          "Two coordinates for each piece of text"
+        ]
+      },
+      "block:43b2f6e1-253b-817f-a3fe-f5eacc71c3bb": {
+        "sourceDigest": "cc648cecf1a53f0e2413e7099f4a7ee176cb4b4c8501c404d58c614c78c861c7",
+        "texts": [
+          "Notion stores a document as a tree of blocks. One paragraph can contain plain text, a bold link and inline code. If I join them into one sentence before translating, I have to guess which English words should carry the link afterwards."
+        ]
+      },
+      "block:43b2f6e1-253b-8159-aeca-c0e394da07cc": {
+        "sourceDigest": "67306b50b53aa58db98a283200b7f8afddc15f3dd7f072866c00d78e004fb971",
+        "texts": [
+          "I split this problem into two parts in ",
+          "core.mjs",
+          ". The function ",
+          " walks the document recursively and collects the text and positions for each translatable block. For a paragraph containing “Run ”, the inline command ",
+          " and “ to see the result”, the extracted data looks roughly like this."
+        ]
+      },
+      "block:43b2f6e1-253b-819c-942e-f6777fa13477": {
+        "sourceDigest": "dca0f6e8c1ffb6ce0962ba453dcb3787bea901c4afcfc68198eccc8d8746db86",
+        "texts": [
+          "The first coordinate, ",
+          ", retrieves the block from the previous record. The second, ",
+          ", tells the program where each translation belongs inside the block. Inline code occupies index 1, so the second piece of text has index 2."
+        ]
+      },
+      "block:43b2f6e1-253b-8152-bce4-c29f832ff182": {
+        "sourceDigest": "9e0799df88b427fe01ae133333b6a0cf12a20ce3bf96a0f028ae5b0c36f010ca",
+        "texts": [
+          "The program also reads captions, table cells and nested blocks. The title, SEO title and summary each have their own keys. It skips code inside code blocks, inline code and standalone HTTP links."
+        ]
+      },
+      "block:43b2f6e1-253b-812a-9667-de21a09bb280": {
+        "sourceDigest": "997ae0246bbfe80166dd767d4c97fed6f62bcba19b595142cd7aa7d37795a074",
+        "texts": [
+          "After translation, ",
+          " makes a copy of ",
+          "the Chinese document just fetched",
+          " and uses block IDs and paths to update ",
+          " and ",
+          ". The copy supplies the link targets, styles and block order. That is how an existing translation can pick up a new URL."
+        ]
+      },
+      "block:43b2f6e1-253b-81b2-a622-de3af9cc2f79": {
+        "sourceDigest": "a20e4e5c1f744c510bd8eb648937bdbc2ad36725269be5060f643a162320446d",
+        "texts": [
+          "There is a subtle distinction here. A Markdown link typed into plain text includes the URL in the string. Changing that URL changes the translation input. The second row of the experiment applies only to native links that store the label and URL separately."
+        ]
+      },
+      "block:43b2f6e1-253b-81c7-b9a5-e7ebbe0e8c45": {
+        "sourceDigest": "3ca50932a26cf815d412bb4e0b57a78658e720920954d2be327a6ac8007687a3",
+        "texts": [
+          "What the three hashes tell us"
+        ]
+      },
+      "block:43b2f6e1-253b-8182-ab67-f91dd4cd53b2": {
+        "sourceDigest": "59b5e864a2474c1bd6802085a35430a8a6515e2dc5ee930b6216461438f733bb",
+        "texts": [
+          "In ",
+          "runner.mjs",
+          ", the program identifies an article by ",
+          " and keeps separate records for ",
+          " and ",
+          ". Once it finds the previous version, it compares the whole document before deciding whether to inspect individual blocks."
+        ]
+      },
+      "block:43b2f6e1-253b-81f5-925e-d5ff68751a61": {
+        "sourceDigest": "85f813458cac40e9b11a7e030ecfc6e36cfd92d670434d5a010674cd8683b460",
+        "texts": [
+          "I put these three lines from the core logic together to show what each one does."
+        ]
+      },
+      "block:43b2f6e1-253b-8173-b002-d764ea5de3d8": {
+        "sourceDigest": "994223de02a49003a0d3c93fd81f2837a76535b2867febeae0f4e85088d6382e",
+        "texts": [
+          "The document hash tells us when to reassemble the article.",
+          " removes edit times, request IDs and reading times. It also normalizes temporary Notion file URLs but keeps ordinary link targets. Refreshing an image signature leaves the document hash alone. Editing a link or moving a paragraph changes it."
+        ]
+      },
+      "block:43b2f6e1-253b-8179-8986-e3d0edda4413": {
+        "sourceDigest": "f1dec8990b2b00078e71e66410c5a6caa1bff43446591986626a34305b682c2c",
+        "texts": [
+          "The policy hash tells us whether a translation still applies.",
+          " It includes the engine version, target language, glossary for that language and a version identifier built from the service URL and model name. If the document and policy are unchanged, the task skips the article without even initializing the translation client."
+        ]
+      },
+      "block:43b2f6e1-253b-8152-b018-d7b6aabf2569": {
+        "sourceDigest": "61443f6fa2b1ed9235169b14257bc812a43f02adad0cc59124607ff6025e1b96",
+        "texts": [
+          "The block fingerprint tells us when to call the model.",
+          " The program first retrieves the old record by ",
+          " and compares fingerprints. Moving a paragraph preserves its block ID, text and internal paths, so it can reuse the translation. Deleting and recreating that paragraph gives it a new ID. Even an identical fingerprint cannot retrieve the old record."
+        ]
+      },
+      "block:43b2f6e1-253b-81f8-a833-cebc1b3f51af": {
+        "sourceDigest": "e2e85c42e83138db4e7ca60f2b8c6dd6d29ff506747db4d52b3d4c53aba34d02",
+        "texts": [
+          "There is a cost to this design. Adding a single term to the Japanese glossary changes the Japanese policy hash. Since every fingerprint includes that policy, even unlocked paragraphs without the new term may need translation again. English has a separate glossary and is unaffected. To cut costs further, I would first count the calls caused by glossary edits."
+        ]
+      },
+      "block:43b2f6e1-253b-81a8-9c28-ddc65a55a736": {
+        "sourceDigest": "07ff484f5a1220a384f27c5d8a589f320407e40eac727b565046488612052b55",
+        "texts": [
+          "Why reject valid JSON?"
+        ]
+      },
+      "block:43b2f6e1-253b-815e-b0ff-c542e6bd661e": {
+        "sourceDigest": "8e357f131b787eaf17f479e8d4262577259dc47d45d6af908ff663a442aaec44",
+        "texts": [
+          "provider.mjs",
+          " connects to DeepSeek by default through a Chat Completions-compatible API. In the original implementation, each request sent the text array for one block along with the glossary and asked for a ",
+          " array in the same order."
+        ]
+      },
+      "block:43b2f6e1-253b-8186-9650-c16cb5682435": {
+        "sourceDigest": "5d0357c130ac35297a39b8d2a02ef5b7d87ab2516716527dab47e21b8f011e56",
+        "texts": [
+          "Consider the earlier example. The model might join the two fragments into one item because the English reads more naturally that way."
+        ]
+      },
+      "block:43b2f6e1-253b-8129-ad28-fbb8894ce60c": {
+        "sourceDigest": "cfadd17abdc278722dcc771548ec19b335e78ee74c19f5e6022bf82cd862b27c",
+        "texts": [
+          "The JSON is perfectly valid, but the program cannot distribute one result between indexes 0 and 2. Forcing it back into the document could put the command in the wrong place."
+        ]
+      },
+      "block:43b2f6e1-253b-8199-a2e4-ef0964c34524": {
+        "sourceDigest": "46ae0b206f783c736e178bec7c06e6f4fd97592de0b2957be859986f8456977a",
+        "texts": [
+          "I first check whether ",
+          " equals ",
+          ", then use ",
+          " to check the array length and make sure each item is a nonempty string. For Markdown in plain text, I also verify that code and link targets survived. The link label can change, but the corresponding output must still contain the destination."
+        ]
+      },
+      "block:43b2f6e1-253b-81d5-97a0-f9469e4faa10": {
+        "sourceDigest": "d18aba87f6df7811ff47bec3c1eb7d89d35c5355010d5d883bdece6eb67f4c1f",
+        "texts": [
+          "Each request has a 90-second timeout. The original implementation tried up to three times, waiting one second and then two. It retried HTTP 429 and 5xx responses and reported other unsuccessful HTTP statuses immediately. It also limited retries for truncated responses, parsing errors and invalid structures."
+        ]
+      },
+      "block:43b2f6e1-253b-81fb-acdd-d9bfb9e416b2": {
+        "sourceDigest": "d3f7f542aef8312fd5da5c85a5a5b94a404b33be941ad569b5b46e2c49dfc3c9",
+        "texts": [
+          "These checks have blind spots. The program might miss two translations swapped within the same array. Japanese predicates often come in a different position from Chinese ones, so fixed text slots can make a sentence awkward. That is one reason I kept a side-by-side editor for each paragraph."
+        ]
+      },
+      "block:43b2f6e1-253b-81f9-a879-efb5edee4369": {
+        "sourceDigest": "bfcf8d1011902213cc85227cda2e25065965af3f3f38f9d4a42c8c3c428e04a1",
+        "texts": [
+          "What readers see when block 18 fails"
+        ]
+      },
+      "block:43b2f6e1-253b-819d-9bf5-d3d7e096eb36": {
+        "sourceDigest": "8226029bf1567205675cc85bb016c9ebe08e5f238de2994fbfe378dedd1df176",
+        "texts": [
+          "Suppose an English version already exists. I edit 20 blocks. The first 17 succeed and the 18th repeatedly times out. I want to keep both the 17 translated blocks and the complete article readers are viewing."
+        ]
+      },
+      "block:43b2f6e1-253b-8112-b8be-e82eac0f3854": {
+        "sourceDigest": "374149a428c3e9b77c2eb08d9c73d315a2fb2d6f75a7591376d77811cdd3d2dd",
+        "texts": [
+          "In ",
+          ", each language record stores both ",
+          " and ",
+          ". The former tracks reusable progress. The latter holds a fully assembled document. Here is how the runner writes a checkpoint."
+        ]
+      },
+      "block:43b2f6e1-253b-8162-8e01-ebad50b01028": {
+        "sourceDigest": "904614fe9cca5085984fd677fb478a45c8ef7c5684828d4d1f1a67aad31ea390",
+        "texts": [
+          "The key is ",
+          ". As each new block passes validation, the program updates only the set of segments. The previous ",
+          " stays in the record. The next run compares fingerprints again. If I edit block 3 before retrying, it will translate that block again instead of blindly starting at block 18."
+        ]
+      },
+      "block:43b2f6e1-253b-8191-a5fa-cafbe2f5a1a2": {
+        "sourceDigest": "bf260aa3193ccac5b07357e3c85fdf83b8179062dbef352297a5b3bb921f9a76",
+        "texts": [
+          "store.mjs",
+          " writes a temporary file and uses ",
+          " to replace the destination. There are two stages here. Each block is saved on the runner, and GitHub Actions commits the files together later. If the runner disappears unexpectedly, unpushed progress may still be lost."
+        ]
+      },
+      "block:43b2f6e1-253b-81e7-bd28-f5bcd0729907": {
+        "sourceDigest": "6ff8b63f2fc367d5eadd6e6f13b2e9aa2645a9bbac70d98638594ea363e589c6",
+        "texts": [
+          "One check remains after the last block succeeds. Reading the block tree takes time, and waiting for the model takes longer. I might have edited or even unpublished the article in Notion in the meantime."
+        ]
+      },
+      "block:43b2f6e1-253b-8125-a03c-e9682bc159a8": {
+        "sourceDigest": "fe970791593122ec93b9d1203a3fc6cea10740933815862e3c903b507540ea62",
+        "texts": [
+          "The runner queries page metadata once after reading the tree and again before replacing the full translation. The name ",
+          " can be misleading. In the ",
+          "Notion client",
+          ", the article mapping takes that value from ",
+          ". If the page is no longer public or its edit time has changed, the new result cannot replace the previous version."
+        ]
+      },
+      "block:43b2f6e1-253b-81fa-a33b-e799577f768d": {
+        "sourceDigest": "fbf95ec1283e9a4ab557c44b8e21a28394d06cb10e239b1685f5723e5aee662f",
+        "texts": [
+          "A small window remains between the final version check and the write. I can accept that trade-off for my personal blog."
+        ]
+      },
+      "block:43b2f6e1-253b-817e-8c00-e9ae7cdabd10": {
+        "sourceDigest": "8ef625f98464e464859eeb72928a9508c6d382c717a09617e4e8523352433584",
+        "texts": [
+          "What happens to my Japanese edits on the next scan?"
+        ]
+      },
+      "block:43b2f6e1-253b-81a8-9cdb-f695ebc26c58": {
+        "sourceDigest": "da8d1aa3fcc1b2894ee9fcbb955f1172aa5558b20739b85ddceed2a42503902d",
+        "texts": [
+          "When I correct a Japanese term manually and save it, the editor locks that block. If I later edit a different Chinese paragraph, the locked block keeps its fingerprint and my correction stays in place."
+        ]
+      },
+      "block:43b2f6e1-253b-8178-998d-eba29d01c3bf": {
+        "sourceDigest": "6a799495ab4fc56346f61e89a1ef95e202d81fd1b0b59b3a7982665b2b4a2e07",
+        "texts": [
+          "Editing the locked paragraph itself changes the outcome."
+        ]
+      },
+      "block:43b2f6e1-253b-81f4-92b0-ef35ed4fc9ab": {
+        "sourceDigest": "73465dadfc71af91fc67e1c1e8c4665ae682a14e27ad6f9752a9390fc693e509",
+        "texts": [
+          "Here, ",
+          " ends processing for this document in this language. Even if earlier paragraphs have finished, Japanese readers keep seeing the last complete article. English has a separate record and can update independently. A glossary change can also trigger review because the check uses the entire fingerprint."
+        ]
+      },
+      "block:43b2f6e1-253b-81f8-98ba-da1ad52a0117": {
+        "sourceDigest": "c0d357c1ab95388dc731afe12ab76304a8e8efa22037b43f96e0dd31a5503ab5",
+        "texts": [
+          "Adding research publications raised another question. Some papers already have an English abstract written by the authors in Notion. When selecting languages, ",
+          " excludes any language with a manual abstract and checks again before publishing in case someone added one during translation."
+        ]
+      },
+      "block:43b2f6e1-253b-81bc-92e0-fd67bc9d6d37": {
+        "sourceDigest": "976ebb7ac8acfd15f2c0fd924a129b8949916f9da35bf11ae28942dd21556fc8",
+        "texts": [
+          "Does every Git commit need a deployment?"
+        ]
+      },
+      "block:43b2f6e1-253b-812d-a776-da381e5c8934": {
+        "sourceDigest": "2d6a453b367083a8d49c2a7110f33df26a2f04a1cdedffb8cd1ff1d8bd9433ca",
+        "texts": [
+          "In production, a ",
+          "GitHub Actions workflow",
+          " handles the task. When enabled, it wakes up hourly. A script consults the switch and frequency settings to decide whether to scan. Only then do the document and block checks come into play."
+        ]
+      },
+      "block:43b2f6e1-253b-8143-bc47-cf6b95539d75": {
+        "sourceDigest": "95cb8b0fd5440edd86f3e49320ba581826701eaf5e52d1fd32b78935644972c9",
+        "texts": [
+          "Even if translation fails, the workflow tries to save checkpoints and error records in ",
+          ". Building the site for every progress update would waste a build when block 18 times out."
+        ]
+      },
+      "block:43b2f6e1-253b-819d-b3a6-f8821568b7a7": {
+        "sourceDigest": "ed2a57c11e40b923ee08b321ecea644f2ed58de19e1ddd257d1b0a6fa387dfed",
+        "texts": [
+          "I wrote a small ",
+          "script to compare published versions",
+          ". It reads the previous catalog from Git and the new one from the working tree, sorts both by document key and language, keeps only records with ",
+          " and compares their hashes."
+        ]
+      },
+      "block:43b2f6e1-253b-8152-bb87-e8b2522f9b70": {
+        "sourceDigest": "9d000b12831f40e27cb6098ec370487f68b3b1d0ef2e932295a90f74bda21673",
+        "texts": [
+          "In the original workflow, 17 checkpoints and a timeout could be committed while the deployment step was skipped. If English finished but Japanese failed in the same run, the workflow still called the Vercel Deploy Hook once the changes were saved and the published state had changed. Readers saw the new version only after the build finished."
+        ]
+      },
+      "block:43b2f6e1-253b-8185-a15f-ca5bc452c3a8": {
+        "sourceDigest": "f387e6e245b001fc3429b70feb0562cf1e38412d318ea8ba2f0113156ad275ff",
+        "texts": [
+          "One detail matters here. The comparison includes the entire ",
+          " record, including metadata such as the generation time. It rules out changes to logs or checkpoints alone, but a deployment can still leave the visible text unchanged."
+        ]
+      },
+      "block:43b2f6e1-253b-8163-b6b6-f1f0f3915a40": {
+        "sourceDigest": "ac5a3a6490b60d13871d1ac8d52399df474224be6129a5f84c9db7081c58caac",
+        "texts": [
+          "Back to the link"
+        ]
+      },
+      "block:43b2f6e1-253b-81ae-95d2-e5632b069280": {
+        "sourceDigest": "82430fab0c11e57967ba161f912b9fb426f56fa1fb53ac4f7f7b61a7a73bb98f",
+        "texts": [
+          "Now we can trace the first edit. The new URL changed the document hash, while the link label and path kept the same block fingerprint. The program copied the new structure, inserted the previous translation and saved a complete snapshot after verifying the revision. The published state changed and the workflow requested a deployment. No translation model was called."
+        ]
+      },
+      "block:43b2f6e1-253b-81f0-8e15-c28b697c5f45": {
+        "sourceDigest": "54f5e3cb4d16b0a35f45f0a190086499fc37c8c95e2c7cdf2ca02d9dc8b82a9a",
+        "texts": [
+          "Conversely, by the time block 18 timed out, the model had done a lot of work and readers could still see exactly the same page."
+        ]
+      },
+      "block:43b2f6e1-253b-8128-b3a2-e7730d4409ca": {
+        "sourceDigest": "bb1d704b9c7d70e2fe08feac2f0dce9cc06119f4598ea5e582ca1cc5420e69eb",
+        "texts": [
+          "This is also how I investigate translation problems. If the English site looks stale, I check whether the job read the latest Chinese version and generated a new ",
+          " before looking at deployment. To judge translation quality, I open the Chinese and Japanese texts side by side and start with long sentences containing links and code."
+        ]
+      }
+    }
+  },
+  "posts:post-43:en": {
+    "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
+    "segments": {
+      "block:43c2f6e1-253b-8112-a9e6-ea15cc1a7531": {
+        "sourceDigest": "4df84a743cc6b9ea4bff50e9a9fa14a049c380d1d6d7090180ee5a6557c47b20",
+        "texts": [
+          "All seven cases matched the current implementation. The last two use the same mock article and vary only the time passed to the function. In the assertions below, ",
+          " represents a published record with a valid title and slug. Its publication date is ",
+          "."
+        ]
+      },
+      "block:43c2f6e1-253b-8175-bfc6-c036e283e469": {
+        "sourceDigest": "2af22ae2330648cd299c3e4c7703f4241304f122623dece57ebf93bb6fb580c3",
+        "texts": [
+          "These tests exercise the function branches. They leave live permissions, network failures, deployment delays and browser caching untested. The duplicate identifier case is particularly useful because it documents current behavior. If we narrow the conditions for falling back to the old page, we should update that expectation too."
+        ]
+      },
+      "block:43c2f6e1-253b-81e9-8fb2-e69c58d21b61": {
+        "sourceDigest": "945c43a61ffa8cd54161869f069185d5d40d8c30da538c63f0b87f8228ae4047",
+        "texts": [
+          "9. Can this content change independently?"
+        ]
+      },
+      "block:43c2f6e1-253b-81c5-b86e-d9867a64195c": {
+        "sourceDigest": "02aa43a44065131c255ec6f314558403f21ee80c722d830f58340329b49a61b9",
+        "texts": [
+          "I can now rename, update or unpublish About Me independently. About This Site has its own revision history, and the changelog still follows its own dates. Readers see a single About page."
+        ]
+      },
+      "block:43c2f6e1-253b-8116-a43d-c9e882e84deb": {
+        "sourceDigest": "b36b0be3f1e2b2fbc044b9fc2c27bca37e5189844c92bc13acfa6be72f32b41b",
+        "texts": [
+          "Before adding Current Research, I would ask whether it needs its own publication status, ordering or translation. If it always changes with my bio, a subsection is enough. If I need to take it down when a project ends, it deserves a separate module. A new database makes sense only when each project needs its own members, dates, results and links."
+        ]
+      },
+      "block:43c2f6e1-253b-8102-9bd6-dc7d59022488": {
+        "sourceDigest": "4e779ff974e094ae80443a80258a02d012c4fa91474f3f68b6ca3f5c756212c8",
+        "texts": [
+          "Which information changes together, and what must I be able to withdraw independently?",
+          " The answer shapes the CMS structure, the granularity of caching, translation costs and what readers see when something goes wrong."
+        ]
+      }
+    }
+  },
+  "posts:post-43:ja": {
+    "sourceHash": "258c4a97631527d5d06fe9bb0e1bbe9dd753fd8dd68ba1bcd494aaf739ae59b1",
+    "segments": {
+      "block:43c2f6e1-253b-8153-a8de-fd4f08e15a89": {
+        "sourceDigest": "c011f6b6b0deccc2147947cf2440394075cfc5092c5ff1b34741fc4592c0106f",
+        "texts": [
+          " の ",
+          " でリクエストにステータス条件を加え、取得後に ",
+          " でレコードの有効性を確認します。記事にはさらに検証処理があります。以下は ",
+          " からの抜粋です。"
+        ]
+      },
+      "block:43c2f6e1-253b-81b5-bd68-d4fa2c3c6714": {
+        "sourceDigest": "56c1e217da28e20445cb174635a53f52b2eaa018016fce062b844a08e3fea12a",
+        "texts": [
+          "現在、記事データベースでは数式プロパティでスラッグを生成しています。読み込み関数は数式の戻り値から文字列を取り出し、形式を検証します。プレビューでも、タイトルがない記事やスラッグの形式が不正な記事はここで除外されます。"
+        ]
+      },
+      "block:43c2f6e1-253b-8185-aa96-fcc960bdb488": {
+        "sourceDigest": "f87a2c2fd328f84d45e07911e2e00eb7c4cdb2dbcf429f30935450755ba2f56f",
+        "texts": [
+          "公開日は時刻の有無で扱いが変わります。日付だけを指定した場合、",
+          " は現在時刻を上海の暦日に変換して比較します。時刻も指定した場合はタイムスタンプで比較します。たとえば「公開済み」で公開日が 2026 年 12 月 20 日だけなら、北京時間の 19 日 23 時 59 分 59 秒にはまだ公開できず、午前 0 時を過ぎると条件を満たします。実際にページに反映される時刻は、クエリのキャッシュやその後のリクエストにも左右されます。"
+        ]
+      },
+      "block:43c2f6e1-253b-8100-a764-f18df53c6c21": {
+        "sourceDigest": "bb6fc33361886794aa6b75ca077e7534e923aa231561aa777dc45cf290f53fe8",
+        "texts": [
+          "「このサイトについて」のデータベースには公開日がないため、記事のルールをそのまま使えません。ステータスで公開範囲を決め、識別子とタイトルを検証します。更新履歴には専用の更新日と自動採番を使います。公開可否の判定を共通化しつつ、各コンテンツに固有の制約を残せば、自己紹介に不要な公開日を追加せずに済みます。"
+        ]
+      },
+      "block:43c2f6e1-253b-81e1-9157-db1857b8bc3e": {
+        "sourceDigest": "1c298079c7ba4471ad7b4dcbc7c9b06c443e15e920537eb2301932c50b3912d0",
+        "texts": [
+          "5. 公開を取り下げたときの空の結果にも意味がある"
+        ]
+      },
+      "block:43c2f6e1-253b-817d-a652-de24a64eeb57": {
+        "sourceDigest": "cc85b7dc36b0aeae7c4b9c9a678200c97d6b23e895041b24731c9c6347d56dda",
+        "texts": [
+          "新しいデータベースへの移行時に、ナビゲーション用のデータベースに旧版の紹介文を残しました。新しいデータベースが一時的に使えない場合には旧版を読めます。ただし、編集者が二つの紹介文を意図的に取り下げた場合も、表示できるデータはゼロになります。"
+        ]
+      },
+      "block:43c2f6e1-253b-81b5-b3c1-ef99faa7e9c6": {
+        "sourceDigest": "a2d543f7a5fb75f264008870b4e96a634eece7593c16f534d35683fddb2b8187",
+        "texts": [
+          " にある ",
+          " は、正常な応答と例外を別々に処理します。"
+        ]
+      },
+      "block:43c2f6e1-253b-818d-94ea-c72e00e7134f": {
+        "sourceDigest": "9ad84498b9b1655f199ae262e1f75a0d99edfef28cd61c75e7a2bfea17e74592",
+        "texts": [
+          "この関数を理解する鍵は ",
+          " の位置です。正常に処理が終われば、配列の長さがゼロでもすぐに返します。「配列が空でない場合だけ返す」と変更すると、最後のモジュールを取り下げたときに古い紹介文が再び表示されかねません。"
+        ]
+      },
+      "block:43c2f6e1-253b-8169-998c-d9bc0c607e90": {
+        "sourceDigest": "024db07d3824693f24bf567539a1e65009c1cb5c610747730dfb2c708f40dc59",
+        "texts": [
+          "図 2　紹介ページのデータソースの選択"
+        ]
+      },
+      "block:43c2f6e1-253b-815a-af66-db398975f51f": {
+        "sourceDigest": "c1919b6d55f1480db825632108211118643a296a881c945466cb8b656ae542b6",
+        "texts": [
+          "新しいデータベースの状態",
+          "表示するモジュールの取得元"
+        ]
+      },
+      "block:43c2f6e1-253b-81de-82ee-de9fb8c9068d": {
+        "sourceDigest": "ece8525316dd551dac19e24980399199976462e6012c9a8f5b783ab3a997f5ff",
+        "texts": [
+          "取得に成功し、公開可能なレコードがある",
+          "新しいデータベースの有効なモジュールだけを表示"
+        ]
+      },
+      "block:43c2f6e1-253b-81ba-b894-c54ed56e5ef1": {
+        "sourceDigest": "1824ac62557200f91346db605eafe5bc0708f2f7327aa7e8df100ffe5d9742a6",
+        "texts": [
+          "取得に成功し、公開可能なレコードがない",
+          "空の結果を維持"
+        ]
+      },
+      "block:43c2f6e1-253b-8152-a2ca-c81a005afecb": {
+        "sourceDigest": "a3f21ee7e652b44d6671b98a8cec1010fe29b8c7d3ed5884883a2ebacd753173",
+        "texts": [
+          "未設定、または組み立て中に例外が発生",
+          "旧ページの読み込みを試み、公開可否を再確認"
+        ]
+      },
+      "block:43c2f6e1-253b-8130-b37e-f32a2311ff36": {
+        "sourceDigest": "ac95169ce323c683fc8424caa98045b2e81f9761ebe012c7d7c9e430cc284e96",
+        "texts": [
+          "フォールバックのフロー図を開く（Mermaid）"
+        ]
+      },
+      "block:43c2f6e1-253b-81fc-bcec-e9f889291276": {
+        "sourceDigest": "26e331a8951d02a6cdbfe5bc429f65b31a78108df92f9570d39259418f052d45",
+        "texts": [
+          "空の配列が意味するのは、紹介モジュールがないということだけです。ページコンポーネントはループの外で ",
+          " を描画するため、更新履歴は単独でも表示できます。"
+        ]
+      },
+      "block:43c2f6e1-253b-8169-9d8b-f9e16b41e58a": {
+        "sourceDigest": "21baad5628b7e975c42787dbdd1afead5055e15fb1e415424bab29567c7fbc8b",
+        "texts": [
+          "現在の実装には改善の余地があります。例外処理の対象がクエリ、マッピング、本文の読み込み、ローカライズにまで及び、どこで例外が起きても旧版に戻り得ます。識別子の重複はデータの設定ミスですが、サービス障害と同じ分岐に入ります。旧ページが公開されたままだと、訪問者に古い紹介文が表示される可能性があります。"
+        ]
+      },
+      "block:43c2f6e1-253b-8148-8726-ea102904bee6": {
+        "sourceDigest": "e961ea23b98fae3375e769ef702ff80e45074d25cc764595962abd9bb6a7f6a4",
+        "texts": [
+          "フォールバックを許可する障害を明示し、識別子の重複は別に記録して、移行が安定したら旧版を非公開にする方が確実です。完全に取り下げたい内容については、旧ページにも同じ文章が残っていないか確認します。"
+        ]
+      },
+      "block:43c2f6e1-253b-81aa-8212-d0ba0f1d2955": {
+        "sourceDigest": "e4f911c2c97620544f7ef8d2b2c5763da5dd8ebb322918610e31501e093cd3c8",
+        "texts": [
+          "6. 紹介文を一文変えたとき、キャッシュと翻訳はどう更新されるか"
+        ]
+      },
+      "block:43c2f6e1-253b-8154-ba4e-c13d050fe92f": {
+        "sourceDigest": "aaff0ed76a61611abbca853f48c1b70fc0a0677a22f5f9b276ff9d9fb9ad3566",
+        "texts": [
+          "「自己紹介」と「このサイトについて」を分けると、更新を判断する三つの手掛かりを個別に観察できます。"
+        ]
+      },
+      "block:43c2f6e1-253b-8124-8a83-ebd5c0ddfe6c": {
+        "sourceDigest": "9ca424665067439eedd4d1c3f35d701c7ae443affbdfe8368cb2ed19b0a8342a",
+        "texts": [
+          "判断すること",
+          "判断材料",
+          "処理"
+        ]
+      },
+      "block:43c2f6e1-253b-81f5-8a3b-fb4e215d0b5e": {
+        "sourceDigest": "5c64b52f7a65bdbebcf6ca7857aca9664f9fa43aef0fb48570bfd9259d4fe52f",
+        "texts": [
+          "本文ブロックを再取得するか",
+          "ページ ID と最終編集日時",
+          "該当バージョンの本文キャッシュに切り替える"
+        ]
+      },
+      "block:43c2f6e1-253b-8116-8f8a-ef21af0fee18": {
+        "sourceDigest": "28635fb9d56d744f66677f1e05ea45abd95474cdad1b8b4130aeab800046d444",
+        "texts": [
+          "訳文を更新するか",
+          "原文のハッシュと翻訳ポリシー",
+          "訳文を再利用するか、各テキスト断片を調べる"
+        ]
+      },
+      "block:43c2f6e1-253b-81f3-acd4-dea6c4a6e22b": {
+        "sourceDigest": "18024e2161fe57a3da99b188b4ce581f3e892e9d8e655c8a9e262c163755a66a",
+        "texts": [
+          "どの言語を表示するか",
+          "文書キー、対象言語、公開済みの訳文",
+          "対象言語を選ぶか、中国語を表示する"
+        ]
+      },
+      "block:43c2f6e1-253b-81f6-ab8a-d5e6d82ff337": {
+        "sourceDigest": "b1dade9cc8d8c86b299425a30a557e12862be645678ef694b80e6fea647a0b3a",
+        "texts": [
+          "6.1 ページのバージョンごとに本文をキャッシュする"
+        ]
+      },
+      "block:43c2f6e1-253b-81d7-965c-d9254855f333": {
+        "sourceDigest": "4e1485b9eb751e31a0648e3cd808eebbec780fa41c890d1e1251f56472ff4096",
+        "texts": [
+          " は ",
+          " をキャッシュキーの一部に使い、1,800 秒ごとに再検証します。プレビュー時やバージョン情報がない場合は直接取得します。ここでの ",
+          " はページの ",
+          " に由来し、内部オブジェクトでは ",
+          " という名前を使っていますが、記事の公開日とは意味が異なります。"
+        ]
+      },
+      "block:43c2f6e1-253b-81d3-b460-ed67e2672bf8": {
+        "sourceDigest": "c4d66c4424c48819eca77cda60484dbe10999c7551154e529df842a048131409",
+        "texts": [
+          "たとえば ",
+          " の本文だけを編集します。クエリで新しいバージョンを取得すると、",
+          " は新しいキャッシュキーを使い、",
+          " は従来のキャッシュを引き続き利用できます。節約できるのは本文ブロックを繰り返し読むコストです。モジュール一覧の取得は必要で、キャッシュの期限が切れれば再取得する場合もあります。"
+        ]
+      },
+      "block:43c2f6e1-253b-812b-8dda-defbdf8aac96": {
+        "sourceDigest": "29d78d68231434510e54ec18ec00e80514dc945207fc57e5bd8e60f7accb51ec",
+        "texts": [
+          "6.2 編集日時が変わっても再翻訳が必要とは限らない"
+        ]
+      },
+      "block:43c2f6e1-253b-815d-ae76-c33cc14840f5": {
+        "sourceDigest": "f45f09ef2b932d9789f2fc16b77b63a95bddf7f98e7c773e2989daf7213c417b",
+        "texts": [
+          "翻訳処理では ",
+          " と ",
+          " で二つの文書を識別します。",
+          " は本文を読んだ後にメタデータを再取得します。その間にレコードが非公開になったり、バージョンが変わったりした場合は結果を破棄し、次回の処理で読み直します。古いタイトルと新しい本文を組み合わせないためです。"
+        ]
+      },
+      "block:43c2f6e1-253b-8160-b26d-e7aa8e63fbdb": {
+        "sourceDigest": "ad688f6086adcc727371b0c9fa6189df85ccb6bf8b11cfde20b30ba63159ac69",
+        "texts": [
+          "続いて ",
+          " はハッシュの計算前に ",
+          " や編集日時などのメタデータを除きます。表示順だけを変更した場合、ページのバージョンは変わっても、並び順の値は除外対象の ",
+          " に入っています。原文のほかの有効な内容と翻訳ポリシーが同じなら既存の訳文を再利用できます。"
+        ]
+      },
+      "block:43c2f6e1-253b-816a-ba99-e28c47d0fd48": {
+        "sourceDigest": "22046bb13e0338f789c89ad61fee5efad32067615f1ac534553a5e8f6d967d00",
+        "texts": [
+          "紹介文を一文変えると、文書のハッシュが変わります。プログラムは断片ごとにテキスト、パス、ポリシーからフィンガープリントを計算し、一致した断片を再利用します。一つの断片に複数のリッチテキストが含まれるため、変更した一文だけが送られるとは限りません。手動でロックした断片が変わった場合は、確認待ちになります。"
+        ]
+      },
+      "block:43c2f6e1-253b-81d7-89b2-c14c7b7d6ea6": {
+        "sourceDigest": "3f3dfde046ecfc43b7e62ad1dbb825ab96aa831e6ec6ace49f62cecc9d1fc768",
+        "texts": [
+          "6.3 リクエスト時には公開済みの訳文だけを選ぶ"
+        ]
+      },
+      "block:43c2f6e1-253b-8163-8947-c24cf9ad4435": {
+        "sourceDigest": "ed1aa213e87362bcee8b5a47e626bd558137bcee761ba8f2cfc19090eaa92e82",
+        "texts": [
+          " は文書の種類と識別子でカタログを検索します。"
+        ]
+      },
+      "block:43c2f6e1-253b-81c0-a4f0-ee943ac0d97a": {
+        "sourceDigest": "da01bd43be8e9f3dc0fca625ba9560a580264037f470c4c79916296ae4c55c0b",
+        "texts": [
+          "このコードは、訳文が一度も作られていない場合と、以前の訳文が残っている場合を区別します。前者では中国語を表示して訳文の欠落を示し、後者では公開済みの版を読めます。頻繁に変わる情報を三言語で同時に切り替えたい場合、現在の方式では保証できません。言語間で公開条件をそろえるか、描画時に訳文の元になった原文のバージョンを確認する必要があります。"
+        ]
+      },
+      "block:43c2f6e1-253b-8110-b522-f4fef5412296": {
+        "sourceDigest": "3bfc4f5d7c303fb2c2a9db837f93067d7c7bb7e249a220521a75e25db1eaea8e",
+        "texts": [
+          "7. プライベートメッセージを公開コンテンツの処理から切り離す"
+        ]
+      },
+      "block:43c2f6e1-253b-814f-8ca1-f85df620b5d5": {
+        "sourceDigest": "0055ff6d262b57d89bd6e51af80a69c9f338f6e6434063aed0768be5a5bb30fc",
+        "texts": [
+          "メッセージ管理と更新履歴は管理画面の入口が共通ですが、訪問者が入力したメールアドレスや本文を公開一覧や翻訳処理に含めてはいけません。少なくとも二つの境界を確認します。"
+        ]
+      },
+      "block:43c2f6e1-253b-813b-ab29-e76b698e15ca": {
+        "sourceDigest": "96121fb78e7ea062880287f4402604de6cdaa703be48f50401b6d8a1641170d2",
+        "texts": [
+          "一つ目はデータソースの範囲です。",
+          " は読み込み可能な 8 種類を明示しており、メッセージは含まれません。サイトのコンテンツ用クライアントは ",
+          " を使い、メッセージ処理の ",
+          " は専用の ",
+          " と ",
+          " を読み込みます。これで別々のインテグレーションを使えます。実際の権限分離については、両方のインテグレーションがアクセスできるデータベースを Notion 側でも確認します。変数名だけでは権限の範囲は判断できません。"
+        ]
+      },
+      "block:43c2f6e1-253b-81a6-8305-c3884b649a92": {
+        "sourceDigest": "1e6256bb16c9cc3b33ec177c16496325758faa1de419b5572e87d193d2148f19",
+        "texts": [
+          "二つ目は業務上のステータスです。メッセージ処理では受付番号でレコードを検索し、初回保存時に返信状況を「未返信」、メールの状態を「送信待ち」にします。その後、メールサービスへのリクエスト結果に応じてメールの状態を更新します。通知の送信依頼が受理されても、受信者への到着や管理者の返信までは確認できません。"
+        ]
+      },
+      "block:43c2f6e1-253b-81e7-a5b2-f9ed0b7d6295": {
+        "sourceDigest": "b0b51834a6e97534bc082d66929128e0f82d978090ae17daaa350044769255a5",
+        "texts": [
+          "未対応のメッセージを絞り込むときは返信状況を、メールサービスの障害を調べるときはメールの状態を確認します。人の対応と外部サービスの処理を別の項目にすることで、自動更新によって未対応のメッセージが作業一覧から消えるのを防ぎます。"
+        ]
+      },
+      "block:43c2f6e1-253b-81a4-8bb2-cca7073c44d4": {
+        "sourceDigest": "9dfbc2efc117b1da7411bfbd252984505188fb806f74979e6f211ae3987caed5",
+        "texts": [
+          "8. 七つの境界事例で設計を検証する"
+        ]
+      },
+      "block:43c2f6e1-253b-819d-a73d-c8bf9ec70056": {
+        "sourceDigest": "74f37113bb5f5d2eebd0aa393b25f2efa7b856a9f74f5c9aff5ca0991eed9dd2",
+        "texts": [
+          "検証にはリポジトリの ",
+          "、",
+          "、",
+          " を使いました。クライアントに模擬の Notion 応答を渡し、プレビューを無効にして、本文の読み込み、ローカライズ、旧ページの検索を固定値に置き換えます。本番データベースを変更せずに、モジュールの選択と日付の判定を観察できます。"
+        ]
+      },
+      "block:43c2f6e1-253b-81e1-8c7d-c1b5539c05b5": {
+        "sourceDigest": "3043d4e3e904d428fb73ae7887199620d2ee654a30d43611ea5655ec78ccf798",
+        "texts": [
+          "入力条件",
+          "実際の結果",
+          "検証項目"
+        ]
+      },
+      "block:43c2f6e1-253b-81de-8299-f096a8530a4d": {
+        "sourceDigest": "c9691e26fb8cfaf50fa794b7ac8c672e0b764cc656837c561854d109a39bcd29",
+        "texts": [
+          "me の順序が 20、site が 10",
+          "site、me の順",
+          "取得順と表示順の独立性"
+        ]
+      },
+      "block:43c2f6e1-253b-8134-bef7-e596eae6fe5e": {
+        "sourceDigest": "5c20e67c31180a0f01474f2fa3bcd3e718f909a3579e4b137a42d9a9dab94a37",
+        "texts": [
+          "me は下書き、site は公開済み",
+          "site のみ返す",
+          "個別のモジュールを非公開にできる"
+        ]
+      },
+      "block:43c2f6e1-253b-81f9-950c-eccee793c45b": {
+        "sourceDigest": "763c897ab6ac08fae660a2dd67c1d23e8a54be93d533627dceae6e9e03feb397",
+        "texts": [
+          "新しいデータベースから正常に 0 件取得",
+          "空の配列",
+          "旧ページを再表示しない"
+        ]
+      },
+      "block:43c2f6e1-253b-81c2-8043-d8bfe4d012ed": {
+        "sourceDigest": "d248018be84ea569959a7faade2a8df281fb9d391212039f23cf2756cd6fe5c0",
+        "texts": [
+          "未知の識別子 other だけがある",
+          "空の配列",
+          "未知のモジュールを除外"
+        ]
+      },
+      "block:43c2f6e1-253b-81e3-b5e2-f81a34b076ed": {
+        "sourceDigest": "61d24305ba20274a097d5dee26a08bfb13edb3225f2149db5a3ac6e79d3d7d5d",
+        "texts": [
+          "公開済みの 2 件がともに me",
+          "模擬の旧ページ about を返す",
+          "識別子の重複で例外時の処理に移る"
+        ]
+      },
+      "block:43c2f6e1-253b-81f7-a1f9-ec53acdfcf24": {
+        "sourceDigest": "268314879294cdf18caab02e2060fb5fa0b69080270c6147006da073c237186a",
+        "texts": [
+          "公開日は 12 月 20 日、上海時間 19 日 23:59:59",
+          "記事を除外",
+          "公開日前の判定"
+        ]
+      },
+      "block:43c2f6e1-253b-8152-b18f-ec5e73b72d0a": {
+        "sourceDigest": "f4db34fe903511eee7156a984e66fd85812169ce2db8f8057d808c766b179236",
+        "texts": [
+          "同じ記事、上海時間 20 日 00:00:00",
+          "記事が検証を通過",
+          "上海の日付で日をまたぐ判定"
+        ]
+      },
+      "block:43c2f6e1-253b-8112-a9e6-ea15cc1a7531": {
+        "sourceDigest": "4df84a743cc6b9ea4bff50e9a9fa14a049c380d1d6d7090180ee5a6557c47b20",
+        "texts": [
+          "七つのケースはすべて現在の実装どおりの結果でした。最後の二つでは同じ模擬記事を使い、関数に渡す現在時刻だけを変えました。以下に対応するアサーションを示します。",
+          " はタイトルとスラッグが有効な公開済みのレコードで、日付は ",
+          " です。"
+        ]
+      },
+      "block:43c2f6e1-253b-8175-bfc6-c036e283e469": {
+        "sourceDigest": "2af22ae2330648cd299c3e4c7703f4241304f122623dece57ebf93bb6fb580c3",
+        "texts": [
+          "これらのテストは関数の分岐を検証します。本番環境の権限、実際のネットワーク障害、デプロイの遅延、ブラウザのキャッシュは対象外です。特に識別子の重複のテストは残しておく価値があります。現在の挙動を記録しているため、将来フォールバックの対象を絞るときには、このテストの期待値も更新します。"
+        ]
+      },
+      "block:43c2f6e1-253b-81e9-8fb2-e69c58d21b61": {
+        "sourceDigest": "945c43a61ffa8cd54161869f069185d5d40d8c30da538c63f0b87f8228ae4047",
+        "texts": [
+          "9. コンテンツを分ける前に、個別に変更する必要があるか考える"
+        ]
+      },
+      "block:43c2f6e1-253b-81c5-b86e-d9867a64195c": {
+        "sourceDigest": "02aa43a44065131c255ec6f314558403f21ee80c722d830f58340329b49a61b9",
+        "texts": [
+          "今回の変更で「自己紹介」の名称変更、更新、公開停止を個別に行えるようになりました。「このサイトについて」は独自のバージョンを持ち、更新履歴もそれぞれの日付で表示されます。読者が見るのはこれまでどおり一つの紹介ページです。"
+        ]
+      },
+      "block:43c2f6e1-253b-8116-a43d-c9e882e84deb": {
+        "sourceDigest": "b36b0be3f1e2b2fbc044b9fc2c27bca37e5189844c92bc13acfa6be72f32b41b",
+        "texts": [
+          "次に「現在の研究テーマ」を加えるなら、公開、並べ替え、翻訳を個別に行う必要があるかを考えます。自己紹介と常に一緒に更新するなら、本文の一節にするのが簡単です。プロジェクト終了時にその項目だけ非公開にしたいなら、独立したモジュールにする価値があります。研究ごとにメンバー、期間、成果、リンクを管理する段階で初めて、別のデータベースが必要になります。"
+        ]
+      },
+      "block:43c2f6e1-253b-8102-9bd6-dc7d59022488": {
+        "sourceDigest": "4e779ff974e094ae80443a80258a02d012c4fa91474f3f68b6ca3f5c756212c8",
+        "texts": [
+          "一緒に変更すべき情報は何か、個別に取り下げられるべき情報は何か。",
+          "この判断が、管理画面の構造、キャッシュの単位、翻訳コスト、障害時に読者が目にする内容を左右します。"
+        ]
+      }
+    }
+  }
+}

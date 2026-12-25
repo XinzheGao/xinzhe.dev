@@ -35,6 +35,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   translate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -47,17 +48,6 @@ jobs:
           node-version: '24.22.1'
           package-manager-cache: false
       # Built-in Node APIs only. A complete scan keeps one store lock across all content kinds.
-      - name: Sync published writing addresses
-        if: inputs.dry_run != true && github.event_name != 'workflow_dispatch' || inputs.scan_all && inputs.dry_run != true
-        id: routes
-        continue-on-error: true
-        env:
-          NOTION_API_TOKEN: ${{ secrets.NOTION_API_TOKEN }}
-          NOTION_POSTS_DATA_SOURCE_ID: ${{ vars.NOTION_POSTS_DATA_SOURCE_ID }}
-          TRANSLATION_API_KEY: ${{ secrets.TRANSLATION_API_KEY }}
-          TRANSLATION_MODEL: ${{ vars.TRANSLATION_MODEL }}
-          TRANSLATION_BASE_URL: ${{ vars.TRANSLATION_BASE_URL }}
-        run: node scripts/sync-writing-routes.mjs
       - name: Generate translations
         id: generate
         env:
@@ -112,10 +102,6 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if [ "${{ steps.routes.outcome }}" = success ]; then
-            git add src/lib/writing-routes.json
-            if ! git diff --cached --quiet -- src/lib/writing-routes.json; then echo 'routes_changed=true' >> "$GITHUB_OUTPUT"; fi
-          fi
           git add translations/catalog.json translations/jobs.json translations/verification.json
           if git diff --cached --quiet; then
             echo 'No translation or checkpoint changes to persist.'
@@ -124,7 +110,6 @@ jobs:
             status=$?
             if [ "$status" -ne 1 ]; then exit "$status"; fi
           fi
-          node scripts/translation-publish-state.mjs >> "$GITHUB_OUTPUT"
           git commit -m 'Update generated translations and job state'
           # Reconcile disjoint settings changes, fail on real translation conflicts; never force-push.
           git pull --rebase origin "$DEFAULT_BRANCH"
@@ -136,30 +121,3 @@ jobs:
           name: translation-checkpoints-${{ github.run_id }}
           path: translations/*.json
           retention-days: 7
-      - name: Deploy changed published translations
-        # Complete successful translations may be deployed even when another document failed.
-        if: always() && steps.persist.outcome == 'success' && (steps.persist.outputs.published_changed == 'true' || steps.persist.outputs.routes_changed == 'true')
-        env:
-          DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
-        run: |
-          set -euo pipefail
-          : "${DEPLOY_HOOK:?Configure a Vercel Deploy Hook for the default branch}"
-          curl --fail --silent --show-error --request POST "$DEPLOY_HOOK" >/dev/null
-
-      # Bot pushes do not trigger push workflows. Notify SEO only for public URL changes.
-      - name: Request post-deployment audit for changed addresses
-        if: always() && steps.persist.outcome == 'success' && steps.persist.outputs.routes_changed == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          node --input-type=module <<'JS' | gh api --method POST "repos/$GITHUB_REPOSITORY/dispatches" --input -
-          import { execFileSync } from 'node:child_process'
-          import routes from './src/lib/writing-routes.json' with { type: 'json' }
-          const previous = JSON.parse(execFileSync('git', ['show', 'HEAD^:src/lib/writing-routes.json']))
-          const keys = Object.keys(routes).filter(key => previous[key]?.slug !== routes[key].slug)
-          console.log(JSON.stringify({ event_type: 'writing-routes-published', client_payload: { keys } }))
-          JS
-
-      - name: Flag address synchronization failures
-        if: always() && steps.routes.outcome == 'failure'
-        run: exit 1

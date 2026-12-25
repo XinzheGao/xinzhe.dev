@@ -176,11 +176,12 @@ test('GitHub dispatch is awaited, carries only validated target fields and block
     env,
     fetcher: async (url, options) => {
       calls.push([url, options])
+      if (url.endsWith('/translations.yml')) return Response.json({ state: 'active' })
       return url.includes('/runs?') ? Response.json({ workflow_runs: [] }) : new Response(null, { status: 204 })
     }
   })
   assert.ok((await backend.enqueue({ kind: 'posts', slug: 'sample', locale: 'en' })).submitted)
-  assert.deepEqual(JSON.parse(calls[1][1].body), {
+  assert.deepEqual(JSON.parse(calls.find(([url]) => url.endsWith('/dispatches'))[1].body), {
     ref: 'main',
     inputs: { kind: 'posts', slug: 'sample', locale: 'en' }
   })

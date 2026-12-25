@@ -31,3 +31,13 @@ export function assignAddress(records, key, slug) {
   if (!validAddress(slug) || routeIndex(records).has(slug)) throw Error('Invalid or reserved slug')
   records[key] = { slug, history: current ? [...current.history, current.slug] : [] }
 }
+
+export function suggestAddress(post, english, records) {
+  const words = (english || post.title).toLowerCase().match(/[a-z][a-z0-9]*/g) || []
+  const terms = words.filter(word => !['a','an','and','of','for','the','to','in','with','using'].includes(word))
+  const suffix = post.slug.slice(5)
+  const base = terms.slice(0, 6).join('-').slice(0, 68).replace(/-+$/, '')
+  const candidates = [terms.length >= 2 && base, base && base + '-' + suffix, 'article-' + suffix]
+  const taken = routeIndex(records)
+  return candidates.find(value => value && validAddress(value) && !taken.has(value))
+}

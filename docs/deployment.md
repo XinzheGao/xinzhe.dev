@@ -1,8 +1,27 @@
 # xinzhe.dev 部署与上线记录
 
-更新日期：2026-10-29（Asia/Shanghai）。
+维护说明更新于 2026 年 12 月 25 日。文末保留早期迁移与验收记录。
 
-## 目标与当前状态
+## 发布与回退
+
+默认分支为 `main`。生产部署统一走 Vercel 项目 `xinzhe-dev` 的 Git 集成。人工修订和翻译工作流不再调用 Deploy Hook。Git 提交成功只代表内容已保存。发布后核对生产别名、提交 SHA 和构建次数，确认新页面已生效。若出现故障，先在 Vercel 恢复上一个正常的部署，再决定是否回退提交。回退时保留 GitHub 工作流停用状态。
+
+### 翻译与文章地址
+
+- 翻译默认关闭。后台同时检查 GitHub 工作流和 `translations/automation.json`。GitHub 未启用时，后台拒绝开启、提交单篇翻译和触发全量扫描。发布维护代码不需要开启该工作流。
+- `writing-routes.yml` 在北京时间每天 03:17、收到发布事件或手动触发时运行。只读取已发布文章。保留手填 Slug 和已有地址，新增地址从已有英文标题或原题中的英文词生成，没有合适的词时使用 `article-编号`。无须模型密钥。同步前的 `post-编号` 继续有效。只在地址变化时提交并通知巡检。
+- `seo.yml` 在北京时间每周一 05:27 和指定文件更新后运行。语言缺失、英文文章标题含汉字、合集标题或摘要不一致会单列为提醒。HTTP 错误和跳转错误仍会令巡检失败。手动导入译文后应核对站点地图和巡检结果。
+- 线上 GitHub 后端需要专用 Token、仓库与分支配置，详见 [翻译后台](translation-admin.md)。Notion 文章仅需读取权限。私信使用独立凭据，临时故障在请求内最多尝试三次，发送邮件沿用同一幂等键。创建 Notion 来信记录不自动重发。持续失败时保留异常状态并检查私信库，不自动重发历史邮件。
+
+### 导入本次七份补译
+
+仅在确认发布后手动运行 `reviewed.yml`。默认只校验，勾选 `apply` 才会重新核对并提交到主分支。该工作流只读取公开文章，使用模型名称与服务地址核对旧指纹，不读取翻译 API 密钥。使用 GitHub 的 `NOTION_API_TOKEN`、`NOTION_POSTS_DATA_SOURCE_ID`、`TRANSLATION_MODEL` 与原来相同的 `TRANSLATION_BASE_URL`。已有完整译文跳过，新增补译块锁定，保留历史错误。若有版本冲突、缺段或已撤稿，停止提交并重新核对。不要改写校验值绕过检查。
+
+## 2026 年 10 月迁移记录
+
+以下内容仅记录当时的配置及操作。
+
+### 迁移时的目标与状态
 
 - GitHub：<https://github.com/XinzheGao/xinzhe.dev>，默认分支 `main`。
 - Vercel：`xinzhe-dev`，团队 `xinzhes-projects`，Node.js `24.x`。
@@ -11,26 +30,6 @@
 - 新项目预览受到 Vercel 登录保护。请使用有该团队访问权限的账号打开。
 - 本机 `origin` 指向新仓库，`legacy` 保留原 `XinzheGao/onur.dev`。当前工作分支为 `main`。
 - 新仓库导入当前完整快照；旧仓库和本机原分支保留此前提交历史。MIT 与上游来源声明已保留。
-
-## 自动翻译功能更新
-
-本次代码新增后台自动翻译开关、每小时/每天/每周频率和立即检查全部内容。新工作流使用 `translations/automation.json`
-作为开关，替代以下历史验收中的 `TRANSLATIONS_ENABLED` 与
-`TRANSLATION_BATCH_ENABLED`；发布新代码后默认关闭，用户开启时会立即补译。新增功能已完成线上验收，见“本次正式上线”；下面的旧验收记录保留为迁移历史。
-
-## 环境与翻译任务
-
-GitHub Actions Secrets 已配置 `NOTION_API_TOKEN`、`TRANSLATION_API_KEY` 和
-`VERCEL_DEPLOY_HOOK`。Variables 包含模型、供应商地址、Notion 数据源 ID 和试点 `writing-starter8`。旧变量
-`TRANSLATIONS_ENABLED` / `TRANSLATION_BATCH_ENABLED` 已不再参与工作流判断。线上以 `translations/automation.json`
-为准，本次发布时为关闭、每天检查。现有 catalog、任务状态、词汇表和验证记录均已迁移。
-
-Vercel Production / Preview 已配置 Notion、刷新密钥、翻译后台口令、仓库专用 Token、仓库与分支、
-`TRANSLATION_ADMIN_BACKEND=github`、部署钩子、草稿预览密钥以及正式 canonical 地址。模型密钥仅由 GitHub 独立任务使用，普通网页访问不会调用模型。GitHub
-Token 仅授权新仓库，Contents 与 Actions 读写；密钥均不进入 Git。
-
-部署钩子名为 `translations-main`，仅触发新项目的 `main`
-分支。后台人工修订提交与翻译任务有变更时使用同一钩子触发部署。缓存命中时不产生新提交，也不会反复请求部署。
 
 ## 已验证
 

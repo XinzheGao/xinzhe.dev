@@ -1,3 +1,4 @@
+import { withRetry } from './retry.mjs'
 import { getNavigationPage } from './navigation.mjs'
 
 export const NOTION_SOURCE_ENV = Object.freeze({
@@ -80,8 +81,9 @@ export function createNotionClient({
   pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 }) {
   async function request(path, body, preview = false) {
-    for (let attempt = 0; attempt < 3; attempt++) {
+    return withRetry(async signal => {
       const response = await fetcher(`https://api.notion.com/v1/${path}`, {
+        signal,
         method: body ? 'POST' : 'GET',
         headers: {
           Authorization: `Bearer ${token}`,
@@ -91,15 +93,8 @@ export function createNotionClient({
         ...(body && { body: JSON.stringify(body) }),
         ...(preview ? { cache: 'no-store' } : { next: { revalidate: 60, tags: ['notion-content'] } })
       })
-      if (response.status === 429 && attempt < 2) {
-        const seconds = Number(response.headers.get('retry-after')) || 1
-        await pause(Math.min(seconds, 10) * 1000)
-        continue
-      }
-      if (!response.ok)
-        throw new Error(`Notion 请求失败（HTTP ${response.status}）。请检查集成权限、密钥和数据源配置。`)
-      return response.json()
-    }
+      return response
+    }, { pause, label: 'Notion', timeout: 8000 })
   }
 
   async function query(source, preview, conditions = []) {
