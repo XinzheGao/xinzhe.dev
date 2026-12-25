@@ -100,6 +100,7 @@ test('remote settings use SHA and enabling dispatches scan_all without changing 
     env,
     fetcher: async (url, options) => {
       calls.push([url, options])
+      if (url.endsWith('/translations.yml')) return Response.json({ state: 'active' })
       if (url.includes('/runs?')) return Response.json({ workflow_runs: [] })
       if (options.method === 'PUT') return Response.json({ commit: { sha: 'new' } })
       if (options.method === 'POST') return new Response(null, { status: 204 })
@@ -120,6 +121,7 @@ test('remote settings use SHA and enabling dispatches scan_all without changing 
   const brokenDispatch = createAdminBackend({
     env,
     fetcher: async (url, options) => {
+      if (url.endsWith('/translations.yml')) return Response.json({ state: 'active' })
       if (url.includes('/runs?')) return Response.json({ workflow_runs: [] })
       if (options.method === 'PUT') return Response.json({})
       if (options.method === 'POST') return new Response('', { status: 403 })

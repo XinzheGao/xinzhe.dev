@@ -1,7 +1,20 @@
 import { join } from 'node:path'
-import { documentKey, policyHash, sourceHash, translateDocument } from './core.mjs'
+import { documentKey, policyHash, sourceHash, translateDocument, TranslationOutputError } from './core.mjs'
 import { createTranslator } from './provider.mjs'
 import { readJSON, writeJSON, stripMediaURLs } from './store.mjs'
+
+// Legacy jobs lack a policy and per-revision counter. Do not automatically
+// spend again on unchanged legacy output failures after upgrading the provider.
+const MAX_REVISION_ATTEMPTS = 3
+const OUTPUT_FAILURES = new Set(['shape', 'protected', 'incomplete', 'response-format', 'budget', 'http-permanent'])
+const LEGACY_OUTPUT_ERRORS = new Set([
+  'Invalid translation shape or empty text',
+  'Translation changed protected code or link',
+  'Translation response was incomplete'
+])
+const safeSegment = key => typeof key === 'string' &&
+  /^(?:block:[a-zA-Z0-9-]{1,100}|title|seoTitle|description|defaultDescription|imageDescription)$/.test(key)
+  ? key : undefined
 
 // Caller owns the store lock, including across all kinds in a complete scan.
 export async function translateKind({ directory, client, values, translatorFactory = createTranslator }) {
@@ -49,9 +62,11 @@ export async function translateKind({ directory, client, values, translatorFacto
       const jobKey = `${key}:${locale}`
       const previous = catalog.documents[key][locale]
       const providerVersion = `${process.env.TRANSLATION_BASE_URL || 'https://api.deepseek.com'}/${process.env.TRANSLATION_MODEL}`
+      const revision = sourceHash(document)
+      const policy = policyHash(locale, glossary[locale] || {}, providerVersion)
       if (
-        previous?.published?.sourceHash === sourceHash(document) &&
-        previous.published.policy === policyHash(locale, glossary[locale] || {}, providerVersion)
+        previous?.published?.sourceHash === revision &&
+        previous.published.policy === policy
       ) {
         console.log(`${jobKey}: unchanged`)
         continue
@@ -59,20 +74,37 @@ export async function translateKind({ directory, client, values, translatorFacto
       // A locked source needs a human decision, not a new job commit on every unchanged scan.
       if (
         previous?.status === 'needs-review' &&
-        jobs[jobKey]?.sourceHash === sourceHash(document) &&
+        jobs[jobKey]?.sourceHash === revision &&
         jobs[jobKey]?.reviewedAtSnapshot === (previous.reviewedAt || null)
       ) {
         failed = true
         console.log(`${jobKey}: needs-review (unchanged)`)
         continue
       }
-      const errors = jobs[jobKey]?.errors || []
+      const priorJob = jobs[jobKey]
+      const sameRevision = priorJob?.sourceHash === revision &&
+        (!priorJob.policy || priorJob.policy === policy)
+      const revisionAttempts = sameRevision
+        ? (priorJob.revisionAttempts ?? priorJob.attempts ?? 0) : 0
+      // A single explicitly selected article AND locale is an operator retry.
+      // A full scan (scheduled or manual) must not repeatedly bill a stuck revision.
+      const targetedRetry = Boolean(values.slug && values.locale && !values.all)
+      const blocked = priorJob?.retryBlocked || (!priorJob?.policy && LEGACY_OUTPUT_ERRORS.has(priorJob?.error))
+      if (priorJob?.state === 'failed' && sameRevision && !targetedRetry &&
+          (blocked || revisionAttempts >= MAX_REVISION_ATTEMPTS)) {
+        failed = true
+        console.log(`${jobKey}: automatic retry paused; select this document and locale to retry`)
+        continue
+      }
+      const errors = priorJob?.errors || []
       jobs[jobKey] = {
         state: 'running',
-        attempts: (jobs[jobKey]?.attempts || 0) + 1,
+        attempts: (priorJob?.attempts || 0) + 1,
+        revisionAttempts: revisionAttempts + 1,
         startedAt: new Date().toISOString(),
         errors,
-        sourceHash: sourceHash(document)
+        sourceHash: revision,
+        policy
       }
       await writeJSON(jobsPath, jobs)
       try {
@@ -109,19 +141,29 @@ export async function translateKind({ directory, client, values, translatorFacto
         failed = true
         // Only bounded, known error classes; raw provider errors and HTTP bodies never enter artifacts.
         const message =
-          /^(Translation API HTTP \d+|Invalid translation shape or empty text|Translation changed protected code or link|Source changed during translation; previous published translation retained|Translation response was incomplete)$/.test(
-            error.message
+          /^(Translation API HTTP \d+|Invalid translation shape or empty text|Translation changed protected code or link|Source changed during translation; previous published translation retained|Translation response was incomplete|Translation response was not valid JSON|Translation segment request budget exhausted|Translation network request failed)$/.test(
+            error?.message
           )
             ? error.message
             : 'Translation failed; check provider configuration, network, or response format'
+        const failureCode = error instanceof TranslationOutputError
+          ? error.code : LEGACY_OUTPUT_ERRORS.has(message) ? 'shape' : 'unknown'
+        const segment = safeSegment(error?.segmentKey)
+        const retryBlocked = OUTPUT_FAILURES.has(failureCode) ||
+          jobs[jobKey].revisionAttempts >= MAX_REVISION_ATTEMPTS
         jobs[jobKey] = {
           ...jobs[jobKey],
           state: 'failed',
           finishedAt: new Date().toISOString(),
           error: message,
-          errors: [...errors, { at: new Date().toISOString(), message }].slice(-20)
+          failureCode,
+          retryBlocked,
+          ...(segment && { failedSegment: segment }),
+          ...(Number.isSafeInteger(error?.expectedSlots) && { expectedSlots: error.expectedSlots }),
+          ...(Number.isSafeInteger(error?.slot) && { failedSlot: error.slot }),
+          errors: [...errors, { at: new Date().toISOString(), message, ...(segment && { segment }) }].slice(-20)
         }
-        console.error(`${jobKey}: ${message}`)
+        console.error(`${jobKey}: ${message}${segment ? ` (${segment})` : ''}`)
       }
       await writeJSON(jobsPath, jobs)
     }

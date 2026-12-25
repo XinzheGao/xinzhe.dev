@@ -210,7 +210,7 @@ function Dashboard({ onSessionExpired }) {
       clearInterval(timer)
     }
   }, [refresh, categoryId])
-  const canTranslate = data?.config?.configured && (data.config.mode === 'github' || data.worker?.online)
+  const canTranslate = data?.config?.configured && data.worker?.online
   async function automationAction(body) {
     setPending('automation')
     setError('')
@@ -301,11 +301,7 @@ function Dashboard({ onSessionExpired }) {
       setNotice(
         result.deployment === 'local'
           ? '已保存，本地页面已更新。'
-          : result.deployment === 'requested'
-            ? '已写回仓库并提交部署，线上页面将在部署成功后更新。'
-            : result.deployment === 'failed'
-              ? '已写回仓库，但部署触发失败，请检查部署连接。'
-              : '已写回仓库；尚未配置部署连接，线上页面仍需重新部署。'
+          : '已写回仓库，请在 Vercel 确认 Git 部署结果。'
       )
       await refresh()
     } catch (error) {
@@ -328,7 +324,7 @@ function Dashboard({ onSessionExpired }) {
         <p>
           {data?.config?.mode === 'local'
             ? `本机模式 · 工作进程${data.worker?.online ? '在线' : '离线'}`
-            : 'GitHub Actions 模式'}
+            : data?.worker?.online ? 'GitHub 翻译工作流已启用' : 'GitHub 翻译工作流未就绪'}
           <span className="mx-2">·</span>
           {data?.documents?.length || 0} {kind === 'journey' ? '条记录' : '篇内容'}
           <span className="mx-2">·</span>
@@ -384,7 +380,7 @@ function Dashboard({ onSessionExpired }) {
               <select
                 className={input + ' w-auto'}
                 value={data.automation.frequency}
-                disabled={Boolean(pending) || data.active}
+                disabled={Boolean(pending) || data.active || !canTranslate}
                 onChange={(event) =>
                   automationAction({
                     action: 'automation',

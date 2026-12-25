@@ -1,21 +1,19 @@
+import { withRetry } from '../src/lib/retry.mjs'
 import { mapPost, plainText } from '../src/lib/notion-client.mjs'
 
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms))
 export async function notion(path, body, method = 'POST') {
   const token = process.env.NOTION_API_TOKEN
   if (!token) throw Error('Missing Notion credentials')
-  for (let attempt = 0; attempt < 3; attempt++) {
+  return withRetry(async signal => {
     await pause(380)
-    const response = await fetch('https://api.notion.com/v1/' + path, {
+    return fetch('https://api.notion.com/v1/' + path, {
       method, headers: { Authorization: 'Bearer ' + token, 'Notion-Version': '2025-09-03', 'Content-Type': 'application/json' },
-      body: JSON.stringify(body), signal: AbortSignal.timeout(20000)
+      body: JSON.stringify(body), signal
     })
-    if (response.ok) return response.json()
-    if (response.status !== 429) throw Error('Notion HTTP ' + response.status)
-    await pause(1000 * (Number(response.headers.get('retry-after')) || 2))
-  }
-  throw Error('Notion rate limit')
+  }, { label: 'Notion' })
 }
+
 export async function published() {
   const posts = []
   let cursor
@@ -27,9 +25,10 @@ export async function published() {
       const post = mapPost(page)
       if (!post) continue
       const p = page.properties
-      posts.push({ ...post, requested: plainText(p.Slug.rich_text).trim(), edited: page.last_edited_time })
+      posts.push({ ...post, requested: plainText(p.Slug?.rich_text).trim(), edited: page.last_edited_time })
     }
-    cursor = data.next_cursor
+    cursor = data.has_more ? data.next_cursor : undefined
+    if (data.has_more && !cursor) throw Error('Notion pagination missing cursor')
   } while (cursor)
   return posts
 }

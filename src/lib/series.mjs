@@ -7,7 +7,14 @@ export function seriesSlug(series) {
   return 'series/' + id
 }
 
+const names = new Map([
+  ['2eafe8d3-2b7b-415f-9780-6fe1be0877dc', { en: 'LLMs and Game NPC Research', ja: '大規模言語モデルとゲームNPCの研究' }],
+  ['b3cac551-f4bc-4c52-a185-d4057c36c7fd', { en: 'Docker Study Notes', ja: 'Docker 学習ノート' }]
+])
+
 export function seriesTitle(series, locale) {
+  const title = names.get(series.id)?.[locale]
+  if (title) return title
   if (series.name === '本科研究手记') {
     if (locale === 'ja') return '学部研究ノート'
     if (locale === 'en') return 'Undergraduate Research Notes'

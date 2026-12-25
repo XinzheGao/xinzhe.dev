@@ -1,3 +1,4 @@
+import { localizationIssues } from './seo-locales.mjs'
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 import { appendFile } from 'node:fs/promises'
@@ -8,6 +9,7 @@ import { stableKey, publicSlug } from '../src/lib/writing-routes.mjs'
 const origin = 'https://xinzhe.dev'
 const errors = new Map()
 const times = []
+const labels = new Map()
 const links = new Set()
 const affected = new Set()
 const fail = (path, reason) => {
@@ -63,6 +65,7 @@ await pool(pages.keys(), async path => {
   const tags = html.match(/<(?:meta|link)\s[^>]*>/gi) || []
   const meta = key => attr(tags.find(t => attr(t, 'name') === key), 'content')
   if (!/<title>[^<]+<\/title>/.test(html) || !meta('description')?.trim()) fail(path, '缺少标题或摘要')
+  labels.set(path, { title: html.match(/<title>([^<]+)<\/title>/)?.[1] || '', description: meta('description') })
   if (/noindex/i.test(meta('robots'))) fail(path, 'noindex')
   const canonical = attr(tags.find(t => attr(t, 'rel') === 'canonical'), 'href')
   if (!canonical || new URL(canonical).href !== origin + path) fail(path, 'canonical')
@@ -86,6 +89,10 @@ await pool(pages.keys(), async path => {
     if (url.origin === origin && !pages.has(url.pathname) && !/^\/(?:api|_next|assets)\//.test(url.pathname)) links.add(url.pathname)
   }
 })
+// Missing translations can be intentional. Surface them separately from broken links.
+const warnings = localizationIssues(pages, labels)
+const needsReview = new Set(warnings.map(([path]) => stableKey(path.split('/').at(-1))))
+for (const [path, issue] of warnings) console.log('::warning::' + path + ' ' + issue)
 let redirects = 0
 const old = new Map()
 for (const [key, entry] of Object.entries(registry)) {
@@ -120,15 +127,16 @@ for (const post of posts) {
   const slug = publicSlug(post.slug)
   if (!pages.has('/writing/' + slug)) fail('/writing/' + slug, '未列入站点地图')
   if (post.requested && post.requested !== slug) fail('/writing/' + slug, '地址待核对')
-  const status = affected.has(post.slug) ? '异常' : !registry[post.slug] ? '警告' : '正常'
+  const status = affected.has(post.slug) ? '异常' : (!registry[post.slug] || needsReview.has(post.slug)) ? '警告' : '正常'
   console.log('SEO_ROW ' + JSON.stringify({ key: post.slug, slug, status }))
 }
 times.sort((a,b) => a-b)
 const p = q => times[Math.floor(times.length * q)] ?? '—'
 const summary = now.slice(0,16).replace('T',' ') + ' UTC · ' + pages.size + ' 个页面 · 旧址 ' + redirects + '/' + old.size +
-  ' · 异常 ' + errors.size + ' · 响应头耗时 P50 / P95 ' + p(.5) + ' / ' + p(.95) + ' ms'
+  ' · 语言提醒 ' + warnings.length + ' · 异常 ' + errors.size + ' · 响应头耗时 P50 / P95 ' + p(.5) + ' / ' + p(.95) + ' ms'
 const details = [...errors].map(([path, issues]) => path + ' ' + issues.join('、'))
 console.log(summary)
+details.push(...warnings.map(([path, reason]) => path + ' ' + reason))
 if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary + '\n\n' + details.map(line => '    ' + line.replace(/[\r\n]/g,' ')).join('\n'))
 for (const line of details) console.log('Site check: ' + line.replace(/[\r\n]/g, ' '))
 if (errors.size) process.exitCode = 1

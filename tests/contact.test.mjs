@@ -33,7 +33,7 @@ test('store privately, retry email using the same key and record, never trust cl
     assert.deepEqual(body.to, [env.CONTACT_TO])
     assert.ok(body.text.endsWith(letter.message))
     keys.push(init.headers['Idempotency-Key'])
-    return keys.length === 1 ? new Response('', { status: 503 }) : Response.json({ id: 'ok' })
+    return keys.length <= 3 ? new Response('', { status: 503 }) : Response.json({ id: 'ok' })
   }
   const attempt = () => post({ ...letter, to: 'bad@example.com' }, send, 'first')
   assert.equal((await attempt()).status, 503)
@@ -42,8 +42,8 @@ test('store privately, retry email using the same key and record, never trust cl
   for (const response of await Promise.all([attempt(), attempt()])) assert.equal(response.status, 200)
   assert.deepEqual(await (await attempt()).json(), { received: true })
   assert.equal(creates, 1)
-  assert.equal(keys.length, 2)
-  assert.equal(keys[0], keys[1])
+  assert.equal(keys.length, 4)
+  assert.equal(new Set(keys).size, 1)
   assert.equal(row.properties.邮件状态.select.name, '已提交')
 })
 
@@ -63,4 +63,31 @@ test('Notion failure stops mail and repeated attempts are throttled', async () =
   for (let i = 0; i < 6; i++) assert.equal((await post(letter, send, 'burst')).status, i === 5 ? 429 : 503)
   assert.equal(urls.length, 5)
   assert.ok(urls.every(url => url.endsWith('/query')))
+})
+
+test('temporary mail outage recovers in one submission without a second Notion row', async () => {
+  let creates = 0
+  const keys = []
+  const send = async (url, options) => {
+    if (url.endsWith('/query')) return Response.json({ results: [] })
+    if (url.endsWith('/pages')) { creates++; return Response.json({ id: 'one' }) }
+    if (options.method === 'PATCH') return Response.json({})
+    keys.push(options.headers['Idempotency-Key'])
+    return keys.length === 1 ? new Response('', { status: 502 }) : Response.json({ id: 'mail' })
+  }
+  assert.equal((await post(letter, send, 'recover')).status, 200)
+  assert.equal(creates, 1)
+  assert.equal(keys.length, 2)
+  assert.equal(new Set(keys).size, 1)
+})
+
+test('an ambiguous page creation failure is not automatically replayed', async () => {
+  let creates = 0
+  const send = async url => {
+    if (url.endsWith('/query')) return Response.json({ results: [] })
+    creates++
+    throw new TypeError('fetch failed')
+  }
+  assert.equal((await post(letter, send, 'uncertain')).status, 503)
+  assert.equal(creates, 1)
 })

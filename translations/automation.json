@@ -1,6 +1,6 @@
 {
-  "enabled": true,
+  "enabled": false,
   "frequency": "daily",
-  "enabledAt": "2026-10-30T10:21:59.666Z",
-  "updatedAt": "2026-10-30T10:21:59.666Z"
+  "enabledAt": null,
+  "updatedAt": "2026-12-23T17:08:59.000Z"
 }

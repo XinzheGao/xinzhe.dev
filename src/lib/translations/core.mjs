@@ -117,13 +117,21 @@ export function materialize(document, segments) {
   return result
 }
 
+export class TranslationOutputError extends Error {
+  constructor(code, message, slot) {
+    super(message)
+    this.code = code
+    this.slot = slot
+  }
+}
+
 export function validateTexts(texts, source) {
   if (
     !Array.isArray(texts) ||
     texts.length !== source.length ||
-    texts.some((value) => typeof value !== 'string' || !value.trim())
+    Array.from(texts).some((value) => typeof value !== 'string' || !value.trim())
   )
-    throw new Error('Invalid translation shape or empty text')
+    throw new TranslationOutputError('shape', 'Invalid translation shape or empty text')
   // Markdown entered inside a Notion text slot still retains its protected syntax.
   const protectedTokens = (text) => text.match(/```[\s\S]*?```|`[^`]+`|!?\[[^\]]*\]\([^)]*\)|https?:\/\/[^\s)]+/g) || []
   for (let i = 0; i < source.length; i++) {
@@ -131,7 +139,7 @@ export function validateTexts(texts, source) {
       // Markdown labels can be translated, but the link target cannot change.
       const target = token.match(/\]\(([^)]*)\)$/)?.[1]
       if (target ? !texts[i].includes(`](${target})`) : !texts[i].includes(token))
-        throw new Error('Translation changed protected code or link')
+        throw new TranslationOutputError('protected', 'Translation changed protected code or link', i)
     }
   }
 }
@@ -154,14 +162,28 @@ export async function translateDocument({
   if (previous?.locked) return { ...previous, status: 'needs-review' }
   const segments = { ...previous?.segments }
   const active = {}
-  for (const segment of segmentsOf(document)) {
+  const definitions = segmentsOf(document)
+  // A changed locked slot requires review before spending money on any other slots.
+  if (definitions.some(segment => {
+    const old = segments[segment.key]
+    return old?.locked && old.hash !== hash([policy, segment.texts, segment.paths])
+  })) return { ...previous, segments, status: 'needs-review' }
+  for (const segment of definitions) {
     const fingerprint = hash([policy, segment.texts, segment.paths])
     const old = segments[segment.key]
-    if (old?.locked && old.hash !== fingerprint) return { ...previous, segments, status: 'needs-review' }
     if (old?.hash === fingerprint) active[segment.key] = old
     else {
-      const texts = await translate(segment.texts, { locale, glossary, key: segment.key })
-      validateTexts(texts, segment.texts)
+      let texts
+      try {
+        texts = await translate(segment.texts, { locale, glossary, key: segment.key })
+        validateTexts(texts, segment.texts)
+      } catch (error) {
+        if (error instanceof Error) {
+          error.segmentKey = segment.key
+          error.expectedSlots = segment.texts.length
+        }
+        throw error
+      }
       active[segment.key] = { hash: fingerprint, texts, locked: false }
       segments[segment.key] = active[segment.key]
       await checkpoint(segments)

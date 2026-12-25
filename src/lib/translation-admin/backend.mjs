@@ -52,9 +52,14 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
       const file = await github(
         `contents/translations/${name}?ref=${encodeURIComponent(env.TRANSLATION_GITHUB_BRANCH)}`
       )
-      if (file.encoding !== 'base64' || !file.content)
+      // Contents omits inline data above 1 MiB. Read the immutable blob,
+      // keeping the same SHA for optimistic concurrency on review.
+      const blob = !file.content && file.encoding === 'none' && /^[a-f0-9]{40}$/.test(file.sha)
+        ? await github('git/blobs/' + file.sha)
+        : file
+      if (blob.sha !== file.sha || blob.encoding !== 'base64' || !blob.content)
         throw new AdminError(503, '译文文件过大或格式不受支持，请拆分存储后再管理。')
-      return { value: JSON.parse(Buffer.from(file.content, 'base64').toString('utf8')), sha: file.sha }
+      return { value: JSON.parse(Buffer.from(blob.content, 'base64').toString('utf8')), sha: file.sha }
     } catch (error) {
       // Optional jobs files do not exist before the first run. Do not mask auth failures.
       if (fallback !== undefined && error.message?.includes('HTTP 404')) return { value: fallback }
@@ -74,6 +79,12 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
       createdAt: run.created_at
     }))
   }
+  async function workflowOnline() {
+    return (await github('actions/workflows/translations.yml')).state === 'active'
+  }
+  async function requireWorkflow() {
+    if (!(await workflowOnline())) throw new AdminError(409, 'GitHub 翻译工作流已停用，未提交任务。')
+  }
   async function state() {
     if (config.mode === 'local') {
       const [catalog, jobs, tasks, worker, automation, lastCheck] = await Promise.all([
@@ -87,20 +98,21 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
       return { config, catalog, jobs, tasks, worker, automation, lastCheck }
     }
     requireConfig()
-    const [catalog, jobs, tasks, automation, artifacts] = await Promise.all([
+    const [catalog, jobs, tasks, automation, artifacts, online] = await Promise.all([
       readRemote('catalog.json'),
       readRemote('jobs.json', {}),
       runs(),
       readRemote('automation.json', DEFAULT_AUTOMATION),
-      github('actions/artifacts?per_page=100')
+      github('actions/artifacts?per_page=100'),
+      workflowOnline()
     ])
     return {
       config,
       catalog: catalog.value,
       jobs: jobs.value,
       tasks,
-      worker: { online: true },
-      automation: automation.value,
+      worker: { online },
+      automation: { ...automation.value, enabled: online && automation.value.enabled },
       lastCheck: latestCheckArtifact(
         artifacts.artifacts,
         env.TRANSLATION_GITHUB_BRANCH,
@@ -111,10 +123,9 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
   async function enqueue(input) {
     input = validateTarget(input)
     if (config.mode === 'local') return enqueueLocal(directory, input)
-    const active = (await runs()).find((run) =>
-      ['queued', 'in_progress', 'waiting', 'pending', 'requested'].includes(run.state)
-    )
+    const active = (await runs()).find(activeTask)
     if (active) throw new AdminError(409, '已有后台任务执行或等待中，请完成后再提交。')
+    await requireWorkflow()
     await github('actions/workflows/translations.yml/dispatches', {
       method: 'POST',
       body: JSON.stringify({
@@ -134,6 +145,7 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
   async function checkAll() {
     if (config.mode === 'local') return enqueueLocal(directory, { scanAll: true })
     await requireIdle()
+    await requireWorkflow()
     await github('actions/workflows/translations.yml/dispatches', {
       method: 'POST',
       body: JSON.stringify({ ref: env.TRANSLATION_GITHUB_BRANCH, inputs: { scan_all: 'true' } })
@@ -155,6 +167,7 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
       const file = await readRemote('automation.json', DEFAULT_AUTOMATION)
       previous = file.value
       settings = updateAutomation(previous, input)
+      if (settings.enabled) await requireWorkflow()
       await github('contents/translations/automation.json', {
         method: 'PUT',
         body: JSON.stringify({
@@ -193,9 +206,7 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
         throw error
       }
     }
-    const active = (await runs()).find((run) =>
-      ['queued', 'in_progress', 'waiting', 'pending', 'requested'].includes(run.state)
-    )
+    const active = (await runs()).find(activeTask)
     if (active) throw new AdminError(423, '后台任务正在执行，请完成后再修订。')
     const { value, sha } = await readRemote('catalog.json')
     const catalog = reviewRecord(value, input)
@@ -208,18 +219,8 @@ export function createAdminBackend({ env = process.env, directory = resolve('tra
         content: Buffer.from(JSON.stringify(catalog, null, 2) + '\n').toString('base64')
       })
     })
-    let deployment = 'pending'
-    if (env.VERCEL_DEPLOY_HOOK) {
-      try {
-        const url = new URL(env.VERCEL_DEPLOY_HOOK)
-        if (url.protocol !== 'https:' || url.hostname !== 'api.vercel.com') throw new Error('Invalid deploy hook')
-        const response = await fetcher(url, { method: 'POST', signal: AbortSignal.timeout(15000) })
-        deployment = response.ok ? 'requested' : 'failed'
-      } catch {
-        deployment = 'failed'
-      }
-    }
-    return { saved: true, deployment }
+    // Production is built by Vercel Git integration only.
+    return { saved: true, deployment: 'pending' }
   }
   return { config, state, enqueue, review, checkAll, saveAutomation }
 }

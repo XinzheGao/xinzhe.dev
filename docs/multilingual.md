@@ -61,13 +61,23 @@ npm run translate -- --kind thoughts --all
 批量处理。文章、作品、随想及独立页继续支持正文翻译。
 
 增量单位为 Notion
-block，每块一次生成其所有普通文本 slot（包括链接标签、图注、表格单元格），保留 rich_text 顺序、annotations、block
+block，每块优先一次生成其所有普通文本 slot（包括链接标签、图注、表格单元格），保留 rich_text 顺序、annotations、block
 ID、代码、公式、媒体 URL 及子级结构。标题、SEO 标题、摘要、全站描述分别缓存。hash 包含文字、结构、词汇表、模型配置和翻译器版本；修改一个块仅重译该块，块排序/代码修改不会重译其他块；修改词汇表或模型会使相关缓存失效。Notion 图片短期签名 URL 不参与 hash，也不写进译文文件；展示时按 block
 ID 从当前原文补回。
 
 普通 Notion 块以结构保真为保证；若在纯文本里直接输入 Markdown，额外检查代码和链接目标不变，但模型对任意 Markdown 文本的结构保真仍需人工检查。本系统不提供独立 Markdown 文件导入器。
 
 每段成功后原子写入 checkpoint，整篇成功且再次确认 Notion 发布状态和版本一致后才替换 published。失败时旧 published 保留。重跑复用成功段落；旧译文仍按其完整快照展示，不把新中文段落和旧外文混成正文。Notion 取消发布后，原有公开内容查询仍阻止译文访问。
+
+### 输出校验与失败恢复
+
+- 模型返回按原 slot ID 索引的 JSON；兼容数量精确匹配的旧式数组。不能猜测合并后的文本属于哪个 slot，空文本、未知 ID、代码或链接被修改均不能发布。
+- 仅含标点或符号的 slot 本地保留（英文常见全角句读转半角）；不调用模型，也不改原有路径。短语、行内代码间的断句仍分别保留。
+- 单块响应异常时只修补未通过校验的明确 ID；无法确定映射时二分缺失 slot 再翻译。不把正确的 slot 再次加入待翻译列表。单块完整校验通过后才保存 checkpoint。
+- 网络错误、HTTP 429/5xx 单次请求最多尝试 3 次；其他 HTTP 错误直接停止。包含恢复和网络重试在内，每块最多 12 次供应商请求。
+- 同一文档、语言、原文哈希和翻译策略下，输出/永久 HTTP 失败暂停自动重试；其他失败最多连续执行 3 次。旧版未记录策略的形状错误也会暂停，避免升级后自动消耗额度。全量扫描保留失败状态且继续处理其他内容，并且不会重复改写已暂停的记录。
+- 对需要恢复的译文，在后台单独选择文章及目标语言，或明确执行 `npm run translate -- --kind posts --slug post-34 --locale en`。该操作可能调用模型；不会强制重译已成功的其他语言。原文或已记录的策略发生变化时自动恢复检查。历史日志保留，新错误记录指出失败块、slot 数量和可确定的 slot ID，不保存模型原始响应或源码正文。
+- 修复没有改变引擎版本、原文哈希或分块指纹，因此旧的完整译文和成功分块无需全量重译。形状校验不能保证语义正确、术语准确或所有译文真正使用目标语言，仍需人工检查。
 
 ## 人工修订与锁定
 
@@ -93,7 +103,7 @@ npm run translate:review -- --slug post-1 --locale en --segment title --unlock
 - 总开关默认关闭，频率默认每天。首次开启立即提交一次全部内容检查，并补译历史已发布内容缺少的英文、日文。
 - 频率可选每小时整点、每天北京时间凌晨 3 点、每周一北京时间凌晨 3 点。GitHub 调度可能延迟，延迟后补查一次，不重复追赶所有错过的时段。
 - “立即检查全部内容”独立于总开关，关闭自动翻译时也能使用。已有活动任务时禁用重复提交。
-- 全部检查包含文章、首页与关于等导航页面、作品、随想及旅程；遵循网站现有发布状态、日期、有效链接名等公开条件。
+- 全部检查包含文章、首页与关于等导航页面、作品、随想、旅程、学术摘要、更新日志及关于模块。遵循网站现有发布状态、日期、有效链接名等公开条件。
 - 开启后修改频率不会重复触发首次补译；关闭不删除现有译文，也不中断已经执行的任务。
 
 设置保存在 `translations/automation.json`。本机由持续运行的 `npm run translate:worker` 检查到期任务；也可执行
@@ -101,7 +111,7 @@ npm run translate:review -- --slug post-1 --locale en --segment title --unlock
 `scan_all=true`。设置保存成功但 dispatch 失败时明确提示，可点击立即检查重试，后续定时任务也会补查。
 
 `.github/workflows/translations.yml`
-每小时唤醒独立 runner，由设置和上次实际检查时间判断是否到期。关闭或未到期时不查询 Notion、不请求模型。旧
+处于启用状态时每小时唤醒独立 runner，由设置和上次实际检查时间判断是否到期。关闭或未到期时不查询 Notion、不请求模型。旧
 `TRANSLATIONS_ENABLED`、`TRANSLATION_BATCH_ENABLED`
 变量不再控制该工作流，避免后台开关与隐藏开关不一致。单篇手动任务仍支持 kind/slug/locale，单独运行不会扫描全部内容。`repository_dispatch`
 入口遵守同样的自动开关和频率；没有自动注册 Notion webhook。
@@ -112,28 +122,27 @@ npm run translate:review -- --slug post-1 --locale en --segment title --unlock
 | -------- | ---------------------------- | --------------------------------- |
 | Secret   | NOTION_API_TOKEN             | 读取中文源                        |
 | Secret   | TRANSLATION_API_KEY          | 模型供应商密钥                    |
-| Secret   | VERCEL_DEPLOY_HOOK           | 当前默认分支的 Vercel Deploy Hook |
 | Variable | TRANSLATION_MODEL            | 账户可用模型 ID                   |
 | Variable | TRANSLATION_BASE_URL         | 可选，留空默认 DeepSeek           |
-| Variable | 六个 NOTION_*_DATA_SOURCE_ID | 与网站相同的 Notion 数据源        |
+| Variable | 八个 NOTION_*_DATA_SOURCE_ID | 与网站相同的 Notion 数据源        |
 | Variable | FIRST_TRANSLATION_SLUG       | 可选，手动单篇任务的默认链接名    |
 
-每次先比较整篇和逐段 hash，无变化不请求模型，也不改写 catalog/jobs/verification。模型客户端按需创建，因此命中缓存不要求实际发起任何模型请求。变化内容逐段 checkpoint，失败保留旧完整译文，下次检查续跑；人工锁定内容进入待复核。
+每次先比较整篇和逐段 hash，无变化不请求模型，也不改写 catalog/jobs/verification。模型客户端按需创建，因此命中缓存不要求实际发起任何模型请求。变化内容逐段 checkpoint，失败保留旧完整译文；根据上述失败恢复规则决定自动续跑或等待单篇单语言重试。人工锁定内容进入待复核。
 
 检查状态单独记录：本机为忽略提交的 `.admin-check.json`；线上为保留 90 天的 GitHub Actions
 artifact（包含检查开始/结束和结果），后台通过 artifact 元数据读取上次真实检查。没有变化时仍可查看执行记录，但不创建 Git 提交或请求部署。
 
-只有译文或 checkpoint/错误状态变化才提交相应文件；只有 published 译文变化且推送成功才调用部署钩子。某篇失败时，其他已完整成功的译文可以继续上线，失败内容保留旧版。Actions
+译文、检查点或错误记录发生变化才提交。Vercel 通过 Git 集成接收提交，工作流不再额外触发部署。某篇失败时，其他已完整成功的译文可以继续上线，失败内容保留旧版。Actions
 concurrency 串行执行；本机 `.worker-lock`
 保护全量扫描和人工修订。push 前 rebase 对齐独立设置变更，遇到真实内容冲突则失败，绝不强推；失败保留 checkpoint
 artifact。
 
-本机模式仍只写本地文件，上线需要提交并部署。线上自动流程需要新代码和工作流已发布到默认分支、仓库允许 Actions 提交、GitHub 后端及部署钩子已配置。GitHub 计划任务的延迟和公共仓库长期无活动自动停用计划任务等限制仍适用。
+本机模式仍只写本地文件，上线需要提交并部署。线上自动流程需要新代码和工作流已发布到默认分支、仓库允许 Actions 提交、GitHub 后端和 Vercel Git 集成已配置。GitHub 计划任务的延迟和公共仓库长期无活动自动停用计划任务等限制仍适用。
 
 ## 验证与边界
 
 `npm test`
-覆盖文本与结构保留、逐块增量、缓存失效、重排、媒体签名更新、断点恢复、旧版本保留、人工锁、模型失败/截断、互斥与原子写入。`npm run lint`、`npm run build`
+覆盖文本与结构保留、逐块增量、缓存失效、重排、媒体签名更新、断点恢复、旧版本保留、人工锁、模型失败/截断、富文本合并与空 slot、按 ID 局部修复、请求预算和跨轮重试上限、互斥与原子写入。`npm run lint`、`npm run build`
 及浏览器三语路由验证分别检查代码与实际渲染。
 
 自动测试使用明确的模拟供应商，不把模拟字符串当作真实译文发布。没有真实 API 凭证时，不能声称已验证 DeepSeek 质量、费用、账户权限或后台上线；此时不要声称真实模型生成链路已验收。
